@@ -47,14 +47,15 @@
         {"text": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.thinkific.android"}
       ],
       "shots": [
-        {"image": "app-thinkific-cerca-escola.jpg", "alt": "Pantalla de l'app de Thinkific amb «L'Espiral - Elara Social» escrit al cercador i l'escola trobada com a únic resultat.", "caption": "La cerca de l'escola pel nom."}
+        {"image": "app-thinkific-cerca-escola.jpg", "alt": "Pantalla de l'app de Thinkific amb «L'Espiral - Elara Social» escrit al cercador i l'escola trobada com a únic resultat.", "caption": "La cerca de l'escola pel nom."},
+        {"image": "app-thinkific-inici.jpg", "alt": "Pantalla d'inici de l'app de Thinkific amb els cursos de l'escola L'Espiral - Elara Social.", "caption": "L'inici de l'app."}
       ]},
     {"type": "note", "band": "soft", "slim": true, "id": "comunitat-whatsapp", "style": "soft", "icon": "whatsapp", "title": "Comunitat de WhatsApp (opcional)", "paragraphs": [
         "Si et ve de gust, hi ha una comunitat de WhatsApp d'Atenció Plena amb material complementari. Es diu «L'Espiral d'Osona - Atenció Plena 01/27». Només hi publiquem nosaltres i ningú no veu qui hi és.",
         "No forma part dels cursos: els pots fer igual sense entrar-hi. Dins del curs t'expliquem com entrar-hi, si vols."
       ]},
     {"type": "cards", "id": "qui-ho-imparteix", "title": "Qui ho imparteix", "cols": 1, "items": [
-        {"icon": "users", "title": "Aleix Boronat", "text": "Director i cofundador de L'Espiral. Terapeuta humanista i mentor de Mindfulness."}
+        {"icon": "users", "title": "Aleix Boronat", "text": "Director i cofundador de L'Espiral. Terapeuta gestalt i mentor de Mindfulness."}
       ]},
     {"type": "note", "band": "stone", "slim": true, "id": "abans-de-comencar", "style": "care", "title": "Abans de començar", "paragraphs": [
         "Els cursos són una pràctica personal i no substitueixen la psicoteràpia.",
