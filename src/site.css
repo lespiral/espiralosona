@@ -483,3 +483,24 @@ main{padding-top:var(--topbar)}
 .app__shot figcaption{margin-top:12px;font-size:14px;line-height:1.4;color:var(--muted);text-align:center}
 @media (max-width:900px){.app{grid-template-columns:1fr;gap:34px}}
 @media (max-width:640px){.app__shots{gap:10px}.app__shots li{flex-basis:200px}.phone{border-radius:18px;padding:5px}.phone .media{border-radius:13px}.app__stores .btn{flex:1 1 100%}}
+
+/* Targeta «Grup especial» (promo amb "steps"): etiqueta fosca i infografia de tres passos */
+.promo--group{display:block;padding:34px 38px 30px}
+.promo--group .gtop{display:flex;gap:40px;align-items:flex-end;justify-content:space-between;margin-bottom:26px}
+.promo--group .promo__body>p{margin-bottom:0}
+.promo--group .gtop>.actions{margin:0;flex:none}
+.gpill{display:inline-flex;align-items:center;gap:8px;background:var(--c900);color:#fff;border-radius:999px;padding:7px 14px;font:600 12px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+.gpill i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c300)}
+.igr{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.igr .ig{position:relative;background:var(--c50);border:1px solid var(--c100);border-radius:14px}
+.igr .ig .media{display:block;aspect-ratio:320/190;border-radius:13px 13px 0 0;background:none}
+.igr .ig:not(:last-child)::after{content:"→";position:absolute;right:-28px;top:80px;width:28px;text-align:center;color:var(--c300);font-size:22px;line-height:1}
+.igr .gt{padding:14px 18px 18px}
+.igr .gn{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--c600);color:#fff;font:600 13px/1 var(--sans);margin-bottom:8px}
+.igr .gt p{margin:0;font-size:15px;line-height:1.5}
+@media (max-width:760px){
+  .promo--group{padding:22px 20px}.promo--group .gtop{display:block}.promo--group .gtop>.actions{margin-top:18px}
+  .gpill{font-size:11px;letter-spacing:.08em}
+  .igr{grid-template-columns:1fr;gap:26px}
+  .igr .ig:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-26px;transform:translateX(-50%);width:auto;height:26px;display:flex;align-items:center}
+}

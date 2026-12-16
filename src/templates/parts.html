@@ -139,16 +139,25 @@
       </div>
     {% elif s.type == 'cards' %}
       {% if s.before %}<div class="prose prose--before">{% for p in s.before %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
-      {# "promo": una targeta ampla a dalt de les targetes (kicker, title, text, buttons, image) #}
+      {# "promo": targeta ampla a dalt de les targetes. Camps: pill (etiqueta fosca) o kicker, title, paragraphs, buttons, i després "image"+"alt" (un sol dibuix) o "steps" (infografia: llista de {image, alt, text}) #}
       {% if s.promo %}{% set pr = s.promo %}
-      <div class="promo reveal">
-        <div class="promo__body">
-          {% if pr.kicker %}<p class="promo__kicker">{{ pr.kicker }}</p>{% endif %}
-          <h3 class="promo__title">{{ pr.title }}</h3>
-          {% for p in pr.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
-          {% if pr.buttons %}<p class="actions actions--left">{% for b in pr.buttons %}{{ button(b, root, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>{% endif %}
+      <div class="promo{% if pr.steps %} promo--group{% endif %} reveal">
+        <div class="{{ 'gtop' if pr.steps else 'promo__body' }}">
+          <div class="promo__body">
+            {% if pr.pill %}<span class="gpill"><i></i>{{ pr.pill }}</span>{% elif pr.kicker %}<p class="promo__kicker">{{ pr.kicker }}</p>{% endif %}
+            <h3 class="promo__title">{{ pr.title }}</h3>
+            {% for p in pr.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+            {% if pr.buttons and not pr.steps %}<p class="actions actions--left">{% for b in pr.buttons %}{{ button(b, root, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>{% endif %}
+          </div>
+          {% if pr.buttons and pr.steps %}<p class="actions actions--left">{% for b in pr.buttons %}{{ button(b, root, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>{% endif %}
         </div>
-        {% if pr.image %}<div class="promo__media">{{ img(pr.image, pr.alt or '', '1610') }}</div>{% endif %}
+        {% if pr.steps %}
+        <ol class="igr">
+          {% for st in pr.steps %}
+          <li class="ig">{{ img(st.image, st.alt, 'igr') }}<div class="gt"><span class="gn" aria-hidden="true">{{ loop.index }}</span><p>{{ st.text }}</p></div></li>
+          {% endfor %}
+        </ol>
+        {% elif pr.image %}<div class="promo__media">{{ img(pr.image, pr.alt or '', '1610') }}</div>{% endif %}
       </div>
       {% endif %}
       {{ cards(s, root) }}
