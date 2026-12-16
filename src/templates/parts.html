@@ -152,11 +152,13 @@
           {% if pr.buttons and pr.steps %}<p class="actions actions--left">{% for b in pr.buttons %}{{ button(b, root, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>{% endif %}
         </div>
         {% if pr.steps %}
-        <ol class="igr">
+        <ol class="igr" tabindex="0" aria-label="Tres passos">
           {% for st in pr.steps %}
           <li class="ig">{{ img(st.image, st.alt, 'igr') }}<div class="gt"><span class="gn" aria-hidden="true">{{ loop.index }}</span><p>{{ st.text }}</p></div></li>
           {% endfor %}
         </ol>
+        {# Puntets del carrusel de mòbil: decoratius; els marca site.js #}
+        <div class="igdots" aria-hidden="true">{% for st in pr.steps %}<i{% if loop.first %} class="on"{% endif %}></i>{% endfor %}</div>
         {% elif pr.image %}<div class="promo__media">{{ img(pr.image, pr.alt or '', '1610') }}</div>{% endif %}
       </div>
       {% endif %}

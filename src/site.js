@@ -59,4 +59,43 @@
       a.replaceWith(f);
     });
   });
+  // Carrusel de la targeta «Grup especial» (mòbil): només marca el puntet del pas visible; els textos ja són a l'HTML
+  Array.prototype.forEach.call(document.querySelectorAll('.igr'), function (list) {
+    var dots = list.parentNode.querySelectorAll('.igdots i');
+    var items = list.children;
+    if (!dots.length || !items.length) return;
+    var tick = false;
+    function mark() {
+      tick = false;
+      var max = list.scrollWidth - list.clientWidth;
+      var idx = 0;
+      if (max > 0 && list.scrollLeft >= max - 4) { idx = items.length - 1; }
+      else {
+        var best = Infinity;
+        for (var i = 0; i < items.length; i++) {
+          var d = Math.abs(items[i].offsetLeft - list.scrollLeft - (parseFloat(getComputedStyle(list).paddingLeft) || 0));
+          if (d < best) { best = d; idx = i; }
+        }
+      }
+      for (var k = 0; k < dots.length; k++) dots[k].classList.toggle('on', k === idx);
+    }
+    list.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(mark); } }, { passive: true });
+    // Teclat: amb el carrusel enfocat, les fletxes (i Inici/Fi) passen d'un pas a l'altre
+    list.addEventListener('keydown', function (e) {
+      var dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : e.key === 'Home' ? -99 : e.key === 'End' ? 99 : 0;
+      if (!dir || list.scrollWidth <= list.clientWidth) return;
+      var cur = 0;
+      for (var k = 0; k < dots.length; k++) if (dots[k].classList.contains('on')) cur = k;
+      var to = Math.max(0, Math.min(items.length - 1, cur + dir));
+      e.preventDefault();
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      list.scrollTo({ left: items[to].offsetLeft - (parseFloat(getComputedStyle(list).paddingLeft) || 0), behavior: reduce ? 'auto' : 'smooth' });
+    });
+    // Només és una zona enfocable quan els passos es poden llisquejar (mòbil); a escriptori no és una parada més del tabulador
+    function focusable() {
+      if (list.scrollWidth > list.clientWidth + 1) list.setAttribute('tabindex', '0'); else list.removeAttribute('tabindex');
+    }
+    focusable();
+    window.addEventListener('resize', function () { focusable(); mark(); });
+  });
 })();

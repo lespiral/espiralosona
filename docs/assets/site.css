@@ -498,9 +498,17 @@ main{padding-top:var(--topbar)}
 .igr .gt{padding:14px 18px 18px}
 .igr .gn{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--c600);color:#fff;font:600 13px/1 var(--sans);margin-bottom:8px}
 .igr .gt p{margin:0;font-size:15px;line-height:1.5}
+.igdots{display:none}
+.igdots i{display:block;width:8px;height:8px;border-radius:50%;background:#cfe0f4;transition:width .2s,background .2s}
+.igdots i.on{width:22px;border-radius:999px;background:#1f5aa6}
+.igr:focus-visible{outline:3px solid var(--c400);outline-offset:3px;border-radius:14px}
 @media (max-width:760px){
   .promo--group{padding:22px 20px}.promo--group .gtop{display:block}.promo--group .gtop>.actions{margin-top:18px}
   .gpill{font-size:11px;letter-spacing:.08em}
-  .igr{grid-template-columns:1fr;gap:26px}
-  .igr .ig:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-26px;transform:translateX(-50%);width:auto;height:26px;display:flex;align-items:center}
+  /* Carrusel: els tres passos es llisquen de costat (CSS scroll-snap); es veu un tros del pas següent */
+  .igr{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;margin:0 -20px;padding:2px 20px 4px;scroll-padding-left:20px;scrollbar-width:none}
+  .igr::-webkit-scrollbar{display:none}
+  .igr .ig{flex:0 0 80%;scroll-snap-align:start}
+  .igr .ig:not(:last-child)::after{display:none}
+  .igdots{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:14px}
 }
