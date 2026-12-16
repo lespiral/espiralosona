@@ -1,0 +1,83 @@
+{
+  "seo_title": "Atenció Plena gratuïta a Osona · Grup de gener 2027",
+  "kicker": "Cursos gratuïts · Grup de gener 2027",
+  "title": "Atenció Plena a Osona: quatre cursos gratuïts que comencen l'1 de gener",
+  "lead": "Quatre cursos d'Atenció Plena de L'Espiral d'Osona. Comencen l'1 de gener de 2027, amb una sessió nova cada dia. Són gratuïts i, si et va bé, t'hi pots apuntar.",
+  "sub": "Gratuït · En català · S'obre la plataforma de cursos",
+  "buttons": [{"text": "Inscripció gratuïta", "href": "https://espiral-elara-social.thinkific.com/enroll/3982214"}, {"text": "Veure els cursos", "href": "#cursos"}],
+  "description": "Quatre cursos d'Atenció Plena gratuïts a L'Espiral d'Osona. Comencen l'1 de gener de 2027, amb una sessió nova cada dia.",
+  "sections": [
+    {"type": "cards", "id": "quan-on-i-quant-costa", "title": "Quan, on i quant costa", "cols": 4, "items": [
+        {"icon": "coins", "badge": "Preu", "title": "Gratuït", "text": "No hi ha cap pagament."},
+        {"icon": "calendar-dots", "badge": "Quan comença", "title": "1 de gener de 2027", "text": "Una sessió nova cada dia, a les 9 h. Si un dia no pots, la sessió t'espera."},
+        {"icon": "globe", "badge": "On es fa", "title": "Al navegador o a l'app gratuïta de Thinkific", "text": "Tot es fa en línia, amb el teu correu."},
+        {"icon": "chat-circle-dots", "badge": "Idioma", "title": "Català", "text": "Els cursos són en català."}
+      ]},
+    {"type": "text", "band": "soft", "id": "per-a-qui-es", "title": "Per a qui és", "image": "atencio-plena-per-a-qui.svg", "alt": "", "ratio": "sq", "reverse": false, "paragraphs": [
+        "Per a qui vulgui provar l'Atenció Plena i per a qui ja la practica.",
+        "Aquesta és la versió de L'Espiral d'Osona, pensada per a persones d'Osona."
+      ],
+      "list": [
+        "Si no n'has fet mai: el primer curs és una introducció.",
+        "Si ja la practiques i vols seguir un ordre.",
+        "Si prefereixes anar a poc a poc: pots parar quan ho necessitis i tornar-hi quan et vagi bé."
+      ]},
+    {"type": "cards", "id": "cursos", "title": "Els quatre cursos", "intro": "Es fan per aquest ordre: quan acaba un curs, comença el següent. Cada dia s'obre una sessió nova i, si un dia no pots, la sessió t'espera.", "cols": 4, "items": [
+        {"image": "atencio-plena-curs-1.svg", "alt": "", "badge": "Curs 1", "title": "Curs introductori d'Atenció Plena", "subtitle": "40 sessions · 1 gen – 9 feb", "text": "Pots començar des de zero. Hi ha pràctiques senzilles (fer una pausa, relaxar el cos, tornar als sentits, la respiració) i, si et va bé, les pots anar provant a poc a poc."},
+        {"image": "atencio-plena-curs-2.svg", "alt": "", "badge": "Curs 2", "title": "Deslliurar-se de creences i patrons de pensament negatius", "subtitle": "24 sessions · 10 feb – 5 març", "text": "Si et va bé, pots explorar les creences i els patrons de pensament que et sonen i practicar observar-los amb curiositat."},
+        {"image": "atencio-plena-curs-3.svg", "alt": "", "badge": "Curs 3", "title": "Por, ansietat i Atenció Plena", "subtitle": "21 sessions · 6 – 26 març", "text": "Si et va bé, pots practicar com estar present quan apareix la por o l'angoixa, amb pràctiques senzilles que pots fer al teu ritme."},
+        {"image": "atencio-plena-curs-4.svg", "alt": "", "badge": "Curs 4", "title": "Transformar el patiment amb Atenció Plena", "subtitle": "16 sessions · 27 març – 11 abril", "text": "Si et va bé, pots conèixer i practicar R.A.I.N. (Reconèixer, Acceptar, Investigar i Nodrir), una manera de mirar les situacions difícils."}
+      ]},
+    {"type": "steps", "band": "soft", "id": "com-thi-apuntes", "title": "Com t'hi apuntes", "items": [
+        {"title": "Fes clic a «Inscripció gratuïta»", "text": "S'obre la plataforma de cursos (Thinkific), on fas la inscripció."},
+        {"title": "Crea el teu accés", "text": "Hi poses el teu correu i unes poques dades, com el telèfon mòbil i la comarca."},
+        {"title": "Comença l'1 de gener", "text": "L'1 de gener a les 9 h s'obre la primera sessió. Si t'hi apuntes més tard, hi pots entrar mentre les sessions van obrint-se."}
+      ],
+      "buttons": [
+        {"text": "Inscripció gratuïta", "href": "https://espiral-elara-social.thinkific.com/enroll/3982214"}
+      ]},
+    {"type": "app", "id": "avis-al-mobil", "title": "Si et ve de gust, un avís al mòbil quan s'obre una sessió", "intro": "Pots fer els cursos des del mòbil amb l'app gratuïta de Thinkific. Si hi actives les notificacions, t'avisa quan s'obre una sessió nova. És opcional: també hi pots entrar des del navegador quan et vagi bé.", "items": [
+        "Baixa l'app «Thinkific» a l'App Store o a Google Play.",
+        "Obre-la i cerca l'escola pel nom: «L'Espiral - Elara Social».",
+        "Entra amb el mateix correu amb què t'has inscrit (o amb Google, si t'hi vas apuntar així).",
+        "Quan l'app et ho demani, activa-hi les notificacions. Si ho vas deixar per a més endavant, pots activar-ho a Ajustaments del mòbil > Aplicacions > Thinkific > Notificacions."
+      ],
+      "stores": [
+        {"text": "App Store", "href": "https://apps.apple.com/app/id1557573471"},
+        {"text": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.thinkific.android"}
+      ],
+      "shots": [
+        {"image": "app-thinkific-cerca-escola.jpg", "alt": "Pantalla de l'app de Thinkific amb «L'Espiral - Elara Social» escrit al cercador i l'escola trobada com a únic resultat.", "caption": "La cerca de l'escola pel nom."}
+      ]},
+    {"type": "note", "band": "soft", "slim": true, "id": "comunitat-whatsapp", "style": "soft", "icon": "whatsapp", "title": "Comunitat de WhatsApp (opcional)", "paragraphs": [
+        "Si et ve de gust, hi ha una comunitat de WhatsApp d'Atenció Plena amb material complementari. Es diu «L'Espiral d'Osona - Atenció Plena 01/27». Només hi publiquem nosaltres i ningú no veu qui hi és.",
+        "No forma part dels cursos: els pots fer igual sense entrar-hi. Dins del curs t'expliquem com entrar-hi, si vols."
+      ]},
+    {"type": "cards", "id": "qui-ho-imparteix", "title": "Qui ho imparteix", "cols": 1, "items": [
+        {"icon": "users", "title": "Aleix Boronat", "text": "Director i cofundador de L'Espiral. Terapeuta humanista i mentor de Mindfulness."}
+      ]},
+    {"type": "note", "band": "stone", "slim": true, "id": "abans-de-comencar", "style": "care", "title": "Abans de començar", "paragraphs": [
+        "Els cursos són una pràctica personal i no substitueixen la psicoteràpia.",
+        "Si estàs passant un moment de crisi, truca al 112 (emergències) o al 024 (conducta suïcida), o al 061 o al teu centre de salut."
+      ]},
+    {"type": "note", "band": "stone", "slim": true, "html": true, "id": "si-vols-acompanyament", "style": "soft", "icon": "phone", "title": "Si vols acompanyament", "paragraphs": [
+        "A L'Espiral podem ajudar-te. Truca'ns al <a href=\"tel:+34623559408\">623 55 94 08</a> o escriu-nos, i t'orientem."
+      ],
+      "buttons": [
+        {"text": "Contacta amb nosaltres", "href": "contacte-2", "style": "btn--outline"}
+      ]},
+    {"type": "note", "band": "white", "slim": true, "id": "altra-pagina", "style": "soft", "icon": "arrow", "title": "Prefereixes començar quan et vagi bé?", "paragraphs": [
+        "Si no t'encaixa el grup de gener, hi ha la versió al teu ritme: hi entres el dia que vulguis."
+      ],
+      "buttons": [
+        {"text": "Veure la versió al teu ritme", "href": "atencio-plena-ritme-personal", "style": "btn--outline"}
+      ]},
+    {"type": "cta", "band": "dark", "html": true, "id": "apunta-t-hi", "title": "Si et va bé, t'hi pots apuntar", "paragraphs": [
+        "És gratuït. Si un dia no pots, no passa res: hi pots tornar quan et vagi bé.",
+        "Enllaç directe d'inscripció: <a href=\"https://espiral-elara-social.thinkific.com/enroll/3982214\" rel=\"noopener\">espiral-elara-social.thinkific.com/enroll/3982214</a>"
+      ],
+      "buttons": [
+        {"text": "Inscripció gratuïta", "href": "https://espiral-elara-social.thinkific.com/enroll/3982214"}
+      ]}
+  ]
+}

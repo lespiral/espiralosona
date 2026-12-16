@@ -357,6 +357,18 @@ main{padding-top:var(--topbar)}
 .card--map p{font-size:15px;color:var(--muted)}
 @media (max-width:640px){.opinions{flex-direction:column;gap:6px}}
 
+/* Franja fina sota la portada (data/site.json → home.strip): s'hi anuncia una cosa temporal */
+.strip{background:var(--c100);border-bottom:1px solid var(--c200)}
+.strip__in{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 22px;padding:14px 20px;text-align:center}
+.strip__text{font-weight:500;color:var(--c900);font-size:16px;line-height:1.4}
+.strip__link{display:inline-flex;align-items:center;gap:.5em;font:600 13px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--c700);text-decoration:none;padding:10px 0}
+.strip__link:hover{color:var(--c900)}
+.strip__link .i{width:1em;height:1em;transition:transform .2s}
+.strip__link:hover .i{transform:translateX(3px)}
+/* Amb la franja, la caixa d'ajuda ja no munta sobre la capçalera */
+@media (min-width:641px){.hero:has(+ .strip){padding-bottom:90px}}
+.strip + .band--help{margin-top:36px}
+
 /* Franja «Si necessites ajuda» (portada) */
 .band--help{padding:0;background:transparent;margin-top:-92px;z-index:5}
 .band--help + .band{padding-top:96px}
@@ -438,3 +450,36 @@ main{padding-top:var(--topbar)}
 .article__body a{color:var(--c700);text-decoration:underline;text-underline-offset:2px}
 .article__note{margin-top:2em!important;padding:20px 24px;background:var(--c50);border-left:3px solid var(--c400);border-radius:var(--radius);font-size:17px}
 @media (max-width:600px){.article__head{padding-top:40px}.article__body{font-size:17px}}
+
+/* Targeta ampla a dalt de les targetes (cards → "promo") */
+.promo{display:grid;grid-template-columns:1fr 300px;gap:36px;align-items:center;background:var(--paper);border:1px solid var(--c200);border-radius:var(--radius-lg);padding:34px 38px;margin-bottom:28px;box-shadow:0 8px 24px rgba(23,58,107,.07)}
+.promo__kicker{font:600 12px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--c700);margin-bottom:10px}
+.promo__title{font-size:clamp(24px,2.6vw,30px);line-height:1.2;margin-bottom:12px}
+.promo__body>p{max-width:560px}
+.promo .actions{margin-top:20px}
+.promo__media .media{border-radius:var(--radius);border:1px solid var(--c100)}
+@media (max-width:760px){.promo{grid-template-columns:1fr;padding:22px 20px;gap:20px}.promo__media{order:-1}.promo .actions .btn{width:100%}}
+
+/* Passos de 3 en 3 */
+.steps--3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1000px){.steps--3{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.steps--3{grid-template-columns:1fr}}
+
+
+/* L'app de Thinkific (type "app"): passos, enllaços de baixada i captures en marc de mòbil */
+.app{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.app__steps{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.app__steps li{display:flex;gap:16px;align-items:flex-start}
+.app__steps .step__n{flex:none;width:38px;height:38px;font-size:16px;margin:0}
+.app__steps p{padding-top:6px}
+.app__stores{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:26px 0 0}
+.app__stores .store img{height:48px;width:auto}
+.app__shots{list-style:none;margin:0;padding:0;display:flex;gap:18px;justify-content:center;align-items:flex-start}
+.app__shots li{flex:0 1 230px;min-width:0}
+.phone{background:var(--ink);border-radius:26px;padding:7px;box-shadow:0 10px 26px rgba(28,25,23,.16)}
+.phone .media{border-radius:19px;background:#fff}
+.media--phone{aspect-ratio:540/1115}
+.app__shot{margin:0}
+.app__shot figcaption{margin-top:12px;font-size:14px;line-height:1.4;color:var(--muted);text-align:center}
+@media (max-width:900px){.app{grid-template-columns:1fr;gap:34px}}
+@media (max-width:640px){.app__shots{gap:10px}.app__shots li{flex-basis:200px}.phone{border-radius:18px;padding:5px}.phone .media{border-radius:13px}.app__stores .btn{flex:1 1 100%}}

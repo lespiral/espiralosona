@@ -91,8 +91,8 @@
 
 {% macro section(s, root) -%}
 {% set band = s.band or 'white' %}
-{% set wide = s.type in ('cards', 'maps', 'help', 'video', 'team', 'steps') or (s.type == 'text' and s.image) or (s.type == 'list' and band == 'dark') %}
-<section class="band band--{{ band }} band--{{ s.type }}" id="{{ s.id }}"{% if s.title %} aria-labelledby="h-{{ s.id }}"{% endif %}>
+{% set wide = s.type in ('cards', 'maps', 'help', 'video', 'team', 'steps', 'app') or (s.type == 'text' and s.image) or (s.type == 'list' and band == 'dark') %}
+<section class="band band--{{ band }} band--{{ s.type }}{% if s.slim %} band--slim{% endif %}" id="{{ s.id }}"{% if s.title %} aria-labelledby="h-{{ s.id }}"{% endif %}>
   <div class="wrap{% if not wide %} wrap--narrow{% endif %}">
 
     {% if s.type == 'help' %}
@@ -139,6 +139,18 @@
       </div>
     {% elif s.type == 'cards' %}
       {% if s.before %}<div class="prose prose--before">{% for p in s.before %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
+      {# "promo": una targeta ampla a dalt de les targetes (kicker, title, text, buttons, image) #}
+      {% if s.promo %}{% set pr = s.promo %}
+      <div class="promo reveal">
+        <div class="promo__body">
+          {% if pr.kicker %}<p class="promo__kicker">{{ pr.kicker }}</p>{% endif %}
+          <h3 class="promo__title">{{ pr.title }}</h3>
+          {% for p in pr.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+          {% if pr.buttons %}<p class="actions actions--left">{% for b in pr.buttons %}{{ button(b, root, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>{% endif %}
+        </div>
+        {% if pr.image %}<div class="promo__media">{{ img(pr.image, pr.alt or '', '1610') }}</div>{% endif %}
+      </div>
+      {% endif %}
       {{ cards(s, root) }}
     {% elif s.type == 'list' %}
       {% if band == 'dark' %}
@@ -153,9 +165,26 @@
       {% endif %}
       {% for p in s.after or [] %}<p class="after">{{ p }}</p>{% endfor %}
     {% elif s.type == 'steps' %}
-      <ol class="steps">
+      <ol class="steps{% if s['items']|length == 3 %} steps--3{% endif %}">
         {% for st in s["items"] %}<li class="step reveal"><span class="step__n" aria-hidden="true">{{ st.n if st.n is defined else loop.index }}</span><h3 class="step__title">{{ st.title }}</h3>{% if st.lead %}<p class="step__lead">{{ st.lead }}</p>{% endif %}{% for p in st.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}{% if st.text %}<p>{{ st.text }}</p>{% endif %}</li>{% endfor %}
       </ol>
+    {% elif s.type == 'app' %}
+      {# L'app de Thinkific: "items" (passos), "stores" (enllaços; amb "badge" surt la insígnia oficial), "shots" (captures: image, alt, caption) #}
+      <div class="app">
+        <div class="app__text reveal">
+          <ol class="app__steps">
+            {% for t in s["items"] %}<li><span class="step__n" aria-hidden="true">{{ loop.index }}</span><p>{{ t }}</p></li>{% endfor %}
+          </ol>
+          {% if s.stores %}<p class="app__stores">{% for st in s.stores %}{% if st.badge %}<a class="store" href="{{ st.href }}" rel="noopener"><img src="{{ aroot }}assets/img/{{ st.badge }}" alt="{{ st.alt }}" height="48"></a>{% else %}<a class="btn btn--outline btn--sm" href="{{ st.href }}" rel="noopener">{{ st.text }}</a>{% endif %}{% endfor %}</p>{% endif %}
+        </div>
+        {% if s.shots %}
+        <ul class="app__shots reveal">
+          {% for sh in s.shots %}
+          <li><figure class="app__shot"><div class="phone">{{ img(sh.image, sh.alt, 'phone') }}</div>{% if sh.caption %}<figcaption>{{ sh.caption }}</figcaption>{% endif %}</figure></li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </div>
     {% elif s.type == 'faq' %}
       <div class="faqs">{% for q, a, qid in s["items"] %}{{ faq_item(q, a, qid) }}{% endfor %}</div>
     {% elif s.type == 'note' %}

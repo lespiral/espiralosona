@@ -31,7 +31,7 @@ ICONS = json.loads((SRC / "icons.json").read_text(encoding="utf-8"))
 
 # Tipus de secció que saben pintar les plantilles (src/templates/parts.html, macro «section»)
 SECTION_TYPES = {"text", "cards", "list", "faq", "note", "cta", "actions", "contact", "maps", "help",
-                 "quote", "steps", "video", "team", "articles"}
+                 "quote", "steps", "video", "team", "articles", "app"}
 
 errors = []
 pending_imgs = {}     # fitxer → {"orig": ..., "pages": set()}

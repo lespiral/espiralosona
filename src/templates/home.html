@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "parts.html" import section, button, img with context %}
+{% from "parts.html" import section, button, img, link_href with context %}
 {% block content %}
 {# La portada: la capçalera ("home" a data/site.json: kicker, statement, now, title, actions, image) i les seves seccions.
    "statement": la primera línia, petita; cada element següent, una línia gran (amb **paraula** destacada). #}
@@ -14,5 +14,14 @@
   </div>
   {% if p and not p.ok %}<span class="pagehead__pending">{{ icon('image') }}Imatge de fons pendent: {{ p.name }}</span>{% endif %}
 </section>
+{# "strip" (data/site.json, home): una franja fina sota la capçalera, amb text i un enllaç #}
+{% if h.strip %}
+<div class="strip" role="region" aria-label="{{ h.strip.label or h.strip.text }}">
+  <div class="wrap strip__in">
+    <p class="strip__text">{{ h.strip.text }}</p>
+    <a class="strip__link" href="{{ link_href(h.strip.href, root) }}">{{ h.strip.link }} {{ icon('arrow') }}</a>
+  </div>
+</div>
+{% endif %}
 {% for s in h.sections %}{{ section(s, root) }}{% endfor %}
 {% endblock %}
