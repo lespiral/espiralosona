@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "parts.html" import article_cards, img with context %}
 {% block content %}
-{# Un article de data/articles/<adreça>.json: "title", "date", "author", "image", "body" (paràgrafs i {"h2": ...} / {"h3": ...} / {"note": ...}) #}
+{# Un article de data/articles/<adreça>.json: "title", "date", "author", "image", "body" (paràgrafs i {"h2": ...} / {"h3": ...} / {"list": [...]} / {"video": id, "title": ...} / {"note": ...}), "seo_title" opcional #}
 <article class="article">
   <header class="article__head">
     <div class="wrap wrap--narrow">
@@ -18,6 +18,8 @@
       {% if b is string %}<p>{{ b }}</p>
       {% elif b.h2 %}<h2>{{ b.h2 }}</h2>
       {% elif b.h3 %}<h3>{{ b.h3 }}</h3>
+      {% elif b.list %}<ul>{% for li in b.list %}<li>{{ li }}</li>{% endfor %}</ul>
+      {% elif b.video %}<figure class="article__video"><a class="video__thumb" href="https://www.youtube.com/watch?v={{ b.video }}" rel="noopener" data-yt="{{ b.video }}" aria-label="Mira el vídeo: {{ b.title }}"><img src="https://i.ytimg.com/vi/{{ b.video }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="video__play">{{ icon('play') }}</span></a></figure>
       {% elif b.note %}<p class="article__note">{{ b.note }}</p>
       {% endif %}
     {% endfor %}

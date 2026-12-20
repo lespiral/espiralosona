@@ -150,7 +150,8 @@ for f in sorted((DATA / "pages").glob("*.json")):
     pages.append(p)
 slugs = {p["slug"] for p in pages}
 
-# Articles: data/articles/<adreça>.json → /<adreça>/. "body": paràgrafs (text) i {"h2": ...}, {"h3": ...} o {"note": ...}.
+# Articles: data/articles/<adreça>.json → /<adreça>/. "body": paràgrafs (text) i {"h2": ...}, {"h3": ...}, {"list": [...]},
+# {"video": "<id de YouTube>", "title": "..."} o {"note": ...}. "seo_title" (opcional): el títol de la pestanya i dels cercadors (si no, "title").
 # Amb "html": true, els paràgrafs poden portar enllaços. Els que tenen una data futura encara no es publiquen.
 MESOS = ["gener", "febrer", "març", "abril", "maig", "juny", "juliol", "agost", "setembre", "octubre", "novembre", "desembre"]
 
@@ -181,10 +182,12 @@ for f in sorted((DATA / "articles").glob("*.json")) if (DATA / "articles").exist
     a["date_text"] = data_llarga(a["date"])
     texts = [b for b in a["body"] if isinstance(b, str)]
     plain = re.sub(r"<[^>]+>|\*\*", "", texts[0])
+    texts += [li for b in a["body"] if isinstance(b, dict) and "list" in b for li in b["list"]]
     a["summary"] = a.get("summary") or (plain if len(plain) <= 230 else plain[:230].rsplit(" ", 1)[0] + "…")
     a["words"] = sum(len(re.sub(r"<[^>]+>", "", b).split()) for b in texts)
     conv = (lambda x: Markup(x)) if a.get("html") else bold
-    a["body"] = [conv(b) if isinstance(b, str) else {k: conv(v) for k, v in b.items()} for b in a["body"]]
+    conv_any = lambda v: [conv(x) for x in v] if isinstance(v, list) else conv(v)
+    a["body"] = [conv(b) if isinstance(b, str) else {k: conv_any(v) for k, v in b.items()} for b in a["body"]]
     articles.append(a)
 articles.sort(key=lambda a: a["date"], reverse=True)
 
@@ -246,7 +249,7 @@ for p in pages:
                       page_description=p.get("description") or p.get("lead"), page=p).count("[PENDENT]")
 art_section = next((p["slug"] for p in pages if any(s.get("type") == "articles" for s in p["sections"])), "")
 for a in articles:
-    pending += render("article.html", a["slug"], a["slug"], section=art_section, page_title=a["title"],
+    pending += render("article.html", a["slug"], a["slug"], section=art_section, page_title=a.get("seo_title") or a["title"],
                       page_description=a.get("description") or a["summary"], article=a, articles_slug=art_section).count("[PENDENT]")
 # Textos legals (data/legal.json): avís legal, política de privacitat i política de galetes
 _legal = json.loads((DATA / "legal.json").read_text(encoding="utf-8"))
