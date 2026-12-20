@@ -20,7 +20,7 @@
     {"slug": "contacte-2", "title": "Contacte"}
   ],
   "contact": {
-    "address": "Ronda de Francesc Camprodon, 25, 1r 1a",
+    "address": "Ronda Francesc Camprodon, 25",
     "city": "08500 Vic (Osona)",
     "phone": "623 55 94 08",
     "phone_tel": "+34623559408",
@@ -44,7 +44,7 @@
   "maps": {
     "reviews": "Opinions de pacients i alumnes als nostres perfils de Google Maps.",
     "places": [
-      {"title": "L'Espiral d'Osona", "text": "Ronda de Francesc Camprodon, 25, 1r 1a, Vic (Osona)", "map": "L'Espiral d'Osona - Centre de Psicoteràpia - Carrer d'Ignasi Iglesias, 14"},
+      {"title": "L'Espiral d'Osona", "text": "Ronda Francesc Camprodon, 25, Vic (Osona)", "map": "L'Espiral d'Osona - Centre de Psicoteràpia - Carrer d'Ignasi Iglesias, 14"},
       {"title": "L'Espiral del Prat", "map": "L'espiral, psicolegs i terapeutes, Jaume Casanovas, 177, el prat de llobregat"},
       {"title": "L'Espiral de Barcelona", "map": "Gestalt Mindfulness - L'Espiral - Psicoteràpia i Mindfulness Avinguda del Paral·lel 139 Escala B 1er 4a, 08004 Barcelona"}
     ]
@@ -54,7 +54,7 @@
     "links": [
       {"slug": "", "title": "Inici"},
       {"slug": "psicoterapia-per-a-adults-a-vic-i-on-line", "title": "Psicoteràpia"},
-      {"slug": "terapia-de-parella-a-vic-osona-i-on-line", "title": "Teràpia de parella"},
+      {"slug": "terapia-de-parella-a-vic-osona-i-on-line", "title": "Teràpia de parella"}, {"slug": "psicoleg-vic", "title": "Psicòleg a Vic"},
       {"slug": "mentoria-en-mindfulness", "title": "Mindfulness"},
       {"slug": "sobre-nosaltres", "title": "Sobre nosaltres"},
       {"slug": "articles", "title": "Articles"},
@@ -101,6 +101,7 @@
         {"image": "65-psicoterapia-online.jpg", "alt": "Psicoteràpia online", "title": "Psicoteràpia online", "subtitle": "Siguis on siguis", "text": "La psicoteràpia individual i la de parella també es poden fer online, de la mateixa manera que a la consulta de Vic.", "href": "psicoterapia-per-a-adults-a-vic-i-on-line#psicoterapia-online"},
         {"image": "04-mentoria.jpg", "alt": "Mentoria en Mindfulness a Vic", "title": "Mentoria en Mindfulness", "subtitle": "Presència, consciència i responsabilitat", "text": "Acompanyament per aprendre a practicar l'Atenció Plena i portar-la al dia a dia, per respondre amb més calma i claredat a les dificultats.", "href": "mentoria-en-mindfulness"}
       ]},
+      {"type": "note", "band": "white", "slim": true, "id": "psicoleg-vic", "style": "soft", "icon": "arrow", "title": "Psicoteràpia per a adults a Vic", "paragraphs": ["Un espai professional, proper i confidencial per comprendre què t'està passant, afrontar les dificultats que estàs vivint i trobar noves maneres de relacionar-te amb tu mateix/a i amb el teu entorn."], "buttons": [{"text": "Psicòleg a Vic", "href": "psicoleg-vic", "style": "btn--outline"}]},
       {"type": "list", "band": "dark", "title": "Què et pot aportar la teràpia?", "image": "logo-espiral-blanc.png", "ratio": "logo", "alt": "L'Espiral, psicoteràpia i atenció plena", "items": [
         "Ser més conscient de les teves emocions i pensaments.",
         "Reconèixer què pots fer, i quan i com, davant les dificultats d'ara i les que vinguin.",
@@ -116,12 +117,12 @@
         "mindfulness-per-no-estar-controlat-pels-pensaments",
         "per-que-tenim-creences-que-ens-causen-sofriment"
       ], "link": {"text": "Veure tots els articles", "href": "articles"}},
-      {"type": "cards", "band": "stone", "id": "mindfulness", "title": "Tallers de Mindfulness a Vic i online", "intro": "En directe: presencials a la Ronda de Francesc Camprodon, 25, 1r 1a, de Vic, o online des de casa. Aviat oferirem noves dates: si vols que t'avisem de la propera edició, escriu-nos.", "buttons": [{"text": "Avisa'm de la propera edició", "href": "mailto:lespiral.osona@gmail.com?subject=Avisa%27m%20de%20la%20propera%20edici%C3%B3%20dels%20tallers%20de%20Mindfulness"}], "ratio": "1610", "items": [
+      {"type": "cards", "band": "stone", "id": "mindfulness", "title": "Tallers de Mindfulness a Vic i online", "intro": "En directe: presencials a la Ronda Francesc Camprodon, 25, de Vic, o online des de casa. Aviat oferirem noves dates: si vols que t'avisem de la propera edició, escriu-nos.", "buttons": [{"text": "Avisa'm de la propera edició", "href": "mailto:lespiral.osona@gmail.com?subject=Avisa%27m%20de%20la%20propera%20edici%C3%B3%20dels%20tallers%20de%20Mindfulness"}], "ratio": "1610", "items": [
         {"image": "05-trencant-patrons.jpg", "alt": "Taller Trencant patrons de pensament", "title": "Trencant patrons de pensament", "subtitle": "Entén la teva ment i recupera la teva llibertat", "text": "Moltes reaccions de cada dia neixen de creences que actuen en pilot automàtic i ens esgoten. Taller pràctic per aprendre a reconèixer aquests patrons i a frenar-los abans que t'atrapin.", "href": "trencant-patrons-de-pensament-mindfulness-a-vic"},
         {"image": "06-soroll-mental.jpg", "alt": "Taller Gestiona el soroll mental", "title": "Gestiona el soroll mental", "subtitle": "Frena la reactivitat i recupera el focus", "text": "Quan la ment no para de donar voltes, ens esgotem i reaccionem de manera impulsiva. Pràctiques d'Atenció Plena per fer un pas enrere i observar els pensaments sense deixar-te arrossegar.", "href": "gestiona-el-soroll-mental-mindfulness-a-vic"},
         {"image": "07-desprograma.jpg", "alt": "Taller Desprograma la teva ment", "title": "Desprograma la teva ment", "subtitle": "Allibera't del pes de les inèrcies del passat", "text": "Sovint arrosseguem condicionaments que vam aprendre de petits i que avui ja no ens serveixen. Un espai per entendre d'on venen i començar a deixar-los enrere.", "href": "desprograma-la-teva-ment-mindfulness-a-vic"}
       ]},
-      {"type": "cards", "title": "Tallers de treball corporal a Vic", "intro": "Presencials, a la Ronda de Francesc Camprodon, 25, 1r 1a, de Vic.", "items": [
+      {"type": "cards", "title": "Tallers de treball corporal a Vic", "intro": "Presencials, a la Ronda Francesc Camprodon, 25, de Vic.", "items": [
         {"image": "08-moviment-autentic.jpg", "alt": "El Treball que Reconnecta i Moviment Autèntic a Vic", "title": "El Treball que Reconnecta i Moviment Autèntic", "subtitle": "Quan no tot es pot pensar amb paraules", "text": "Hi ha coses que ens importen o ens preocupen i que costa posar en paraules. Un taller per escoltar què hi diu el cos, a través del moviment i de la presència d'un testimoni.", "href": "moviment-autentic-i-el-treball-que-reconnecta"},
         {"image": "09-ioga-regulacio.jpg", "alt": "Ioga per a la regulació emocional a Vic", "title": "Ioga per a la regulació emocional", "subtitle": "Una pràctica corporal per regular l'estrès, l'ansietat o el bloqueig, i recuperar la sensació de calma i seguretat", "text": "Quan fa temps que vivim amb estrès o ansietat, no n'hi ha prou amb dir-nos que ens hem de relaxar. Una manera lenta i respectuosa de practicar ioga, centrada en escoltar el cos.", "href": "ioga-per-a-la-regulacio-emocional"},
         {"image": "10-espiral-tqr.jpg", "alt": "L'Espiral del Treball que Reconnecta i el Moviment Autèntic", "title": "L'Espiral del Treball que Reconnecta i el Moviment Autèntic", "subtitle": "Del cos individual al cos en relació", "text": "Un recorregut de 8 sessions per explorar amb el cos les preguntes del Treball que Reconnecta, del moviment individual al grup.", "href": "lespiral-del-treball-que-reconnecta-i-el-moviment-autentic"}
