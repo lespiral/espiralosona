@@ -111,11 +111,11 @@
         "Sentir que la teva vida té més sentit."
       ]},
       {"type": "carousel", "id": "ultims-articles", "title": "Últims articles", "slugs": [
-        "la-confianca-i-la-seguretat-com-a-pilars-del-suport-en-la-terapia",
-        "lansietat-com-a-guia-cap-al-mon-emocional",
-        "actitud-del-terapeuta-davant-lansietat",
-        "mindfulness-per-no-estar-controlat-pels-pensaments",
-        "per-que-tenim-creences-que-ens-causen-sofriment"
+        "mapes-mentals-quan-confonem-el-mapa-amb-el-territori",
+        "creences-que-ens-fan-sentir-sols",
+        "es-important-saber-quines-son-les-teves-creences",
+        "per-que-tenim-creences-que-ens-causen-sofriment",
+        "mindfulness-per-no-estar-controlat-pels-pensaments"
       ], "link": {"text": "Veure tots els articles", "href": "articles"}},
       {"type": "cards", "band": "stone", "id": "mindfulness", "title": "Tallers de Mindfulness a Vic i online", "intro": "En directe: presencials a la Ronda Francesc Camprodon, 25, de Vic, o online des de casa. Aviat oferirem noves dates: si vols que t'avisem de la propera edició, escriu-nos.", "buttons": [{"text": "Avisa'm de la propera edició", "href": "mailto:lespiral.osona@gmail.com?subject=Avisa%27m%20de%20la%20propera%20edici%C3%B3%20dels%20tallers%20de%20Mindfulness"}], "ratio": "1610", "items": [
         {"image": "05-trencant-patrons.jpg", "alt": "Taller Trencant patrons de pensament", "title": "Trencant patrons de pensament", "subtitle": "Entén la teva ment i recupera la teva llibertat", "text": "Moltes reaccions de cada dia neixen de creences que actuen en pilot automàtic i ens esgoten. Taller pràctic per aprendre a reconèixer aquests patrons i a frenar-los abans que t'atrapin.", "href": "trencant-patrons-de-pensament-mindfulness-a-vic"},
