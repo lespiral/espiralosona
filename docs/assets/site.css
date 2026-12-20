@@ -448,6 +448,9 @@ main{padding-top:var(--topbar)}
 .article__body h2{font-family:var(--serif);font-weight:500;font-size:clamp(24px,2.8vw,30px);line-height:1.25;color:var(--ink);margin:1.8em 0 .6em}
 .article__body h3{font-size:20px;margin:1.5em 0 .5em;color:var(--c800)}
 .article__body a{color:var(--c700);text-decoration:underline;text-underline-offset:2px}
+.article__body ul{padding-left:1.2em;margin:0 0 1.1em}
+.article__body li{margin-bottom:.6em}
+.article__video{margin:1.6em 0 1em}
 .article__note{margin-top:2em!important;padding:20px 24px;background:var(--c50);border-left:3px solid var(--c400);border-radius:var(--radius);font-size:17px}
 @media (max-width:600px){.article__head{padding-top:40px}.article__body{font-size:17px}}
 
