@@ -98,4 +98,28 @@
     focusable();
     window.addEventListener('resize', function () { focusable(); mark(); });
   });
+  // Carrusel d'articles: les fletxes desplacen les targetes; sense JavaScript es pot lliscar igualment
+  Array.prototype.forEach.call(document.querySelectorAll('[data-carousel]'), function (c) {
+    var tr = c.querySelector('.carousel__track');
+    var prev = c.querySelector('[data-carousel-prev]');
+    var next = c.querySelector('[data-carousel-next]');
+    if (!tr || !prev || !next) return;
+    var upd = function () {
+      var max = tr.scrollWidth - tr.clientWidth;
+      c.classList.toggle('carousel--fits', max <= 4);
+      prev.disabled = tr.scrollLeft <= 4;
+      next.disabled = tr.scrollLeft >= max - 4;
+    };
+    var step = function (d) {
+      var it = tr.querySelector('.carousel__item');
+      var w = it ? it.getBoundingClientRect().width + 24 : tr.clientWidth;
+      var n = Math.max(1, Math.floor(tr.clientWidth / w));
+      tr.scrollBy({ left: d * w * n, behavior: 'smooth' });
+    };
+    prev.addEventListener('click', function () { step(-1); });
+    next.addEventListener('click', function () { step(1); });
+    tr.addEventListener('scroll', upd, { passive: true });
+    window.addEventListener('resize', upd);
+    upd();
+  });
 })();

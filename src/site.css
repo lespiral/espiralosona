@@ -515,3 +515,20 @@ main{padding-top:var(--topbar)}
   .igr .ig:not(:last-child)::after{display:none}
   .igdots{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:14px}
 }
+
+/* Carrusel d'articles (portada) */
+.carousel{position:relative}
+.carousel__track{list-style:none;margin:0;padding:4px 2px 20px;display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.carousel__track:focus-visible{outline:2px solid var(--c600);outline-offset:4px;border-radius:var(--radius-lg)}
+.carousel__item{flex:0 0 calc((100% - 48px)/3);scroll-snap-align:start;min-width:0}
+@media (max-width:900px){.carousel__item{flex-basis:calc((100% - 24px)/2)}}
+@media (max-width:640px){.carousel__item{flex-basis:84%}}
+.carousel__nav{display:flex;justify-content:center;gap:14px;margin-top:6px}
+.carousel__btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--c700);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:var(--shadow);transition:box-shadow .2s,opacity .2s}
+.carousel__btn:hover{box-shadow:var(--shadow-hover)}
+.carousel__btn:disabled{opacity:.35;cursor:default;box-shadow:none}
+.carousel__btn--prev svg{transform:rotate(180deg)}
+.carousel__btn svg{width:20px;height:20px}
+.carousel--fits .carousel__nav{display:none}
+.carousel__all{text-align:center;margin:26px 0 0}
+@media (prefers-reduced-motion:reduce){.carousel__track{scroll-behavior:auto}}

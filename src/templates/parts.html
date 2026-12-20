@@ -91,7 +91,7 @@
 
 {% macro section(s, root) -%}
 {% set band = s.band or 'white' %}
-{% set wide = s.type in ('cards', 'maps', 'help', 'video', 'team', 'steps', 'app') or (s.type == 'text' and s.image) or (s.type == 'list' and band == 'dark') %}
+{% set wide = s.type in ('cards', 'maps', 'help', 'video', 'team', 'steps', 'app', 'carousel') or (s.type == 'text' and s.image) or (s.type == 'list' and band == 'dark') %}
 <section class="band band--{{ band }} band--{{ s.type }}{% if s.slim %} band--slim{% endif %}" id="{{ s.id }}"{% if s.title %} aria-labelledby="h-{{ s.id }}"{% endif %}>
   <div class="wrap{% if not wide %} wrap--narrow{% endif %}">
 
@@ -218,6 +218,30 @@
       </div>
     {% elif s.type == 'articles' %}
       {% if articles %}{{ article_cards(articles, root) }}{% else %}<p class="band__intro">Aviat hi trobaràs els primers articles.</p>{% endif %}
+    {% elif s.type == 'carousel' %}
+      {# Carrusel d'articles (portada): "slugs" = adreces dels articles, en l'ordre que es volen veure; "link" = enllaç final {text, href} #}
+      <div class="carousel reveal" data-carousel>
+        <ul class="carousel__track" tabindex="0" aria-label="{{ s.title or 'Articles' }}">
+          {% for sl in s.slugs %}{% for a in articles if a.slug == sl %}
+          <li class="post carousel__item">
+            <a class="post__link" href="{{ root }}{{ a.slug }}/">
+              {% if a.image %}<span class="post__img">{{ img(a.image, a.image_alt or '', '169') }}</span>{% endif %}
+              <span class="post__body">
+                <time class="post__date" datetime="{{ a.date }}">{{ a.date_text }}</time>
+                <span class="post__title">{{ a.title }}</span>
+                <span class="post__summary">{{ a.summary }}</span>
+                <span class="post__more">Llegeix l'article {{ icon('arrow') }}</span>
+              </span>
+            </a>
+          </li>
+          {% endfor %}{% endfor %}
+        </ul>
+        <div class="carousel__nav">
+          <button type="button" class="carousel__btn carousel__btn--prev" data-carousel-prev aria-label="Articles anteriors">{{ icon('arrow') }}</button>
+          <button type="button" class="carousel__btn carousel__btn--next" data-carousel-next aria-label="Articles següents">{{ icon('arrow') }}</button>
+        </div>
+      </div>
+      {% if s.link %}<p class="carousel__all"><a class="btn btn--primary" href="{{ link_href(s.link.href, root) }}">{{ s.link.text }}</a></p>{% endif %}
     {% elif s.type == 'video' %}
       <ul class="videos">
         {% for v in s["items"] %}{% set yid = v.youtube|ytid %}
