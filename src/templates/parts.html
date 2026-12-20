@@ -162,6 +162,8 @@
         {% elif pr.image %}<div class="promo__media">{{ img(pr.image, pr.alt or '', '1610') }}</div>{% endif %}
       </div>
       {% endif %}
+      {# "between": frase de pas entre la targeta ampla (promo) i les targetes: separa el grup especial dels cursos per separat #}
+      {% if s.between %}<p class="between reveal">{{ s.between }}<span class="between__i" aria-hidden="true">{{ icon('caret') }}</span></p>{% endif %}
       {{ cards(s, root) }}
     {% elif s.type == 'list' %}
       {% if band == 'dark' %}

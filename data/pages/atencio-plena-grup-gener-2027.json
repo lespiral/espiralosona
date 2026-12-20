@@ -67,12 +67,6 @@
       "buttons": [
         {"text": "Contacta amb nosaltres", "href": "contacte-2", "style": "btn--outline"}
       ]},
-    {"type": "note", "band": "white", "slim": true, "id": "altra-pagina", "style": "soft", "icon": "arrow", "title": "Prefereixes començar quan et vagi bé?", "paragraphs": [
-        "Si no t'encaixa el grup de gener, hi ha la versió al teu ritme: hi entres el dia que vulguis."
-      ],
-      "buttons": [
-        {"text": "Veure la versió al teu ritme", "href": "atencio-plena-ritme-personal", "style": "btn--outline"}
-      ]},
     {"type": "cta", "band": "dark", "html": true, "id": "apunta-t-hi", "title": "Si et va bé, t'hi pots apuntar", "paragraphs": [
         "És gratuït. Si un dia no pots, no passa res: hi pots tornar quan et vagi bé.",
         "Enllaç directe d'inscripció: <a href=\"https://espiral-elara-social.thinkific.com/enroll/3982214\" rel=\"noopener\">espiral-elara-social.thinkific.com/enroll/3982214</a>"
