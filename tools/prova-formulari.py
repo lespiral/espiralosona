@@ -75,7 +75,7 @@ async def main(shots, repo):
 
             async def omple(pg):
                 await pg.fill("#cf-nom", "Prova")
-                await pg.fill("#cf-correu", "prova@exemple.cat")
+                await pg.fill("#cf-email", "prova@exemple.cat")
                 await pg.fill("#cf-missatge", "Missatge de prova")
                 await pg.check("#cf-privacitat")
 
@@ -97,10 +97,10 @@ async def main(shots, repo):
             check(not sent, "en blanc no s'envia res")
             await foto(pg, "2-errors")
             await omple(pg)
-            await pg.fill("#cf-correu", "prova@exemple")
+            await pg.fill("#cf-email", "prova@exemple")
             await pg.click(".cform__send")
-            check(not sent and await pg.get_attribute("#cf-correu", "aria-invalid") == "true", "correu mal escrit: no s'envia")
-            await pg.fill("#cf-correu", "prova@exemple.cat")
+            check(not sent and await pg.get_attribute("#cf-email", "aria-invalid") == "true", "correu mal escrit: no s'envia")
+            await pg.fill("#cf-email", "prova@exemple.cat")
             await pg.uncheck("#cf-privacitat")
             await pg.click(".cform__send")
             check(not sent and "casella de privacitat" in await pg.inner_text(".cform__status"), "sense la casella: no s'envia")
@@ -157,7 +157,7 @@ async def main(shots, repo):
             for _ in range(6):
                 order.append(await pg.evaluate("document.activeElement.id || document.activeElement.className"))
                 await pg.keyboard.press("Tab")
-            check("cf-empresa" not in order and order[:5] == ["cf-nom", "cf-correu", "cf-telefon", "cf-missatge", "cf-privacitat"], "amb teclat, en ordre i sense la trampa")
+            check("cf-empresa" not in order and order[:5] == ["cf-nom", "cf-email", "cf-telefon", "cf-missatge", "cf-privacitat"], "amb teclat, en ordre i sense la trampa")
             check(not errs, f"errors de JavaScript: {errs}")
             await pg.close()
             await ctx.close()

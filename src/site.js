@@ -75,7 +75,7 @@
       limit: 'Hem rebut massa enviaments seguits. Torna-ho a provar d\u2019aquí a una estona o truca\u2019ns al ' + d.phone + '.',
       altres: 'Ara mateix no hem pogut enviar el missatge. El teu text continua aquí. Truca\u2019ns al ' + d.phone + ' o escriu-nos a ' + d.email + '.'
     };
-    var fields = ['nom', 'correu', 'missatge', 'privacitat'];
+    var fields = ['nom', 'email', 'missatge', 'privacitat'];
     function valid(el) {
       if (el.type === 'checkbox') return el.checked;
       var v = el.value.trim();
@@ -124,7 +124,7 @@
         body.set('lang', 'ca');
         body.set('pagina', d.pagina);
         body.set('t', String(Math.floor((Date.now() - loadedAt) / 1000)));
-        var mail = form.elements.correu.value.trim();
+        var mail = form.elements.email.value.trim();
         var stop = window.AbortController ? new AbortController() : null;
         var timer = stop ? setTimeout(function () { stop.abort(); }, 30000) : null;
         fetch(d.endpoint, { method: 'POST', body: body, signal: stop ? stop.signal : undefined })
