@@ -59,6 +59,89 @@
       a.replaceWith(f);
     });
   });
+  // Formulari de contacte: envia al servei (Google Apps Script) i només diu que ha anat bé si respon {ok:true}. No desa res al navegador.
+  var loadedAt = Date.now();
+  Array.prototype.forEach.call(document.querySelectorAll('[data-contact-form]'), function (form) {
+    var send = form.querySelector('.cform__send');
+    var status = form.querySelector('.cform__status');
+    var done = form.parentNode.querySelector('.cform__done');
+    var d = form.dataset;
+    var label = send.textContent;
+    var busy = false;
+    send.disabled = false;
+    var texts = {
+      dades: 'Revisa els camps marcats.',
+      privacitat: 'Marca la casella de privacitat per poder enviar.',
+      limit: 'Hem rebut massa enviaments seguits. Torna-ho a provar d\u2019aquí a una estona o truca\u2019ns al ' + d.phone + '.',
+      altres: 'Ara mateix no hem pogut enviar el missatge. El teu text continua aquí. Truca\u2019ns al ' + d.phone + ' o escriu-nos a ' + d.email + '.'
+    };
+    var fields = ['nom', 'email', 'missatge', 'privacitat'];
+    function valid(el) {
+      if (el.type === 'checkbox') return el.checked;
+      var v = el.value.trim();
+      if (el.type === 'email') return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+      return v !== '';
+    }
+    function mark(el, ok) {
+      var e = form.querySelector('#' + el.id + '-error');
+      if (ok) { el.removeAttribute('aria-invalid'); e.hidden = true; e.textContent = ''; }
+      else { el.setAttribute('aria-invalid', 'true'); e.textContent = e.getAttribute('data-msg'); e.hidden = false; }
+    }
+    fields.forEach(function (n) {
+      var el = form.elements[n];
+      el.addEventListener(el.type === 'checkbox' ? 'change' : 'input', function () {
+        if (el.getAttribute('aria-invalid') && valid(el)) mark(el, true);
+      });
+    });
+    function fail(code) {
+      busy = false;
+      send.disabled = false;
+      send.textContent = label;
+      status.textContent = texts[code] || texts.altres;
+    }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (busy) return;
+      status.textContent = '';
+      var first = null;
+      fields.forEach(function (n) {
+        var el = form.elements[n], ok = valid(el);
+        mark(el, ok);
+        if (!ok && !first) first = el;
+      });
+      if (first) {
+        status.textContent = first.name === 'privacitat' ? texts.privacitat : texts.dades;
+        first.focus();
+        return;
+      }
+      busy = true;
+      send.disabled = true;
+      send.textContent = 'Enviant…';
+      // El servei ignora els enviaments fets abans de 3 segons: s'espera fins llavors
+      setTimeout(function () {
+        var body = new URLSearchParams(new FormData(form));
+        body.set('web', d.web);
+        body.set('lang', 'ca');
+        body.set('pagina', d.pagina);
+        body.set('t', String(Math.floor((Date.now() - loadedAt) / 1000)));
+        var mail = form.elements.email.value.trim();
+        var stop = window.AbortController ? new AbortController() : null;
+        var timer = stop ? setTimeout(function () { stop.abort(); }, 30000) : null;
+        fetch(d.endpoint, { method: 'POST', body: body, signal: stop ? stop.signal : undefined })
+          .then(function (r) { return r.json(); })
+          .then(function (res) {
+            clearTimeout(timer);
+            if (!res || res.ok !== true) { fail(res && res.error); return; }
+            form.hidden = true;
+            done.textContent = 'Missatge enviat. T\u2019hem enviat un correu de confirmació a ' + mail + '. Si no el veus, mira la carpeta de correu brossa.';
+            done.hidden = false;
+            done.focus();
+          })
+          .catch(function () { clearTimeout(timer); fail('altres'); });
+      }, Math.max(0, 3000 - (Date.now() - loadedAt)));
+    });
+  });
+
   // Carrusel de la targeta «Grup especial» (mòbil): només marca el puntet del pas visible; els textos ja són a l'HTML
   Array.prototype.forEach.call(document.querySelectorAll('.igr'), function (list) {
     var dots = list.parentNode.querySelectorAll('.igdots i');
