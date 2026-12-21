@@ -76,6 +76,7 @@ async def main(shots, repo):
             async def omple(pg):
                 await pg.fill("#cf-nom", "Prova")
                 await pg.fill("#cf-email", "prova@exemple.cat")
+                await pg.fill("#cf-telefon", "600 000 000")
                 await pg.fill("#cf-missatge", "Missatge de prova")
                 await pg.check("#cf-privacitat")
 
@@ -92,7 +93,7 @@ async def main(shots, repo):
             await pg.screenshot(path=str(shots / f"0-pagina-{name}.png"), full_page=True,
                                 style=".topbar{position:absolute}.wa-float{display:none}.js .reveal{opacity:1;transform:none;transition:none}")
             await pg.click(".cform__send")
-            check(await pg.locator("[aria-invalid=true]").count() == 4, "en blanc: 4 camps marcats")
+            check(await pg.locator("[aria-invalid=true]").count() == 5, "en blanc: 5 camps marcats")
             check(await pg.evaluate("document.activeElement.id") == "cf-nom", "el focus va al primer camp erroni")
             check(not sent, "en blanc no s'envia res")
             await foto(pg, "2-errors")
@@ -101,6 +102,17 @@ async def main(shots, repo):
             await pg.click(".cform__send")
             check(not sent and await pg.get_attribute("#cf-email", "aria-invalid") == "true", "correu mal escrit: no s'envia")
             await pg.fill("#cf-email", "prova@exemple.cat")
+            check(await pg.get_attribute("#cf-telefon", "required") is not None and "(opcional)" not in await pg.inner_text("label[for=cf-telefon]") and "Per si cal trucar-te" in await pg.inner_text("#cf-telefon-help"), "telèfon obligatori, sense «(opcional)» i amb l'ajuda")
+            for tel, msg in [("", "Escriu el teu telèfon."), ("12345678", "Escriu un telèfon vàlid"), ("1234567890123456", "Escriu un telèfon vàlid"), ("600000000 tarda", "Escriu un telèfon vàlid")]:
+                await pg.fill("#cf-telefon", tel)
+                await pg.click(".cform__send")
+                check(not sent and (await pg.inner_text("#cf-telefon-error")).startswith(msg), f"telèfon «{tel}»: no s'envia, «{msg}»")
+            for tel in ["600000000", "+34 600-000-000", "(+34) 93.000.00.00", "123456789012345"]:
+                await pg.fill("#cf-telefon", tel)
+                check(await pg.locator("#cf-telefon-error").is_hidden(), f"telèfon «{tel}»: vàlid")
+                await pg.fill("#cf-telefon", "1")
+                await pg.click(".cform__send")
+            await pg.fill("#cf-telefon", "600 000 000")
             await pg.uncheck("#cf-privacitat")
             await pg.click(".cform__send")
             check(not sent and "casella de privacitat" in await pg.inner_text(".cform__status"), "sense la casella: no s'envia")

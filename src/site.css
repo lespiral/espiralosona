@@ -348,6 +348,7 @@ main{padding-top:var(--topbar)}
 .cform__check{display:flex;gap:12px;align-items:flex-start;min-height:44px;font-weight:400!important;font-size:16px;line-height:1.5}
 .cform__check input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--c700)}
 .cform__error{color:#a3341f;font-size:14.5px}
+.cform__help{font-size:14.5px;color:var(--muted)}
 .cform__status:empty{display:none}
 .cform__status{color:#a3341f;font-weight:500}
 .cform__send{min-height:48px;justify-self:start}
