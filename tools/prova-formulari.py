@@ -1,0 +1,171 @@
+#!/usr/bin/env python3
+"""Prova el formulari de contacte amb un servei simulat: no surt res d'aquest ordinador.
+
+Ús:  python3 tools/prova-formulari.py [carpeta-de-captures]
+
+Fa una còpia temporal del repositori, hi posa una adreça de servei falsa i un text de privacitat
+marcat [PENDENT], genera la web i prova /contacte-2/ en mòbil i en ordinador.
+"""
+import asyncio, functools, json, shutil, subprocess, sys, tempfile, threading
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from pathlib import Path
+from urllib.parse import urlparse, parse_qs
+
+ROOT = Path(__file__).resolve().parent.parent
+PORT = 8766
+ENDPOINT = "https://servei-simulat.invalid/exec"
+
+
+class Quiet(SimpleHTTPRequestHandler):
+    def log_message(self, *a):
+        pass
+
+
+def prepara(tmp):
+    repo = Path(tmp) / "repo"
+    shutil.copytree(ROOT, repo, ignore=shutil.ignore_patterns(".git", "docs", "captures"))
+    f = repo / "data" / "site.json"
+    site = json.loads(f.read_text(encoding="utf-8"))
+    site["form"].update(endpoint=ENDPOINT, privacy="[PENDENT: text de privacitat]")
+    f.write_text(json.dumps(site, ensure_ascii=False), encoding="utf-8")
+    subprocess.run([sys.executable, "build.py"], cwd=repo, check=True, stdout=subprocess.DEVNULL)
+    return repo
+
+
+async def main(shots, repo):
+    from playwright.async_api import async_playwright
+    srv = ThreadingHTTPServer(("127.0.0.1", PORT), functools.partial(Quiet, directory=str(repo / "docs")))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    fails = []
+
+    def check(ok, what):
+        print(("  bé    " if ok else "  MALAMENT ") + what)
+        if not ok:
+            fails.append(what)
+
+    async with async_playwright() as p:
+        b = await p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
+        for name, w, h, mobile in [("ordinador", 1440, 900, False), ("mobil", 390, 844, True)]:
+            print(name)
+            sent, answer = [], {"body": {"ok": True}}
+
+            async def route(r):
+                url = r.request.url
+                if url == ENDPOINT:
+                    sent.append(parse_qs(r.request.post_data or "", keep_blank_values=True))
+                    if answer["body"] is None:
+                        return await r.abort()
+                    return await r.fulfill(status=200, content_type="application/json",
+                                           headers={"Access-Control-Allow-Origin": "*"}, body=json.dumps(answer["body"]))
+                if urlparse(url).hostname in ("localhost", "127.0.0.1"):
+                    return await r.continue_()
+                return await r.abort()
+
+            ctx = await b.new_context(viewport={"width": w, "height": h}, is_mobile=mobile, has_touch=mobile)
+            await ctx.route("**/*", route)
+            errs = []
+
+            async def obre():
+                pg = await ctx.new_page()
+                pg.on("pageerror", lambda e: errs.append(str(e)))
+                await pg.goto(f"http://localhost:{PORT}/contacte-2/")
+                await pg.locator("#formulari").scroll_into_view_if_needed()
+                await pg.wait_for_timeout(1100)
+                return pg
+
+            async def omple(pg):
+                await pg.fill("#cf-nom", "Prova")
+                await pg.fill("#cf-correu", "prova@exemple.cat")
+                await pg.fill("#cf-missatge", "Missatge de prova")
+                await pg.check("#cf-privacitat")
+
+            async def foto(pg, fn):
+                shots.mkdir(parents=True, exist_ok=True)
+                await pg.locator("#formulari").screenshot(path=str(shots / f"{fn}-{name}.png"),
+                                                        style=".topbar,.wa-float{display:none}")
+
+            pg = await obre()
+            await foto(pg, "1-buit")
+            await pg.screenshot(path=str(shots / f"0-pagina-{name}.png"), full_page=True,
+                                style=".topbar{position:absolute}.wa-float{display:none}.js .reveal{opacity:1;transform:none;transition:none}")
+            await pg.click(".cform__send")
+            check(await pg.locator("[aria-invalid=true]").count() == 4, "en blanc: 4 camps marcats")
+            check(await pg.evaluate("document.activeElement.id") == "cf-nom", "el focus va al primer camp erroni")
+            check(not sent, "en blanc no s'envia res")
+            await foto(pg, "2-errors")
+            await omple(pg)
+            await pg.fill("#cf-correu", "prova@exemple")
+            await pg.click(".cform__send")
+            check(not sent and await pg.get_attribute("#cf-correu", "aria-invalid") == "true", "correu mal escrit: no s'envia")
+            await pg.fill("#cf-correu", "prova@exemple.cat")
+            await pg.uncheck("#cf-privacitat")
+            await pg.click(".cform__send")
+            check(not sent and "casella de privacitat" in await pg.inner_text(".cform__status"), "sense la casella: no s'envia")
+
+            for code, start in [("limit", "Hem rebut massa"), ("quota", "Ara mateix no"), ("servidor", "Ara mateix no"), (None, "Ara mateix no")]:
+                answer["body"] = {"ok": False, "error": code} if code else None
+                await pg.check("#cf-privacitat")
+                await pg.click(".cform__send")
+                await pg.wait_for_function("document.querySelector('.cform__status').textContent && !document.querySelector('.cform__send').disabled", timeout=8000)
+                ok = (await pg.inner_text(".cform__status")).startswith(start) and await pg.input_value("#cf-missatge") == "Missatge de prova"
+                check(ok and await pg.locator(".cform__done").is_hidden(), f"error {code or 'sense connexió'}: avís i el text es conserva")
+            await foto(pg, "3-error-servei")
+            await pg.close()
+
+            # Enviament ràpid (abans de 3 s) que va bé
+            sent.clear()
+            answer["body"] = {"ok": True}
+            pg = await obre()
+            await omple(pg)
+            await pg.click(".cform__send")
+            await pg.wait_for_timeout(200)
+            check(await pg.inner_text(".cform__send") == "Enviant…" and await pg.is_disabled(".cform__send"), "mentre envia: botó desactivat")
+            await pg.wait_for_selector(".cform__done:not([hidden])", timeout=8000)
+            d = sent[0]
+            check(len(sent) == 1 and d.get("web") == ["espiralosona.com"] and d.get("lang") == ["ca"] and d.get("pagina") == ["/contacte-2/"], "camps ocults web, lang i pagina")
+            check(int(d["t"][0]) >= 3 and d.get("empresa") == [""], f"t={d['t'][0]} (mínim 3) i trampa buida")
+            print("        camps enviats:", ", ".join(sorted(d)))
+            check(await pg.locator(".cform").is_hidden() and await pg.evaluate("document.activeElement.classList.contains('cform__done')"), "èxit: substitueix el formulari i rep el focus")
+            check(await pg.evaluate("localStorage.length + sessionStorage.length + document.cookie.length") == 0, "no es desa res al navegador")
+            await foto(pg, "4-enviat")
+            await pg.close()
+
+            pg = await obre()
+            m = await pg.evaluate("""() => ({
+              lletra: Math.min(...[...document.querySelectorAll('.cform input:not([type=checkbox]):not([tabindex]), .cform textarea')].map(e => parseFloat(getComputedStyle(e).fontSize))),
+              boto: document.querySelector('.cform__send').getBoundingClientRect().height,
+              lateral: document.documentElement.scrollWidth > document.documentElement.clientWidth,
+              h1: document.querySelectorAll('h1').length})""")
+            check(m["lletra"] >= 16 and m["boto"] >= 44, f"lletra {m['lletra']} px, botó {round(m['boto'])} px")
+            check(not m["lateral"], "sense scroll lateral")
+            check(m["h1"] == 1, "un sol H1")
+            await pg.focus("#cf-nom")
+            order = []
+            for _ in range(6):
+                order.append(await pg.evaluate("document.activeElement.id || document.activeElement.className"))
+                await pg.keyboard.press("Tab")
+            check("cf-empresa" not in order and order[:5] == ["cf-nom", "cf-correu", "cf-telefon", "cf-missatge", "cf-privacitat"], "amb teclat, en ordre i sense la trampa")
+            check(not errs, f"errors de JavaScript: {errs}")
+            await pg.close()
+            await ctx.close()
+
+            ctx = await b.new_context(viewport={"width": w, "height": h}, java_script_enabled=False)
+            await ctx.route("**/*", route)
+            pg = await ctx.new_page()
+            await pg.goto(f"http://localhost:{PORT}/contacte-2/")
+            check(await pg.locator(".cform").is_hidden() and await pg.locator(".cform-nojs").is_visible(), "sense JavaScript: correu i telèfon en lloc del formulari")
+            await ctx.close()
+        await b.close()
+    srv.shutdown()
+    print("Tot bé" if not fails else f"{len(fails)} problemes")
+    return 1 if fails else 0
+
+
+if __name__ == "__main__":
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = prepara(tmp)
+        out = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(tmp) / "captures"
+        code = asyncio.run(main(out, repo))
+        r = subprocess.run([sys.executable, "tools/proves.py"], cwd=repo, capture_output=True, text=True)
+        print("Totes les pàgines (tools/proves.py):", r.stdout[-900:], r.stderr[-900:])
+    sys.exit(code)

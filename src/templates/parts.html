@@ -286,6 +286,46 @@
           {% for p in c.hours_notes %}<p class="hours__note">{{ p }}</p>{% endfor %}
         </div>
       </div>
+    {% elif s.type == 'form' %}
+      {# Formulari de contacte (src/site.js l'envia al servei). Sense JavaScript surten el telèfon i el correu. #}
+      {% set c = site.contact %}
+      {% set f = site.form %}
+      <p class="cform-nojs">Escriu-nos a <a href="mailto:{{ c.email }}">{{ c.email }}</a> o truca'ns al <a href="tel:{{ c.phone_tel }}">{{ c.phone }}</a>.</p>
+      <form class="cform" method="post" novalidate data-contact-form data-endpoint="{{ f.endpoint }}" data-web="{{ f.web }}" data-pagina="/{{ page.slug }}/" data-phone="{{ c.phone }}" data-phone-tel="{{ c.phone_tel }}" data-email="{{ c.email }}">
+        <div class="cform__field">
+          <label for="cf-nom">Nom</label>
+          <input id="cf-nom" name="nom" type="text" autocomplete="name" required aria-describedby="cf-nom-error">
+          <p class="cform__error" id="cf-nom-error" data-msg="Escriu el teu nom." hidden></p>
+        </div>
+        <div class="cform__field">
+          <label for="cf-correu">Correu electrònic</label>
+          <input id="cf-correu" name="correu" type="email" autocomplete="email" required aria-describedby="cf-correu-error">
+          <p class="cform__error" id="cf-correu-error" data-msg="Escriu un correu vàlid, com nom@exemple.cat." hidden></p>
+        </div>
+        <div class="cform__field">
+          <label for="cf-telefon">Telèfon <span class="cform__opt">(opcional)</span></label>
+          <input id="cf-telefon" name="telefon" type="tel" autocomplete="tel">
+        </div>
+        <div class="cform__field">
+          <label for="cf-missatge">Missatge</label>
+          <textarea id="cf-missatge" name="missatge" rows="6" required aria-describedby="cf-missatge-error"></textarea>
+          <p class="cform__error" id="cf-missatge-error" data-msg="Escriu el missatge." hidden></p>
+        </div>
+        <div class="cform__trap" aria-hidden="true">
+          <label for="cf-empresa">Empresa</label>
+          <input id="cf-empresa" name="empresa" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="cform__field">
+          <label class="cform__check" for="cf-privacitat">
+            <input id="cf-privacitat" name="privacitat" type="checkbox" value="si" required aria-describedby="cf-privacitat-error">
+            <span>{{ f.privacy|safe }}</span>
+          </label>
+          <p class="cform__error" id="cf-privacitat-error" data-msg="Marca la casella de privacitat per poder enviar." hidden></p>
+        </div>
+        <p class="cform__status" aria-live="polite"></p>
+        <button class="btn btn--primary cform__send" type="submit" disabled>Envia el missatge</button>
+      </form>
+      <div class="cform__done" tabindex="-1" hidden></div>
     {% elif s.type == 'maps' %}
       {% set m = site.maps %}
       <p class="opinions reveal"><span class="stars" aria-hidden="true">★★★★★</span><span>{{ m.reviews }}</span></p>

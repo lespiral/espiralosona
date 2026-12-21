@@ -31,7 +31,7 @@ ICONS = json.loads((SRC / "icons.json").read_text(encoding="utf-8"))
 
 # Tipus de secció que saben pintar les plantilles (src/templates/parts.html, macro «section»)
 SECTION_TYPES = {"text", "cards", "list", "faq", "note", "cta", "actions", "contact", "maps", "help",
-                 "quote", "steps", "video", "team", "articles", "carousel", "app"}
+                 "quote", "steps", "video", "team", "articles", "carousel", "app", "form"}
 
 errors = []
 pending_imgs = {}     # fitxer → {"orig": ..., "pages": set()}
@@ -101,6 +101,10 @@ def htmlify(v):
 
 def prepare_sections(sections, where):
     ids = []
+    # El formulari de contacte només surt si a data/site.json ("form") hi ha l'adreça del servei i el text de privacitat
+    form = site.get("form") or {}
+    if not (form.get("endpoint") and form.get("privacy")):
+        sections = [s for s in sections or [] if s.get("type") != "form"]
     for i, s in enumerate(sections or []):
         t = s.get("type")
         if t not in SECTION_TYPES:

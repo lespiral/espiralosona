@@ -332,6 +332,30 @@ main{padding-top:var(--topbar)}
 .hours strong{color:#fff;font-weight:500}
 .hours__note{margin-top:16px;color:#fff;font-weight:500}
 
+/* Formulari de contacte */
+.cform,.cform__done{max-width:640px;margin:0 auto}
+.cform{display:none;gap:20px}
+.js .cform{display:grid}
+.cform-nojs{text-align:center}
+.js .cform-nojs{display:none}
+.cform [hidden],.cform[hidden],.cform__done[hidden]{display:none}
+.cform__field{display:grid;gap:6px}
+.cform label{font-weight:500;color:var(--ink)}
+.cform__opt{font-weight:400;color:var(--muted)}
+.cform input:not([type=checkbox]),.cform textarea{width:100%;min-width:0;font:400 16px/1.5 var(--sans);color:var(--ink);background:var(--paper);border:1px solid #8a847e;border-radius:7px;padding:11px 13px}
+.cform textarea{resize:vertical;min-height:150px}
+.cform [aria-invalid=true]{border-color:#a3341f!important;outline-color:#a3341f}
+.cform__check{display:flex;gap:12px;align-items:flex-start;min-height:44px;font-weight:400!important;font-size:16px;line-height:1.5}
+.cform__check input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--c700)}
+.cform__error{color:#a3341f;font-size:14.5px}
+.cform__status:empty{display:none}
+.cform__status{color:#a3341f;font-weight:500}
+.cform__send{min-height:48px;justify-self:start}
+.cform__send:disabled{opacity:.65;cursor:default;transform:none}
+.cform__trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cform__done{background:var(--c50);border:1px solid var(--c100);border-radius:var(--radius-lg);padding:26px 28px;color:var(--c900);font-size:18px}
+@media (max-width:640px){.cform__send{justify-self:stretch}.cform__done{padding:22px}}
+
 /* Mapes */
 .opinions{display:flex;gap:12px;align-items:center;justify-content:center;text-align:center;font:400 clamp(19px,2.2vw,23px)/1.45 var(--serif);color:var(--c900);max-width:760px;margin:0 auto 42px;text-wrap:balance}
 .stars{color:var(--star);letter-spacing:2px;font-size:18px;white-space:nowrap}
