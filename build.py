@@ -101,9 +101,10 @@ def htmlify(v):
 
 def prepare_sections(sections, where):
     ids = []
-    # El formulari de contacte només surt si a data/site.json ("form") hi ha l'adreça del servei i el text de privacitat
+    # El formulari de contacte només surt si a data/site.json ("form") hi ha l'adreça del servei i el text de privacitat,
+    # i "visible" no és false (serveix per amagar-lo sense esborrar res)
     form = site.get("form") or {}
-    if not (form.get("endpoint") and form.get("privacy") and form.get("note")):
+    if form.get("visible") is False or not (form.get("endpoint") and form.get("privacy") and form.get("note")):
         sections = [s for s in sections or [] if s.get("type") != "form"]
     for i, s in enumerate(sections or []):
         t = s.get("type")

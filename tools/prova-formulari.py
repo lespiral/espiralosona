@@ -26,7 +26,7 @@ def prepara(tmp):
     shutil.copytree(ROOT, repo, ignore=shutil.ignore_patterns(".git", "docs", "captures"))
     f = repo / "data" / "site.json"
     site = json.loads(f.read_text(encoding="utf-8"))
-    site["form"].update(endpoint=ENDPOINT)
+    site["form"].update(endpoint=ENDPOINT, visible=True)
     f.write_text(json.dumps(site, ensure_ascii=False), encoding="utf-8")
     subprocess.run([sys.executable, "build.py"], cwd=repo, check=True, stdout=subprocess.DEVNULL)
     return repo
