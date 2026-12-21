@@ -81,7 +81,7 @@
       var v = el.value.trim();
       if (el.type === 'email') return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
       // Telèfon: de 9 a 15 xifres; s'hi admeten espais, +, guions, punts, barres i parèntesis
-      if (el.type === 'tel') { var n = v.replace(/\D/g, '').length; return /^[+\d\s().\/-]+$/.test(v) && n >= 9 && n <= 15; }
+      if (el.type === 'tel') { var n = v.replace(/\D/g, '').length; return /^[+\d\s().-]+$/.test(v) && n >= 9 && n <= 15; }
       return v !== '';
     }
     function mark(el, ok) {

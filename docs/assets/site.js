@@ -75,17 +75,19 @@
       limit: 'Hem rebut massa enviaments seguits. Torna-ho a provar d\u2019aquí a una estona o truca\u2019ns al ' + d.phone + '.',
       altres: 'Ara mateix no hem pogut enviar el missatge. El teu text continua aquí. Truca\u2019ns al ' + d.phone + ' o escriu-nos a ' + d.email + '.'
     };
-    var fields = ['nom', 'email', 'missatge', 'privacitat'];
+    var fields = ['nom', 'email', 'telefon', 'missatge', 'privacitat'];
     function valid(el) {
       if (el.type === 'checkbox') return el.checked;
       var v = el.value.trim();
       if (el.type === 'email') return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+      // Telèfon: de 9 a 15 xifres; s'hi admeten espais, +, guions, punts, barres i parèntesis
+      if (el.type === 'tel') { var n = v.replace(/\D/g, '').length; return /^[+\d\s().-]+$/.test(v) && n >= 9 && n <= 15; }
       return v !== '';
     }
     function mark(el, ok) {
       var e = form.querySelector('#' + el.id + '-error');
       if (ok) { el.removeAttribute('aria-invalid'); e.hidden = true; e.textContent = ''; }
-      else { el.setAttribute('aria-invalid', 'true'); e.textContent = e.getAttribute('data-msg'); e.hidden = false; }
+      else { el.setAttribute('aria-invalid', 'true'); e.textContent = (el.value.trim() && e.getAttribute('data-msg-invalid')) || e.getAttribute('data-msg'); e.hidden = false; }
     }
     fields.forEach(function (n) {
       var el = form.elements[n];

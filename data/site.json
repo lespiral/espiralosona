@@ -8,7 +8,7 @@
     "endpoint": "https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec",
     "privacy": "He llegit i accepto la <a href=\"{root}politica-de-privacitat/\" target=\"_blank\" rel=\"noopener\">política de privacitat</a>.",
     "info": "Vull rebre per correu informació de cursos i activitats de L'Espiral - Elara Social. Pot incloure descomptes, accés preferent a cursos i recursos gratuïts. Em puc donar de baixa quan vulgui.",
-    "note": "Fem servir les teves dades per respondre't. Més informació i els teus drets a la <a href=\"{root}politica-de-privacitat/\" target=\"_blank\" rel=\"noopener\">Política de privacitat</a>."
+    "note": "Fem servir les teves dades per respondre't per correu i, si cal, per telèfon o WhatsApp. Més informació i els teus drets a la <a href=\"{root}politica-de-privacitat/\" target=\"_blank\" rel=\"noopener\">Política de privacitat</a>."
   },
   "publish": {"url": "https://espiralosona.com/", "index": true},
   "cta": {"text": "Demana'ns hora", "slug": "contacte-2"},
