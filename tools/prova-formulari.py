@@ -3,8 +3,8 @@
 
 Ús:  python3 tools/prova-formulari.py [carpeta-de-captures]
 
-Fa una còpia temporal del repositori, hi posa una adreça de servei falsa i un text de privacitat
-marcat [PENDENT], genera la web i prova /contacte-2/ en mòbil i en ordinador.
+Fa una còpia temporal del repositori, hi posa una adreça de servei falsa, genera la web i prova
+/contacte-2/ en mòbil i en ordinador.
 """
 import asyncio, functools, json, shutil, subprocess, sys, tempfile, threading
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
@@ -26,7 +26,7 @@ def prepara(tmp):
     shutil.copytree(ROOT, repo, ignore=shutil.ignore_patterns(".git", "docs", "captures"))
     f = repo / "data" / "site.json"
     site = json.loads(f.read_text(encoding="utf-8"))
-    site["form"].update(endpoint=ENDPOINT, privacy="[PENDENT: text de privacitat]")
+    site["form"].update(endpoint=ENDPOINT)
     f.write_text(json.dumps(site, ensure_ascii=False), encoding="utf-8")
     subprocess.run([sys.executable, "build.py"], cwd=repo, check=True, stdout=subprocess.DEVNULL)
     return repo
@@ -86,6 +86,9 @@ async def main(shots, repo):
 
             pg = await obre()
             await foto(pg, "1-buit")
+            check(not await pg.is_checked("#cf-privacitat") and not await pg.is_checked("#cf-novetats"), "les dues caselles surten sense marcar")
+            check(await pg.get_attribute("#cf-novetats", "required") is None, "la casella d'informació no és obligatòria")
+            check(await pg.locator('.cform__legal a[href="../politica-de-privacitat/"]').count() == 1 and await pg.locator('label[for=cf-privacitat] a[href="../politica-de-privacitat/"]').count() == 1, "enllaços a la política de privacitat")
             await pg.screenshot(path=str(shots / f"0-pagina-{name}.png"), full_page=True,
                                 style=".topbar{position:absolute}.wa-float{display:none}.js .reveal{opacity:1;transform:none;transition:none}")
             await pg.click(".cform__send")
@@ -127,7 +130,17 @@ async def main(shots, repo):
             print("        camps enviats:", ", ".join(sorted(d)))
             check(await pg.locator(".cform").is_hidden() and await pg.evaluate("document.activeElement.classList.contains('cform__done')"), "èxit: substitueix el formulari i rep el focus")
             check(await pg.evaluate("localStorage.length + sessionStorage.length + document.cookie.length") == 0, "no es desa res al navegador")
+            check("novetats" not in d, "sense marcar la casella d'informació, no s'envia")
             await foto(pg, "4-enviat")
+            await pg.close()
+
+            sent.clear()
+            pg = await obre()
+            await omple(pg)
+            await pg.check("#cf-novetats")
+            await pg.click(".cform__send")
+            await pg.wait_for_selector(".cform__done:not([hidden])", timeout=8000)
+            check(sent[0].get("novetats") == ["1"], "amb la casella marcada s'envia novetats=1")
             await pg.close()
 
             pg = await obre()

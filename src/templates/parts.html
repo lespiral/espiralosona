@@ -318,12 +318,19 @@
         <div class="cform__field">
           <label class="cform__check" for="cf-privacitat">
             <input id="cf-privacitat" name="privacitat" type="checkbox" value="si" required aria-describedby="cf-privacitat-error">
-            <span>{{ f.privacy|safe }}</span>
+            <span>{{ f.privacy|replace('{root}', root)|safe }}</span>
           </label>
           <p class="cform__error" id="cf-privacitat-error" data-msg="Marca la casella de privacitat per poder enviar." hidden></p>
         </div>
+        {% if f.info %}<div class="cform__field">
+          <label class="cform__check" for="cf-novetats">
+            <input id="cf-novetats" name="novetats" type="checkbox" value="1">
+            <span>{{ f.info }} <span class="cform__opt">(opcional)</span></span>
+          </label>
+        </div>{% endif %}
         <p class="cform__status" aria-live="polite"></p>
         <button class="btn btn--primary cform__send" type="submit" disabled>Envia el missatge</button>
+        <p class="cform__legal">{{ f.note|replace('{root}', root)|safe }}</p>
       </form>
       <div class="cform__done" tabindex="-1" hidden></div>
     {% elif s.type == 'maps' %}

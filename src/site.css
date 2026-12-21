@@ -352,6 +352,7 @@ main{padding-top:var(--topbar)}
 .cform__status{color:#a3341f;font-weight:500}
 .cform__send{min-height:48px;justify-self:start}
 .cform__send:disabled{opacity:.65;cursor:default;transform:none}
+.cform__legal{font-size:14.5px;line-height:1.55;color:var(--muted)}
 .cform__trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .cform__done{background:var(--c50);border:1px solid var(--c100);border-radius:var(--radius-lg);padding:26px 28px;color:var(--c900);font-size:18px}
 @media (max-width:640px){.cform__send{justify-self:stretch}.cform__done{padding:22px}}

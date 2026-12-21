@@ -53,7 +53,7 @@ Tipus de secció (`"type"`):
 - `help`: la franja «Si necessites ajuda» (es pot canviar `title`, `text` i `items` en una pàgina concreta).
 - `contact`: l'adreça, el telèfon, el correu i l'horari de `data/site.json`.
 - `maps`: els tres centres amb el mapa de Google.
-- `form`: el formulari de contacte (`title`, `intro`). Només surt si a `data/site.json`, `"form"`, hi ha `endpoint` (l'adreça del servei de Google Apps Script) i `privacy` (el text de la casella, pot portar HTML). Prova: `python3 tools/prova-formulari.py` (servei simulat: no envia res).
+- `form`: el formulari de contacte (`title`, `intro`). Només surt si a `data/site.json`, `"form"`, hi ha `endpoint` (l'adreça del servei de Google Apps Script), `privacy` (el text de la casella) i `note` (el text de sota el formulari). `info` és la casella opcional d'informació per correu (`novetats=1`). En aquests textos `{root}` és l'arrel de la web. La política de privacitat (data/legal.json) ja parla del formulari: s'ha de publicar alhora. Prova: `python3 tools/prova-formulari.py` (servei simulat: no envia res).
 - `video`: vídeos de YouTube (`items` amb `title` i `youtube`); es carreguen quan es clica.
 
 Cada secció pot portar `"band"` (`white`, `soft`, `stone`, `cream`, `dark`), `"buttons"` i `"id"`. Els enllaços (`href`) amb una paraula sola són pàgines de la web (`"contacte-2"` porta a `/contacte-2/`; `""` és l'inici). `**així**` surt en negreta. Amb `"html": true` a la secció, els textos poden portar HTML (enllaços).
