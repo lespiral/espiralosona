@@ -3,7 +3,6 @@
   "tagline": "Psicoteràpia i Atenció Plena",
   "description": "Psicòlegs, terapeutes humanistes i mentors de Mindfulness a Vic, Osona i online. Psicoteràpia per a adults, teràpia de parella, mentoria i tallers d'Atenció Plena (mindfulness).",
   "form": {
-    "visible": false,
     "web": "espiralosona.com",
     "endpoint": "https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec",
     "privacy": "He llegit i accepto la <a href=\"{root}politica-de-privacitat/\" target=\"_blank\" rel=\"noopener\">política de privacitat</a>.",
