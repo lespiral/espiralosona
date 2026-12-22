@@ -7,7 +7,7 @@
   "image": "15-contacte.jpg",
   "description": "Contacta amb L'Espiral d'Osona: Ronda Francesc Camprodon, 25, Vic. Telèfon i WhatsApp 623 55 94 08, lespiral@lespiral.cat.",
   "sections": [
-    {"type": "form", "band": "soft", "id": "formulari", "title": "Prefereixes escriure?", "intro": "Deixa'ns el teu missatge i et respondrem."},
+    {"type": "form", "band": "soft", "id": "formulari", "title": "Escriu-nos", "intro": "Deixa'ns el teu missatge i et respondrem."},
     {"type": "contact", "band": "white", "paragraphs": ["Truca'ns o escriu-nos per WhatsApp."]},
     {"type": "text", "band": "white", "title": "Com és el primer contacte", "paragraphs": [
       "Ens truques o ens escrius i ens expliques breument què busques. T'orientarem sobre el professional que pot encaixar millor amb tu i acordarem una primera sessió, a Vic o online.",
