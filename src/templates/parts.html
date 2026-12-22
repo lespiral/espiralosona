@@ -303,8 +303,10 @@
           <p class="cform__error" id="cf-email-error" data-msg="Escriu un correu vàlid, com nom@exemple.cat." hidden></p>
         </div>
         <div class="cform__field">
-          <label for="cf-telefon">Telèfon <span class="cform__opt">(opcional)</span></label>
-          <input id="cf-telefon" name="telefon" type="tel" autocomplete="tel">
+          <label for="cf-telefon">Telèfon</label>
+          <input id="cf-telefon" name="telefon" type="tel" autocomplete="tel" required aria-describedby="cf-telefon-help cf-telefon-error">
+          <p class="cform__help" id="cf-telefon-help">Per si cal trucar-te o escriure't per WhatsApp per respondre't.</p>
+          <p class="cform__error" id="cf-telefon-error" data-msg="Escriu el teu telèfon." data-msg-invalid="Escriu un telèfon vàlid, amb un mínim de 9 xifres." hidden></p>
         </div>
         <div class="cform__field">
           <label for="cf-missatge">Missatge</label>

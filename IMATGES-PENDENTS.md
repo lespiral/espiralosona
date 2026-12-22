@@ -5,4 +5,3 @@ a `src/img/fotos/` amb el nom de la primera columna i torna a generar la web (`p
 
 | Fitxer | On surt | A la web antiga |
 |---|---|---|
-| `63-telegram-masterclass.jpg` | /canal-de-telegram/ |  |
