@@ -39,7 +39,6 @@
     "hours_notes": ["Només atenem a hores convingudes.", "Envia'ns un WhatsApp abans de venir."]
   },
   "social": [
-    {"title": "Telegram", "icon": "telegram", "href": "https://t.me/lespiral_cat"},
     {"title": "YouTube", "icon": "youtube", "href": "https://www.youtube.com/channel/UCvWx6OF-QEcoHNmhUvCzYYg"},
     {"title": "Instagram", "icon": "instagram", "href": "https://www.instagram.com/espiral.osona/"}
   ],
@@ -84,7 +83,8 @@
     "into-the-deep-in-pacific-with-vero-eeos": "",
     "arizona-journey-with-molestiae-non-recusandae": "",
     "exciting-forest-journeys-in-voluptates-repudiandae": "",
-    "top-5-adventure-places-in-habentia-spectent": ""
+    "top-5-adventure-places-in-habentia-spectent": "",
+    "canal-de-telegram": "canal-de-youtube/"
   },
   "home": {
     "seo_title": "Psicoteràpia humanista i Mindfulness a Vic i online",
@@ -155,7 +155,6 @@
       ]},
       {"type": "cards", "band": "stone", "title": "Recursos", "ratio": "32", "items": [
         {"image": "26-articles.jpg", "title": "Articles", "text": "Articles de L'Espiral sobre psicologia i psicoteràpia.", "href": "articles"},
-        {"image": "16-telegram.jpg", "title": "Meditacions guiades", "text": "Àudios de meditacions i exercicis de Mindfulness al nostre canal de Telegram, per escoltar-los quan els necessitis.", "href": "canal-de-telegram"},
         {"image": "17-youtube.jpg", "title": "Canal de YouTube", "text": "Meditacions guiades i sessions teòriques i pràctiques per conèixer-te millor.", "href": "canal-de-youtube"}
       ]},
       {"type": "maps", "id": "on-som"}

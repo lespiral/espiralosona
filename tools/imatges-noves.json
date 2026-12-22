@@ -15,8 +15,7 @@
   "13-curs-patiment": [["pages/transformar-el-patiment.json", "image"], ["site.json", "home", "sections", 6, "items", 3, "image"]],
   "14-sobre-nosaltres": [["pages/sobre-nosaltres.json", "image"]],
   "15-contacte": [["pages/contacte-2.json", "image"]],
-  "16-telegram": [["pages/canal-de-telegram.json", "image"], ["site.json", "home", "sections", 8, "items", 1, "image"]],
-  "17-youtube": [["pages/canal-de-youtube.json", "image"], ["site.json", "home", "sections", 8, "items", 2, "image"]],
+  "17-youtube": [["pages/canal-de-youtube.json", "image"], ["site.json", "home", "sections", 8, "items", 1, "image"]],
   "18-psicoleg-vic": [["pages/psicoleg-vic.json", "image"]],
   "19-habitar-el-ser": [["pages/mindfulness-el-poder-de-habitar-el-ser.json", "image"]],
   "20-ioga-psique": [["pages/mindfulness-ioga-i-psique.json", "image"]],
@@ -25,7 +24,7 @@
   "23-ea-mon-preocupa": [["site.json", "home", "sections", 7, "items", 1, "image"]],
   "24-ea-cuidar-collectiu": [["site.json", "home", "sections", 7, "items", 2, "image"]],
   "25-ea-vida-desborda": [["site.json", "home", "sections", 7, "items", 3, "image"]],
-  "26-articles": [["site.json", "home", "sections", 8, "items", 0, "image"], ["pages/canal-de-telegram.json", "sections", 1, "items", 2, "image"]],
+  "26-articles": [["site.json", "home", "sections", 8, "items", 0, "image"]],
   "27-psicoterapia-escolta": [["pages/psicoterapia-per-a-adults-a-vic-i-on-line.json", "sections", 1, "image"], ["pages/psicoleg-vic.json", "sections", 1, "image"]],
   "28-psicoterapia-claredat": [["pages/psicoterapia-per-a-adults-a-vic-i-on-line.json", "sections", 2, "image"], ["pages/psicoleg-vic.json", "sections", 2, "image"]],
   "29-psicoterapia-cami": [["pages/psicoterapia-per-a-adults-a-vic-i-on-line.json", "sections", 3, "image"]],
@@ -61,9 +60,6 @@
   "59-ioga-relaxar": [["pages/ioga-per-a-la-regulacio-emocional.json", "sections", 1, "image"], ["pages/mindfulness-ioga-i-psique.json", "sections", 3, "image"]],
   "60-ioga-suau": [["pages/ioga-per-a-la-regulacio-emocional.json", "sections", 2, "image"], ["pages/mindfulness-ioga-i-psique.json", "sections", 1, "image"]],
   "61-ioga-per-a-tu": [["pages/ioga-per-a-la-regulacio-emocional.json", "sections", 3, "image"], ["pages/mindfulness-ioga-i-psique.json", "sections", 2, "image"]],
-  "62-telegram-practiques": [["pages/canal-de-telegram.json", "sections", 1, "items", 0, "image"]],
-  "63-telegram-masterclass": [["pages/canal-de-telegram.json", "sections", 1, "items", 1, "image"]],
-  "64-articles-mindfulness": [["pages/canal-de-telegram.json", "sections", 1, "items", 3, "image"]],
   "65-psicoterapia-online": [["site.json", "home", "sections", 2, "items", 2, "image"], ["pages/psicoterapia-per-a-adults-a-vic-i-on-line.json", "sections", 4, "image"]],
   "66-falguera-espiral": []
 }
