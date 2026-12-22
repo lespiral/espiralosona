@@ -5,7 +5,7 @@
   "lead": "Escriu-nos un WhatsApp abans de venir.",
   "sub": "Només atenem a hores convingudes.",
   "image": "15-contacte.jpg",
-  "description": "Contacta amb L'Espiral d'Osona: Ronda Francesc Camprodon, 25, Vic. Telèfon i WhatsApp 623 55 94 08, lespiral.osona@gmail.com.",
+  "description": "Contacta amb L'Espiral d'Osona: Ronda Francesc Camprodon, 25, Vic. Telèfon i WhatsApp 623 55 94 08, lespiral@lespiral.cat.",
   "sections": [
     {"type": "contact", "band": "soft", "paragraphs": ["Truca'ns o escriu-nos per WhatsApp."]},
     {"type": "form", "band": "white", "id": "formulari", "title": "Prefereixes escriure?", "intro": "Deixa'ns el teu missatge i et respondrem."},
