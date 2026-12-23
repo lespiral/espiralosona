@@ -1,0 +1,58 @@
+{
+ "n": 6,
+ "slug": "conte-6-calmar-te-i-estabilitzar-te-amb-la-respiracio",
+ "page_title": "Calmar-te i estabilitzar-te amb la respiració: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 6, aprèn a calmar-se i estabilitzar-se amb la respiració. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 6: Calmar-te i estabilitzar-te amb la respiració",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 6, aprèn a calmar-se i estabilitzar-se amb la respiració. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 6: Calmar-te i estabilitzar-te amb la respiració. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-6-calmar-te-i-estabilitzar-te-amb-la-respiracio.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-6-calmarte-con-la-respiracion/",
+ "head": {
+  "side": "r",
+  "image": "capcalera-conte-6-calmar-te-i-estabilitzar-te-amb-la-respiracio.jpg",
+  "position": "34% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 6 de 40 · conte de mindfulness"
+ },
+ "h1": "Calmar-te i estabilitzar-te amb la respiració:",
+ "h1_em": "el conte de Hara",
+ "lead": "Dues paraules senzilles, poden calmar alguna cosa? Escolta què passa quan la seva germana arriba espantada a la botiga.",
+ "player": {
+  "title": "Calmar-te i estabilitzar-te amb la respiració",
+  "audio": "cuento-6-calmarte-con-la-respiracion.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a calmar-se i estabilitzar-se amb la respiració (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Dues paraules i mitja hora d'escolta",
+  "paragraphs": [
+   "Hara rep amb escepticisme les dues paraules que proposa Laia: li semblen massa senzilles per tenir efecte.",
+   "Fins que la seva germana Amèlia arriba a la botiga, espantada per una notícia. Hara comença a donar-li consells sense parar, i Amèlia li diu que només necessita que l'escolti. Aleshores Hara respira: <strong>\"calma\" en inspirar, \"tranquil·litat\" en expirar</strong>.",
+   "Es queda al seu costat mitja hora, sense interrompre ni donar solucions. Més tard, passejant pel bosc, repeteix les paraules a cada pas."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"No necessitava consells, només algú que m'escoltés.\"",
+  "diary_cite": "El que Amèlia demana a Hara, al conte de la setmana 6: Calmar-se i estabilitzar-se amb la respiració."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 6 del curs: Calmar-te i estabilitzar-te amb la respiració",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 6",
+  "href": "/curs-atencio-plena-40-dies/sessio-6-calmar-te-i-estabilitzar-te-amb-la-respiracio/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

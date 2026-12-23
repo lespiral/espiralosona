@@ -1,0 +1,22 @@
+{# Ponts cap a Camins d'Esperança [Activa] (els mateixos als 40 contes) #}
+<section class="puente" aria-labelledby="puente">
+  <div class="puente__in">
+    <h2 id="puente">{{ curs.puente.title }}</h2>
+    {% for t in curs.puente.paragraphs %}<p>{{ t }}</p>{% endfor %}
+  </div>
+</section>
+<section class="elara" aria-labelledby="elara">
+  <div class="wrap"><div class="elara__in">
+    <div>
+      <h2 id="elara">{{ curs.elara.title }}</h2>
+      <!-- [REVISAR] primera frase: redacció provisional, l'Aleix l'ha de confirmar (data/curs-40-dies.json) -->
+      {% for t in curs.elara.paragraphs %}<p>{{ t|safe }}</p>{% endfor %}
+      <div class="elara__who"><img src="{{ aroot }}assets/img/{{ curs.author.avatar }}" alt="" width="48" height="48" loading="lazy"><span>{{ curs.elara.who|safe }}</span></div>
+      <a class="btn btn--line btn--two" href="{{ curs.elara.button.href }}" target="_blank" rel="noopener"><span class="btn__l1">{{ curs.elara.button.l1 }}</span><span class="btn__l2">{{ curs.elara.button.l2 }}</span><span class="btn__l3">{{ curs.elara.button.l3 }} <span aria-hidden="true">↗</span><span class="sr-only"> (s'obre en una pàgina nova)</span></span></a>
+    </div>
+    <div class="elara__steps">
+      <h3>{{ curs.elara.steps_title }}</h3>
+      <ol>{% for t in curs.elara.steps %}<li><span>{{ t|safe }}</span></li>{% endfor %}</ol>
+    </div>
+  </div></div>
+</section>

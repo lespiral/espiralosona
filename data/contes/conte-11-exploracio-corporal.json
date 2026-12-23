@@ -1,0 +1,58 @@
+{
+ "n": 11,
+ "slug": "conte-11-exploracio-corporal",
+ "page_title": "Exploració corporal: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 11, aprèn a explorar el cos amb atenció. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 11: Exploració corporal",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 11, aprèn a explorar el cos amb atenció. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 11: Exploració corporal. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-11-exploracio-corporal.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-11-exploracion-corporal/",
+ "head": {
+  "side": "r",
+  "image": "capcalera-conte-11-exploracio-corporal.jpg",
+  "position": "30% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 11 de 40 · conte de mindfulness"
+ },
+ "h1": "Exploració corporal:",
+ "h1_em": "el conte de Hara",
+ "lead": "Laia guia el grup per cada part del cos. Escolta quina part parla amb més força a Hara aquell dia.",
+ "player": {
+  "title": "Exploració corporal",
+  "audio": "cuento-11-exploracion-corporal.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a explorar el cos amb atenció (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Una palpitació al pit",
+  "paragraphs": [
+   "Laia guia el grup per un recorregut detallat de cada part del cos. Hara deixa que la seva atenció pugi dels dits dels peus a les cames, a poc a poc.",
+   "Al final, Laia pregunta quina part del cos li parla amb més força. Aquell dia, el pit: una palpitació suau però persistent. Laia li suggereix: \"Dona-li espai. No intentis deixar-la anar de seguida. Només observa\".",
+   "Els dies següents, quan la sensació del pit es fa més intensa, <strong>en lloc de distreure's s'hi queda</strong>, amb curiositat i respecte."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Intenta donar-li espai. No intentis alliberar-la immediatament. Només observa.\"",
+  "diary_cite": "El que Laia suggereix a Hara, al conte de la setmana 11: Exploració corporal."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 11 del curs: Exploració corporal: el teu punt blau a la vida",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 11",
+  "href": "/curs-atencio-plena-40-dies/sessio-11-exploracio-corporal/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

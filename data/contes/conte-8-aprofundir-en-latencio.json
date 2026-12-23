@@ -1,0 +1,58 @@
+{
+ "n": 8,
+ "slug": "conte-8-aprofundir-en-latencio",
+ "page_title": "Aprofundir en l'atenció: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 8, aprèn a aprofundir en l'atenció a la respiració. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 8: Aprofundir en l'atenció",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 8, aprèn a aprofundir en l'atenció a la respiració. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 8: Aprofundir en l'atenció. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-8-aprofundir-en-latencio.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-8-profundizar-en-la-atencion/",
+ "head": {
+  "side": "r",
+  "image": "capcalera-conte-8-aprofundir-en-latencio.jpg",
+  "position": "31% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 8 de 40 · conte de mindfulness"
+ },
+ "h1": "Aprofundir en l'atenció:",
+ "h1_em": "el conte de Hara",
+ "lead": "Com es divideix una respiració en parts? Escolta què descobreix Hara una tarda de pluja i què fa quan la seva germana vol parlar a soles.",
+ "player": {
+  "title": "Aprofundir en l'atenció",
+  "audio": "cuento-8-profundizar-en-la-atencion.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a aprofundir en l'atenció a la respiració (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Una tarda de pluja i una conversa sense pressa",
+  "paragraphs": [
+   "Hara no entén al principi com es pot dividir una respiració en parts. A poc a poc comença a notar petites variacions que abans passaven desapercebudes.",
+   "Una tarda de pluja, sense gaires clients a la botiga, <strong>segueix la seva respiració</strong>: inspirar, el principi; la pausa; expirar, el final. A la nit, la seva germana Amèlia li demana parlar a soles perquè està preocupada pel seu futur.",
+   "Hara nota el vell impuls de donar consells i, en comptes d'això, respira i escolta. Es queda al seu costat, sense pressa."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"No hi ha pressa. Cada moment té el seu ritme.\"",
+  "diary_cite": "El que Hara es diu mentre escolta Amèlia, al conte de la setmana 8: Refinant la respiració: principi, mig i final."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 8 del curs: Aprofundir en l'atenció amb el cicle de l'alè",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 8",
+  "href": "/curs-atencio-plena-40-dies/sessio-8-aprofundir-en-latencio/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

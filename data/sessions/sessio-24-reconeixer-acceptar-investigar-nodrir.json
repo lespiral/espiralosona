@@ -1,0 +1,129 @@
+{
+ "n": 24,
+ "slug": "sessio-24-reconeixer-acceptar-investigar-nodrir",
+ "name": "Reconèixer, acceptar, investigar, nodrir (RAIN)",
+ "page_title": "Sessió 24: Reconèixer, acceptar, investigar, nodrir (RAIN) · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 24 del curs de 40 dies d'Atenció Plena: reconèixer, acceptar, investigar, nodrir (RAIN). Aprèn els quatre passos de RAIN per acompanyar una emoció intensa, amb la metàfora de la boira en conduir. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 24: Reconèixer, acceptar, investigar, nodrir (RAIN) · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 24 del curs gratuït de 40 dies d'Atenció Plena: aprèn els quatre passos de RAIN per acompanyar una emoció intensa, amb la metàfora de la boira en conduir.",
+ "og_alt": "Sessió 24 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: RAIN: quatre passos per encendre els fars",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-24-reconocer-aceptar-investigar-nutrir/",
+ "og_image": "og-sessio-24-reconeixer-acceptar-investigar-nodrir.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 24",
+ "h1": "RAIN:",
+ "h1_em": "quatre passos per encendre els fars",
+ "lead": "Quan arriba una sacsejada emocional, RAIN ofereix <strong>quatre passos senzills</strong>: Reconèixer, Acceptar, Investigar i Nodrir.",
+ "chip": "Secció 6 · El cor i l'autocompassió",
+ "breath_words": "Reconeix · Accepta · Investiga · Nodreix",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 6h10M10 12h10M10 18h10M4 6h1v4M4 10h2M4 14.500a1.500 1.500 0 0 1 3 0c0 1-3 2-3 3.500h3\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Què fas quan et ve una sacsejada?",
+  "paragraphs": [
+   "Hi ha moments de gran sacsejada emocional: una notícia difícil, un error, un conflicte. En aquests moments solem reaccionar a cegues.",
+   "Avui compartim una eina de quatre passos, amb les sigles RAIN, que ajuda a fer més senzill aquest moment."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "La reacció cega",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "items": [
+     "Pànic",
+     "Moure el volant bruscament",
+     "Frenar de cop",
+     "Menys claredat"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Els quatre passos",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 6h10M10 12h10M10 18h10M4 6h1v4M4 10h2M4 14.500a1.500 1.500 0 0 1 3 0c0 1-3 2-3 3.500h3\"/></svg>",
+    "items": [
+     "Reconèixer el que passa",
+     "Acceptar que hi és",
+     "Investigar amb el cos",
+     "Nodrir amb un gest de cura"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú a qui li costa calmar-se després d'un disgust?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: reconèixer, acceptar, investigar, nodrir (RAIN). Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "title": "El perill de la reacció cega",
+    "text": "En els moments de màxima crisi, la manca de consciència ens empeny a reaccionar de manera automàtica i de vegades perjudicial."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 6h10M10 12h10M10 18h10M4 6h1v4M4 10h2M4 14.500a1.500 1.500 0 0 1 3 0c0 1-3 2-3 3.500h3\"/></svg>",
+    "title": "Les sigles de la claredat",
+    "text": "RAIN és una guia pas a pas: Reconèixer el que està passant, Acceptar l'experiència tal com és, Investigar amb curiositat i Nodrir."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2\"/></svg>",
+    "title": "Investigar amb el cos",
+    "text": "Investigar no és un procés intel·lectual: es tracta de baixar al cos i explorar la textura del que sents."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "title": "Nodrir amb un missatge savi",
+    "text": "L'últim pas convida a oferir-nos un gest de cura real, com posar la mà sobre el cor i dir-nos alguna cosa amable."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "La boira al volant",
+  "intro": "Imagina que condueixes i de sobte et sorprèn una boira tan espessa que no hi veus a un pam.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un cotxe en una carretera amb boira espessa.\"><defs><linearGradient id=\"g241\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g241)\"/><g fill=\"#9bb2d4\" opacity=\"0.5\"><circle cx=\"80\" cy=\"80\" r=\"25.6\"/><circle cx=\"108.8\" cy=\"86.4\" r=\"20.8\"/><circle cx=\"51.2\" cy=\"88\" r=\"19.2\"/><rect x=\"38.4\" y=\"88\" width=\"83.2\" height=\"19.2\" rx=\"9.6\"/></g><g fill=\"#9bb2d4\" opacity=\"0.55\"><circle cx=\"220\" cy=\"100\" r=\"28.8\"/><circle cx=\"252.4\" cy=\"107.2\" r=\"23.4\"/><circle cx=\"187.6\" cy=\"109\" r=\"21.6\"/><rect x=\"173.2\" y=\"109\" width=\"93.6\" height=\"21.6\" rx=\"10.8\"/></g><path d=\"M40 168L280 168\" stroke=\"#1b4683\" stroke-width=\"28\" stroke-linecap=\"round\"/><path d=\"M40 168L280 168\" stroke=\"#c6daf2\" stroke-width=\"2\" stroke-dasharray=\"6 8\" opacity=\".7\"/><rect x=\"120\" y=\"134\" width=\"80\" height=\"24\" rx=\"8\" fill=\"#5aa9e6\" opacity=\"1\"/><circle cx=\"138\" cy=\"162\" r=\"7\" fill=\"#c6daf2\" opacity=\"1\"/><circle cx=\"182\" cy=\"162\" r=\"7\" fill=\"#c6daf2\" opacity=\"1\"/></svg>",
+    "title": "Una boira espessa",
+    "text": "L'impuls automàtic del pànic ens demana <strong>girar el volant bruscament o frenar de cop</strong>."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"El mateix cotxe amb els fars encesos, que il·luminen la carretera entre la boira.\"><defs><linearGradient id=\"g242\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g242)\"/><g fill=\"#9bb2d4\" opacity=\"0.4\"><circle cx=\"80\" cy=\"70\" r=\"24.0\"/><circle cx=\"107\" cy=\"76\" r=\"19.5\"/><circle cx=\"53\" cy=\"77.5\" r=\"18\"/><rect x=\"41\" y=\"77.5\" width=\"78\" height=\"18\" rx=\"9\"/></g><path d=\"M40 168L280 168\" stroke=\"#1b4683\" stroke-width=\"28\" stroke-linecap=\"round\"/><path d=\"M40 168L280 168\" stroke=\"#c6daf2\" stroke-width=\"2\" stroke-dasharray=\"6 8\" opacity=\".7\"/><rect x=\"70\" y=\"134\" width=\"80\" height=\"24\" rx=\"8\" fill=\"#5aa9e6\" opacity=\"1\"/><circle cx=\"88\" cy=\"162\" r=\"7\" fill=\"#c6daf2\" opacity=\"1\"/><circle cx=\"132\" cy=\"162\" r=\"7\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M150 146L270 118L270 176L150 154Z\" fill=\"#fff3c4\" opacity=\"0.35\"/><circle cx=\"150\" cy=\"150\" r=\"4\" fill=\"#e3a72f\" opacity=\"1\"/></svg>",
+    "title": "Encendre els fars",
+    "text": "RAIN actua com un <strong>manual de primers auxilis de quatre passos</strong> que t'indica quines quatre palanques accionar per encendre els llums."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Quatre lletres R A I N en quatre cercles que s'il·luminen un darrere l'altre.\"><defs><linearGradient id=\"g243\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g243)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><circle cx=\"56\" cy=\"100\" r=\"28\" fill=\"#5aa9e6\" opacity=\"1\"/><circle cx=\"130\" cy=\"100\" r=\"28\" fill=\"#5aa9e6\" opacity=\"1\"/><circle cx=\"204\" cy=\"100\" r=\"28\" fill=\"#5aa9e6\" opacity=\"1\"/><circle cx=\"278\" cy=\"100\" r=\"28\" fill=\"#5aa9e6\" opacity=\"1\"/><text x=\"56\" y=\"110\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">R</text><text x=\"130\" y=\"110\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">A</text><text x=\"204\" y=\"110\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">I</text><text x=\"278\" y=\"110\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">N</text><path d=\"M86 100L100 100\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M93 103.8L100 100L93 96.2\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/><path d=\"M160 100L174 100\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M167 103.8L174 100L167 96.2\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/><path d=\"M234 100L248 100\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M241 103.8L248 100L241 96.2\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/><text x=\"56\" y=\"160\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">reconèixer</text><text x=\"130\" y=\"160\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">acceptar</text><text x=\"204\" y=\"160\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">investigar</text><text x=\"278\" y=\"160\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">nodrir</text></svg>",
+    "title": "Reconèixer, acceptar, investigar, nodrir",
+    "text": "Amb la boira al davant, <strong>vas pas a pas</strong>: reconeixes el que hi ha, l'acceptes, l'explores al cos i t'ofereixes cura."
+   }
+  ],
+  "note": "La propera vegada que alguna cosa et sacsegi, fes els quatre passos: \"Això és aquí\", \"Pot ser-hi\", \"Com se sent al cos?\", \"Què necessito sentir?\"."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 24",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-24-reconeixer-acceptar-investigar-nodrir/\">Escolta el conte d'aquesta setmana: Reconèixer, acceptar, investigar, nodrir</a>.",
+   "En el conte, escoltaràs que Laia escriu les quatre paraules a la pissarra i explica el primer pas: reconèixer el que estàs experimentant, simplement anomenant l'emoció. Per exemple: \"Estic nerviosa\".",
+   "A Hara, que sovint lluita amb la incomoditat de sentir-se exposada, li hauria estat més fàcil distreure's. Però <strong>decideix provar-ho</strong> amb curiositat.",
+   "El tercer pas, Investigar, no és \"com un detectiu\", sinó amb una actitud amable i curiosa: \"Què hi ha sota aquesta emoció?\"."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"El tercer pas és Investigar, però no com a detectiu.\"",
+  "diary_cite": "Diu Laia sobre el tercer pas, amb un somriure, al conte de la setmana 24: Reconèixer, acceptar, investigar, nodrir."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 24",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> amb els quatre passos de RAIN, portant l'atenció al cos i oferint-nos un gest de cura."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

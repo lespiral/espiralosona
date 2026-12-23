@@ -1,0 +1,129 @@
+{
+ "n": 38,
+ "slug": "sessio-38-generositat-i-servei",
+ "name": "Generositat i servei",
+ "page_title": "Sessió 38: Generositat i servei · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 38 del curs de 40 dies d'Atenció Plena: generositat i servei. Descobreix la generositat com una manera senzilla de cuidar, amb la metàfora del bosc. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 38: Generositat i servei · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 38 del curs gratuït de 40 dies d'Atenció Plena: descobreix la generositat com una manera senzilla de cuidar, amb la metàfora del bosc.",
+ "og_alt": "Sessió 38 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Generositat i servei: el bosc que s'ajuda sota terra",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-38-generosidad-y-servicio/",
+ "og_image": "og-sessio-38-generositat-i-servei.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 38",
+ "h1": "Generositat i servei:",
+ "h1_em": "el bosc que s'ajuda sota terra",
+ "lead": "La generositat neix en adonar-nos que no estem separats: <strong>formem part d'una mateixa xarxa</strong>.",
+ "chip": "Secció 8 · Viure despert: propòsit i acció",
+ "breath_words": "Cuida · Comparteix · Serveix",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Què pots oferir avui?",
+  "paragraphs": [
+   "A la natura hi ha una lliçó preciosa sobre com funciona la veritable generositat.",
+   "Avui explorem la generositat i el servei com una expressió natural del que practiquem."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "Viure aïllat",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "items": [
+     "Competir o protegir-se",
+     "Mirar només per un mateix",
+     "Pilot automàtic i estrès",
+     "Separació"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Sentir la connexió",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "items": [
+     "Veure l'altre com a part",
+     "Oferir temps i escolta",
+     "Una ajuda pràctica",
+     "Un cor generós"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú especialment generós?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: generositat i servei. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+    "title": "Dignitat en el treball quotidià",
+    "text": "Qualsevol tasca, des de la més complexa fins a netejar un espai, es transforma quan es fa amb atenció i amb ganes de cuidar."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "title": "L'hàbit de la interconnexió",
+    "text": "La generositat neix de manera espontània quan ens adonem que no estem separats dels altres, sinó que formem part d'un tot."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 0 1 12 0c0 3-3 4-3 7a3 3 0 0 1-6 0\"/><path d=\"M9.500 9a2.500 2.500 0 0 1 5 0\"/></svg>",
+    "title": "Més enllà dels béns materials",
+    "text": "Els actes de generositat més valuosos solen ser invisibles: oferir paciència en un moment de tensió, regalar la teva escolta."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
+    "title": "El plaer del cor generós",
+    "text": "Ajudar els altres també ens fa bé a nosaltres: ens dona sentit i benestar."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "El bosc",
+  "intro": "Durant molt de temps es va creure que els arbres d'un bosc competien ferotgement entre ells per l'aigua i la llum.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Diversos arbres separats, cadascun amb la seva ombra, sense connexió visible.\"><defs><linearGradient id=\"g381\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g381)\"/><rect x=\"57\" y=\"95.8\" width=\"6\" height=\"34.2\" rx=\"2\" fill=\"#94bce8\" opacity=\"1\"/><circle cx=\"60\" cy=\"74.2\" r=\"30.6\" fill=\"#5aa9e6\"/><circle cx=\"42\" cy=\"85\" r=\"19.8\" fill=\"#5aa9e6\"/><circle cx=\"78\" cy=\"85\" r=\"19.8\" fill=\"#5aa9e6\"/><rect x=\"157\" y=\"92.0\" width=\"6\" height=\"38.0\" rx=\"2\" fill=\"#94bce8\" opacity=\"1\"/><circle cx=\"160\" cy=\"68\" r=\"34\" fill=\"#5aa9e6\"/><circle cx=\"140\" cy=\"80\" r=\"22\" fill=\"#5aa9e6\"/><circle cx=\"180\" cy=\"80\" r=\"22\" fill=\"#5aa9e6\"/><rect x=\"257\" y=\"95.8\" width=\"6\" height=\"34.2\" rx=\"2\" fill=\"#94bce8\" opacity=\"1\"/><circle cx=\"260\" cy=\"74.2\" r=\"30.6\" fill=\"#5aa9e6\"/><circle cx=\"242\" cy=\"85\" r=\"19.8\" fill=\"#5aa9e6\"/><circle cx=\"278\" cy=\"85\" r=\"19.8\" fill=\"#5aa9e6\"/><rect x=\"0\" y=\"130\" width=\"320\" height=\"70\" rx=\"0\" fill=\"#2a4a6a\" opacity=\"1\"/><text x=\"160\" y=\"190\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">cadascú pel seu cantó</text></svg>",
+    "title": "Crèiem que competien",
+    "text": "Es pensava que cada arbre anava <strong>a la seva</strong>, en una lluita constant per la llum i l'aigua."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Els mateixos arbres amb les arrels connectades sota terra.\"><defs><linearGradient id=\"g382\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g382)\"/><rect x=\"57\" y=\"75.8\" width=\"6\" height=\"34.2\" rx=\"2\" fill=\"#94bce8\" opacity=\"1\"/><circle cx=\"60\" cy=\"54.2\" r=\"30.6\" fill=\"#5aa9e6\"/><circle cx=\"42\" cy=\"65\" r=\"19.8\" fill=\"#5aa9e6\"/><circle cx=\"78\" cy=\"65\" r=\"19.8\" fill=\"#5aa9e6\"/><rect x=\"157\" y=\"72.0\" width=\"6\" height=\"38.0\" rx=\"2\" fill=\"#94bce8\" opacity=\"1\"/><circle cx=\"160\" cy=\"48\" r=\"34\" fill=\"#5aa9e6\"/><circle cx=\"140\" cy=\"60\" r=\"22\" fill=\"#5aa9e6\"/><circle cx=\"180\" cy=\"60\" r=\"22\" fill=\"#5aa9e6\"/><rect x=\"257\" y=\"75.8\" width=\"6\" height=\"34.2\" rx=\"2\" fill=\"#94bce8\" opacity=\"1\"/><circle cx=\"260\" cy=\"54.2\" r=\"30.6\" fill=\"#5aa9e6\"/><circle cx=\"242\" cy=\"65\" r=\"19.8\" fill=\"#5aa9e6\"/><circle cx=\"278\" cy=\"65\" r=\"19.8\" fill=\"#5aa9e6\"/><rect x=\"0\" y=\"110\" width=\"320\" height=\"90\" rx=\"0\" fill=\"#2a4a6a\" opacity=\"1\"/><path d=\"M60 112Q60 150 100 150T160 112M160 112Q170 160 220 154T260 112M60 112Q80 180 160 172T260 112\" stroke=\"#e3a72f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.8\"/></svg>",
+    "title": "S'ajuden sota terra",
+    "text": "Avui sabem que <strong>les arrels es connecten sota terra</strong> i els arbres es passen recursos entre ells."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona lliura una tassa i una altra la rep, amb un cor entre les dues.\"><defs><linearGradient id=\"g383\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g383)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M81.9 143.6V176M98.1 143.6V176\" stroke=\"#c6daf2\" stroke-width=\"8.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M68.4 116.6Q70.2 100.4 81.9 98.6H98.1Q109.8 100.4 111.6 116.6L109.8 145.4Q90 150.8 70.2 145.4Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"90\" cy=\"68.0\" r=\"11.700000000000001\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M72 104L54 113M108 104L126 113\" stroke=\"#e3edf9\" stroke-width=\"7.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M221.9 143.6V176M238.1 143.6V176\" stroke=\"#c6daf2\" stroke-width=\"8.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M208.4 116.6Q210.2 100.4 221.9 98.6H238.1Q249.8 100.4 251.6 116.6L249.8 145.4Q230 150.8 210.2 145.4Z\" fill=\"#c6daf2\" opacity=\"1\"/><circle cx=\"230\" cy=\"68.0\" r=\"11.700000000000001\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M211.1 104L206.6 136.4M248.9 104L253.4 136.4\" stroke=\"#c6daf2\" stroke-width=\"7.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M160 102C138 88 146 72 160 82C174 72 182 88 160 102Z\" fill=\"#ef6a5a\" opacity=\"1\"/><rect x=\"144\" y=\"128\" width=\"32\" height=\"22\" rx=\"5\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M176 134q12 0 12 8q0 8-12 8\" stroke=\"#c6daf2\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/></svg>",
+    "title": "També nosaltres",
+    "text": "A mesura que aprofundeixes en el mindfulness, les barreres de la separació se suavitzen: <strong>no veiem els altres com a rivals</strong>, sinó com a part del mateix."
+   }
+  ],
+  "note": "Avui ofereix una cosa petita: temps, escolta, una ajuda pràctica o una paraula de reconeixement sincer. I fixa't com et sents."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 38",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-38-generositat-i-servei/\">Escolta el conte d'aquesta setmana: Generositat i Servei</a>.",
+   "En el conte, escoltaràs que Laia explica que, quan som generosos, no només oferim alguna cosa als altres: també obrim el cor. Hara s'adona que cuidar els altres també la fa sentir viva.",
+   "En la pràctica, Laia els guia en una visualització: <strong>pensar en una persona estimada</strong>. Hara tria la seva germana Amèlia i la imagina somrient com quan eren petites.",
+   "L'endemà decideix portar aquesta manera d'entendre la generositat a la pràctica: va a veure Amèlia, sense motiu concret."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Només volia veure't, cuinar una mica i xerrar tranquil·lament.\"",
+  "diary_cite": "El que Hara respon a Amèlia, somrient, al conte de la setmana 38: Generositat i Servei."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 38",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què dirigim l'atenció a una persona estimada i obrim el cor a la generositat."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

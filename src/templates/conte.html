@@ -1,0 +1,134 @@
+{% extends "base.html" %}
+{% block og_type %}article{% endblock %}
+{% block head_extra %}
+  <link rel="alternate" hreflang="ca" href="{{ canonical }}">
+  <link rel="alternate" hreflang="es" href="{{ c.es_url }}">
+  <meta property="og:image" content="{{ og_image_url }}">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ c.og_alt }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ og_title or page_title }}">
+  <meta name="twitter:description" content="{{ og_description or page_description }}">
+  <meta name="twitter:image" content="{{ og_image_url }}">
+  <script type="application/ld+json">{{ jsonld_article }}</script>
+  <script type="application/ld+json">{{ jsonld_breadcrumbs }}</script>
+{% endblock %}
+{% block content %}
+{# Un conte de Hara: data/contes/<adreça>.json + les dades comunes de data/curs-40-dies.json #}
+<section class="pagehead pagehead--img pagehead--side pagehead--{{ c.head.side }}{% if not has_header %} pagehead--noimg{% endif %}">
+  {% if has_header %}<img class="pagehead__bg" src="{{ aroot }}assets/img/{{ c.head.image }}" alt="" width="1920" height="1080" fetchpriority="high" decoding="async" style="object-position:{{ c.head.position }}">{% endif %}
+  <div class="wrap">
+    <div class="pagehead__in">
+      <p class="pagehead__kicker pagehead__kicker--serie">{{ c.head.serie }}<span class="serie__n">{{ c.head.serie_n }}</span></p>
+      <h1 class="pagehead__title">{{ c.h1 }} <em>{{ c.h1_em }}</em></h1>
+      <p class="ctx">{{ c.ctx }}</p>
+      <p class="pagehead__lead">{{ c.lead }}</p>
+      <p><span class="chip">{{ c.chip }}</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="band band--soft" aria-labelledby="c-escoltar">
+  <div class="wrap">
+    <div class="player{% if not has_audio %} is-off{% endif %}" id="player" data-title="{{ c.og_title }}">
+      <div class="player__head">
+        <span class="player__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><path d="M4 15a2 2 0 0 1 2-2h1v6H6a2 2 0 0 1-2-2zM20 15a2 2 0 0 0-2-2h-1v6h1a2 2 0 0 0 2-2z"/></svg></span>
+        <div><h2 id="c-escoltar">Escolta el conte</h2><p>{{ c.player.sub }}</p></div>
+      </div>
+      <div class="player__body">
+        {% if has_audio %}<audio id="aud" preload="metadata" controlslist="nodownload noplaybackrate" src="{{ aroot }}assets/audio/{{ c.player.audio }}"></audio>{% else %}<audio id="aud" preload="none" controlslist="nodownload noplaybackrate"></audio>{% endif %}
+        <div class="pl-ctrl">
+          <button type="button" class="pl-skip" id="pl-back" aria-label="Retrocedir 15 segons">−15</button>
+          <button type="button" class="pl-play" id="pl-play" aria-label="Reproduir el conte">
+            <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+          </button>
+          <button type="button" class="pl-skip" id="pl-fwd" aria-label="Avançar 15 segons">+15</button>
+        </div>
+        <div class="pl-bar">
+          <span class="pl-time" id="pl-cur">0:00</span>
+          <input class="pl-seek" id="pl-seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Progrés del conte">
+          <span class="pl-time pl-time--r" id="pl-dur">--:--</span>
+        </div>
+        <div class="pl-foot">
+          <button type="button" class="pl-speed" id="pl-speed" aria-label="Canviar la velocitat de reproducció">Velocitat 1×</button>
+          <span class="pl-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        </div>
+        <p class="pl-msg" id="pl-msg" role="status" aria-live="polite">{% if not has_audio %}L'àudio d'aquest conte estarà disponible molt aviat.{% endif %}</p>
+      </div>
+      <p class="player__tip">{{ c.player.tip }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="share" aria-labelledby="c-compartir">
+  <div class="wrap">
+    <div class="share__in">
+      <div><h2 id="c-compartir">{{ c.share.title }}</h2><p>{{ c.share.text }}</p></div>
+      <div class="share__act">
+        <a class="btn btn--wa" id="share-wa" data-msg="{{ c.share.message }}" href="https://wa.me/?text={{ (c.share.message ~ ' ' ~ canonical)|urlencode }}" target="_blank" rel="noopener">{{ icon('whatsapp') }} Comparteix per WhatsApp</a>
+        <button type="button" class="btn btn--outline" id="share-copy">Copia l'enllaç</button>
+      </div>
+    </div>
+    <p class="share__ok" id="share-ok" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="c-sobre">
+  <div class="wrap">
+    <div class="ses-split">
+      <div class="ses-split__text">
+        <p class="band__kicker">{{ c.about.kicker }}</p>
+        <h2 id="c-sobre">{{ c.about.title }}</h2>
+        {% for t in c.about.paragraphs %}<p>{{ t|rl(root) }}</p>{% endfor %}
+      </div>
+      <figure class="diary">
+        <span class="diary__k">{{ c.about.diary_kicker }}</span>
+        <blockquote>{{ c.about.diary }}</blockquote>
+        <figcaption>{{ c.about.diary_cite }}</figcaption>
+      </figure>
+    </div>
+    <div class="pair">
+      <div class="pair__main">
+        <span class="pair__ico" aria-hidden="true">{{ c.pair.svg|svgi }}</span>
+        <div>
+          <p class="pair__k">{{ c.pair.kicker }}</p>
+          <h3>{{ c.pair.title }}</h3>
+          <p>{{ c.pair.paragraph|rl(root) }}</p>
+        </div>
+      </div>
+      <a class="btn btn--blue" href="{{ root }}{{ session_path }}/">{{ c.pair.button }}</a>
+    </div>
+    <nav class="conte-nav" aria-label="Més contes de Hara">
+      {% if prev %}<a class="prev" href="{{ root }}{{ prev.path }}/"><small>Setmana anterior</small><strong>{{ prev.name }}</strong></a>{% else %}<span></span>{% endif %}
+      {% if next %}<a class="next" href="{{ root }}{{ next.path }}/"><small>Setmana següent</small><strong>{{ next.name }}</strong></a>{% else %}<span></span>{% endif %}
+      <p class="conte-nav__all"><a href="{{ root }}{{ curs.stories_path }}/">Veure tots els contes de Hara</a></p>
+    </nav>
+    {% include "_vic.html" %}
+  </div>
+</section>
+
+<section class="band band--soft" aria-labelledby="c-cta">
+  <div class="wrap">
+    <aside class="byline" aria-label="Qui narra el conte">
+      <img class="byline__avatar" src="{{ aroot }}assets/img/{{ curs.author.avatar }}" width="64" height="64" alt="{{ curs.author.name }}" loading="lazy" decoding="async">
+      <p class="byline__text"><span class="byline__k">Narrat per</span><strong class="byline__name">{{ curs.author.name }}</strong><span class="byline__role">{{ curs.author.role }}</span></p>
+    </aside>
+    <div class="cta-box cta-box--split">
+      <div class="cta-box__main">
+        <p class="band__kicker">{{ c.cta.kicker }}</p>
+        <h2 id="c-cta">{{ c.cta.title }}</h2>
+        <p>{{ c.cta.paragraph|rl(root) }}</p>
+      </div>
+      <div class="cta-box__act">
+        <a class="btn btn--light" href="{{ root }}{{ curs.stories_path }}/">{{ c.cta.button }}</a>
+        <p class="cta-box__note">{{ c.cta.note }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% include "_camins.html" %}
+{% endblock %}

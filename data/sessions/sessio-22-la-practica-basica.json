@@ -1,0 +1,129 @@
+{
+ "n": 22,
+ "slug": "sessio-22-la-practica-basica",
+ "name": "La pràctica bàsica",
+ "page_title": "Sessió 22: La pràctica bàsica · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 22 del curs de 40 dies d'Atenció Plena: la pràctica bàsica. Uneix respiració, cos, emocions i pensaments en una sola pràctica, amb la metàfora del mirall. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 22: La pràctica bàsica · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 22 del curs gratuït de 40 dies d'Atenció Plena: uneix respiració, cos, emocions i pensaments en una sola pràctica, amb la metàfora del mirall.",
+ "og_alt": "Sessió 22 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: La pràctica bàsica d'Atenció Plena: una ment com un mirall",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-22-la-practica-basica/",
+ "og_image": "og-sessio-22-la-practica-basica.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 22",
+ "h1": "La pràctica bàsica d'Atenció Plena:",
+ "h1_em": "una ment com un mirall",
+ "lead": "Reunim tot el que hem après en una sola pràctica: <strong>respiració, cos, emocions i pensaments</strong> en una atenció àmplia i amable.",
+ "chip": "Secció 5 · La pràctica bàsica",
+ "breath_words": "Reflecteix · Anomena · Descansa",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Què passa si ho ajuntes tot?",
+  "paragraphs": [
+   "Fins ara hem explorat l'Atenció Plena per parts: la respiració com a àncora, les sensacions del cos, les emocions i, finalment, els pensaments.",
+   "Avui els reunim en una pràctica unificada, que serà la base de la resta del curs."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "Atenció en un sol punt",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
+    "items": [
+     "Només la respiració",
+     "Només el cos",
+     "Només els pensaments",
+     "Per parts"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Atenció àmplia i unificada",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+    "items": [
+     "Respiració, cos i emocions",
+     "També els pensaments",
+     "Anomenar amb suavitat",
+     "Un cor tendre"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que vol començar a meditar?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: la pràctica bàsica. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9c3-3 6 3 9 0s6-3 9 0M3 15c3-3 6 3 9 0s6-3 9 0\"/></svg>",
+    "title": "Unificar la pràctica",
+    "text": "Reunim tot el que hem après (respiració, cos, emocions i pensaments) en un únic corrent d'atenció àmplia i inclusiva."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+    "title": "El testimoni espaiós",
+    "text": "No es tracta de fixar-se en un punt microscòpic, sinó de relaxar-se i descansar en la consciència mateixa, sense esforç."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 6h10M10 12h10M10 18h10M4 6h1v4M4 10h2M4 14.500a1.500 1.500 0 0 1 3 0c0 1-3 2-3 3.500h3\"/></svg>",
+    "title": "Anomenar en el present",
+    "text": "Quan diversos estímuls o sensacions apareixen alhora, nota'n un, posa-li un nom suau i torna a la respiració."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "title": "Mantenir un cor tendre",
+    "text": "La pràctica bàsica demana una presència permissiva i amorosa: atendre el que sorgeixi, sigui agradable o difícil."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "El mirall nítid",
+  "intro": "Imagina un gran mirall, nítid i polit.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un mirall gran que reflecteix una flor.\"><defs><linearGradient id=\"g221\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g221)\"/><rect x=\"100\" y=\"24\" width=\"120\" height=\"140\" rx=\"60\" fill=\"#e3edf9\" opacity=\"1\"/><rect x=\"108\" y=\"32\" width=\"104\" height=\"124\" rx=\"52\" fill=\"#173a6b\" opacity=\"1\"/><path d=\"M160 140L160 80\" stroke=\"#5fb07a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M160 113Q174 107 176 92Q162 98 160 113Z\" fill=\"#5fb07a\"/><circle cx=\"160\" cy=\"73\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"167\" cy=\"80\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"160\" cy=\"87\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"153\" cy=\"80\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"160\" cy=\"80\" r=\"4\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"160\" cy=\"70\" r=\"40\" fill=\"#5aa9e6\" opacity=\"0.2\"/></svg>",
+    "title": "Una flor davant del mirall",
+    "text": "Si hi poses una flor al davant, el mirall la reflecteix <strong>amb tots els seus colors, sense esforç</strong>."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"El mateix mirall que ara reflecteix núvols de tempesta i un llamp.\"><defs><linearGradient id=\"g222\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g222)\"/><rect x=\"100\" y=\"24\" width=\"120\" height=\"140\" rx=\"60\" fill=\"#e3edf9\" opacity=\"1\"/><rect x=\"108\" y=\"32\" width=\"104\" height=\"124\" rx=\"52\" fill=\"#173a6b\" opacity=\"1\"/><g fill=\"#7a95bd\" opacity=\"0.95\"><circle cx=\"160\" cy=\"80\" r=\"16.0\"/><circle cx=\"178\" cy=\"84\" r=\"13\"/><circle cx=\"142\" cy=\"85\" r=\"12\"/><rect x=\"134\" y=\"85\" width=\"52\" height=\"12\" rx=\"6\"/></g><path d=\"M163.6 100L151 119.8H160L154.6 136L170.8 114.4H161.8Z\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M138 128q-3 6 0 9q3 -3 0 -9z\" fill=\"#94bce8\" opacity=\".85\"/><path d=\"M182 132q-3 6 0 9q3 -3 0 -9z\" fill=\"#94bce8\" opacity=\".85\"/></svg>",
+    "title": "Quan la flor se'n va",
+    "text": "Si la flor se'n va i apareix una tempesta, <strong>el mirall també la reflecteix</strong>. No es queda res ni rebutja res."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona asseguda amb un mirall lluminós darrere del cap.\"><defs><linearGradient id=\"g223\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g223)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><circle cx=\"160\" cy=\"80\" r=\"64\" fill=\"#5aa9e6\" opacity=\"0.22\"/><circle cx=\"160\" cy=\"80\" r=\"44\" fill=\"none\" stroke=\"#c6daf2\" stroke-width=\"3\" stroke-dasharray=\"0\"/><path d=\"M151.4 141.8V176M168.6 141.8V176\" stroke=\"#c6daf2\" stroke-width=\"8.549999999999999\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M137.2 113.3Q139.1 96.2 151.4 94.3H168.6Q180.9 96.2 182.8 113.3L180.9 143.7Q160 149.4 139.1 143.7Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"62.0\" r=\"12.35\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M140.1 100L135.3 134.2M179.9 100L184.7 134.2\" stroke=\"#e3edf9\" stroke-width=\"7.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><circle cx=\"160\" cy=\"80\" r=\"4\" fill=\"#fff\" opacity=\"1\"/><text x=\"160\" y=\"28\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">reflecteix, no agafa</text></svg>",
+    "title": "La teva ment com a mirall",
+    "text": "La pràctica d'avui consisteix a <strong>convertir la teva ment en aquest mirall</strong>: reflectir el que aparegui, sense agafar-ho ni empènyer-ho."
+   }
+  ],
+  "note": "Durant uns minuts, deixa que el que aparegui (un so, una sensació, un pensament) es reflecteixi en tu com en un mirall, i torna a la teva respiració."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 22",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-22-la-practica-basica/\">Escolta el conte d'aquesta setmana: La pràctica bàsica de l'Atenció Plena</a>.",
+   "En el conte, escoltaràs que Laia proposa reunir totes les eines de les setmanes anteriors. Hara sent que el silenci, la respiració, l'observació dels pensaments i l'espai entre ells són peces d'un trencaclosques que encara no havia encaixat.",
+   "Comencen per la respiració, la seva àncora inicial. <strong>Hara nota</strong> com la porta a un lloc de calma interior.",
+   "Després, quan apareix un pensament o un sentiment, el nota, l'etiqueta amb una paraula i torna a la respiració."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Simplement noteu que hi és, etiqueteu-lo amb una paraula —'pensament', 'record', 'preocupació'— i torneu a la respiració.\"",
+  "diary_cite": "El que Laia proposa al grup, al conte de la setmana 22: La pràctica bàsica de l'Atenció Plena."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 22",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> amb la pràctica bàsica unificada: respiració, cos, emocions i pensaments, amb un cor tendre."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

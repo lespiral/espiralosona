@@ -1,0 +1,129 @@
+{
+ "n": 33,
+ "slug": "sessio-33-intencio",
+ "name": "Intenció",
+ "page_title": "Sessió 33: Intenció · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 33 del curs de 40 dies d'Atenció Plena: intenció. Aprèn a mirar la teva intenció abans d'actuar, amb la metàfora de l'aigua que rega un jardí. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 33: Intenció · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 33 del curs gratuït de 40 dies d'Atenció Plena: aprèn a mirar la teva intenció abans d'actuar, amb la metàfora de l'aigua que rega un jardí.",
+ "og_alt": "Sessió 33 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Intenció: quina llavor regaràs",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-33-intencion/",
+ "og_image": "og-sessio-33-intencio.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 33",
+ "h1": "Intenció:",
+ "h1_em": "quina llavor regaràs",
+ "lead": "Tota acció va precedida d'una intenció. <strong>Aturar-te un instant abans d'actuar</strong> canvia el que creix.",
+ "chip": "Secció 7 · Mindfulness en les relacions",
+ "breath_words": "Atura't · Mira · Tria",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Què hi ha sota el que fas?",
+  "paragraphs": [
+   "Parlem, treballem, ens movem i ens relacionem tot el dia. Però què hi ha darrere de cada acció?",
+   "Avui explorem la intenció: la petita llavor que precedeix tot el que fem i diem."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "En pilot automàtic",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "items": [
+     "Actuar sense adonar-nos-en",
+     "Regar amb els ulls tancats",
+     "Reaccionar per costum",
+     "Creixen males herbes"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Amb intenció",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
+    "items": [
+     "Una pausa abans d'actuar",
+     "Mirar quina llavor rego",
+     "Alinear amb els teus valors",
+     "Més calma i sentit"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que actua sense pensar?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: intenció. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
+    "title": "La llavor abans de l'acció",
+    "text": "Tota acció, paraula o moviment va precedit d'un instant d'intenció. Poder observar-la abans d'actuar ens dona llibertat."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "title": "Desactivar el pilot automàtic",
+    "text": "Amb una petita pausa per connectar amb la teva intenció, evites caure en la reactivitat impulsiva i en els vells hàbits."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+    "title": "El \"com\" importa més que el \"què\"",
+    "text": "Una mateixa tasca pot estressar-te o donar-te calma i sentit, segons la facis amb una intenció o una altra."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v14M7.500 11h9M4.500 15c0 3 3 6 7.500 6s7.500-3 7.500-6\"/></svg>",
+    "title": "El teu nord a llarg termini",
+    "text": "Connectar amb les teves intencions més profundes t'ajuda a alinear les decisions diàries amb els teus valors."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "L'aigua i la llavor",
+  "intro": "Imagina que les teves accions són com l'aigua que rega un jardí.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona amb els ulls tancats que rega un jardí sense mirar, i plantes barrejades amb herbes.\"><defs><linearGradient id=\"g331\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g331)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M91 140V176M109 140V176\" stroke=\"#c6daf2\" stroke-width=\"9.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M76 110Q78 92 91 90H109Q122 92 124 110L122 142Q100 148 78 142Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"100\" cy=\"56.0\" r=\"13.0\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M80 96L60 106M120 96L140 106\" stroke=\"#e3edf9\" stroke-width=\"8.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><rect x=\"160\" y=\"150\" width=\"130\" height=\"26\" rx=\"4\" fill=\"#8a6a4a\" opacity=\"0.8\"/><path d=\"M190 176L190 146\" stroke=\"#5fb07a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M190 162.5Q204 159.5 206 152Q192 155 190 162.5Z\" fill=\"#5fb07a\"/><circle cx=\"190\" cy=\"139\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"197\" cy=\"146\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"190\" cy=\"153\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"183\" cy=\"146\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"190\" cy=\"146\" r=\"4\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M230 176L230 148\" stroke=\"#7a8a6a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M250 176L254 150\" stroke=\"#7a8a6a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M150 110q-3 6 0 9q3 -3 0 -9z\" fill=\"#5aa9e6\" opacity=\".85\"/><path d=\"M160 120q-3 6 0 9q3 -3 0 -9z\" fill=\"#5aa9e6\" opacity=\".85\"/><path d=\"M170 112q-3 6 0 9q3 -3 0 -9z\" fill=\"#5aa9e6\" opacity=\".85\"/><circle cx=\"100\" cy=\"66\" r=\"1\" fill=\"#e3edf9\" opacity=\"1\"/></svg>",
+    "title": "Estàs regant tota l'estona",
+    "text": "Quan parles, treballes, et mous o et relaciones, <strong>estàs tirant aigua contínuament</strong> sobre la terra de la teva vida. Què hi creixerà?"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una llavor daurada que serà regada, amb un rellotge que marca una pausa.\"><defs><linearGradient id=\"g332\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g332)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><ellipse cx=\"160\" cy=\"100\" rx=\"5\" ry=\"7\" fill=\"#e3a72f\"/><rect x=\"120\" y=\"150\" width=\"80\" height=\"26\" rx=\"4\" fill=\"#8a6a4a\" opacity=\"0.8\"/><path d=\"M160 54q-3 6 0 9q3 -3 0 -9z\" fill=\"#5aa9e6\" opacity=\".85\"/><path d=\"M156 66q-3 6 0 9q3 -3 0 -9z\" fill=\"#5aa9e6\" opacity=\".85\"/><path d=\"M164 76q-3 6 0 9q3 -3 0 -9z\" fill=\"#5aa9e6\" opacity=\".85\"/><rect x=\"140\" y=\"30\" width=\"40\" height=\"18\" rx=\"4\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M180 36L200 30\" stroke=\"#c6daf2\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\"1\"/><text x=\"160\" y=\"130\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">pausa</text></svg>",
+    "title": "Regar amb els ulls tancats",
+    "text": "Actuar en pilot automàtic és <strong>regar amb els ulls tancats</strong>, alimentant sense voler les males herbes, com una llavor de ressentiment sota un gest amable."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un jardí amb flors obertes, regades amb intenció.\"><defs><linearGradient id=\"g333\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g333)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M70 176L70 130\" stroke=\"#5fb07a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M70 155.3Q84 150.7 86 139.2Q72 143.8 70 155.3Z\" fill=\"#5fb07a\"/><circle cx=\"70\" cy=\"123\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"77\" cy=\"130\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"70\" cy=\"137\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"63\" cy=\"130\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"70\" cy=\"130\" r=\"4\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M130 176L130 118\" stroke=\"#5fb07a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M130 149.9Q144 144.1 146 129.6Q132 135.4 130 149.9Z\" fill=\"#5fb07a\"/><circle cx=\"130\" cy=\"111\" r=\"5.5\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"137\" cy=\"118\" r=\"5.5\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"130\" cy=\"125\" r=\"5.5\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"123\" cy=\"118\" r=\"5.5\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"130\" cy=\"118\" r=\"4\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M190 176L190 126\" stroke=\"#5fb07a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M190 153.5Q204 148.5 206 136Q192 141 190 153.5Z\" fill=\"#5fb07a\"/><circle cx=\"190\" cy=\"119\" r=\"5.5\" fill=\"#e08a9a\" opacity=\"1\"/><circle cx=\"197\" cy=\"126\" r=\"5.5\" fill=\"#e08a9a\" opacity=\"1\"/><circle cx=\"190\" cy=\"133\" r=\"5.5\" fill=\"#e08a9a\" opacity=\"1\"/><circle cx=\"183\" cy=\"126\" r=\"5.5\" fill=\"#e08a9a\" opacity=\"1\"/><circle cx=\"190\" cy=\"126\" r=\"4\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M250 176L250 112\" stroke=\"#5fb07a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M250 147.2Q264 140.8 266 124.8Q252 131.2 250 147.2Z\" fill=\"#5fb07a\"/><circle cx=\"250\" cy=\"105\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"257\" cy=\"112\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"250\" cy=\"119\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"243\" cy=\"112\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"250\" cy=\"112\" r=\"4\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M110 70q-3 6 0 9q3 -3 0 -9z\" fill=\"#5aa9e6\" opacity=\".85\"/><path d=\"M130 80q-3 6 0 9q3 -3 0 -9z\" fill=\"#5aa9e6\" opacity=\".85\"/><path d=\"M150 72q-3 6 0 9q3 -3 0 -9z\" fill=\"#5aa9e6\" opacity=\".85\"/><rect x=\"100\" y=\"40\" width=\"40\" height=\"18\" rx=\"4\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M140 46L160 40\" stroke=\"#c6daf2\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\"1\"/></svg>",
+    "title": "Mirar quina llavor regues",
+    "text": "La pràctica d'avui és <strong>aturar-te un instant abans d'actuar</strong> per mirar quina llavor estàs a punt de regar."
+   }
+  ],
+  "note": "Abans de parlar o de començar alguna cosa, fes una pausa d'una respiració i pregunta't: \"Quina llavor estic a punt de regar?\"."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 33",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-33-intencio/\">Escolta el conte d'aquesta setmana: La importància de l'intenció</a>.",
+   "En el conte, escoltaràs que Hara arriba a la sessió amb una pregunta que no la deixa en pau: què és el que la mou realment? Laia explica que les intencions són com la brúixola que guia les nostres accions.",
+   "Hara recorda l'últim sopar amb la família, quan va respondre de manera agra a la seva germana Amèlia, que li havia comentat que canvia de feina i de projectes cada pocs mesos. <strong>\"És curiós com es perden les intencions enmig de les reaccions\"</strong>, diu al grup.",
+   "Laia la convida a començar el dia amb una intenció, abans de res."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Imagineu-vos començar el dia amb una intenció.\"",
+  "diary_cite": "Proposa Laia al grup, al conte de la setmana 33: La importància de l'intenció."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 33",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què connectem amb la nostra intenció més profunda i amb la qualitat que volem que caracteritzi el nostre comportament."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

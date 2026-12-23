@@ -1,0 +1,129 @@
+{
+ "n": 26,
+ "slug": "sessio-26-ment-de-principiant",
+ "name": "Ment de principiant",
+ "page_title": "Sessió 26: Ment de principiant · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 26 del curs de 40 dies d'Atenció Plena: ment de principiant. Aprèn a mirar la vida amb ulls nous, amb la metàfora del vidre amb pols. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 26: Ment de principiant · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 26 del curs gratuït de 40 dies d'Atenció Plena: aprèn a mirar la vida amb ulls nous, amb la metàfora del vidre amb pols.",
+ "og_alt": "Sessió 26 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Ment de principiant: netejar el vidre",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-26-mente-de-principiante/",
+ "og_image": "og-sessio-26-ment-de-principiant.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 26",
+ "h1": "Ment de principiant:",
+ "h1_em": "netejar el vidre",
+ "lead": "Mirar cada moment com si fos la primera vegada: <strong>amb interès, obertura i curiositat</strong>.",
+ "chip": "Secció 6 · El cor i l'autocompassió",
+ "breath_words": "Curiositat · Obertura · Admiració",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Quan va ser l'última vegada que vas mirar alguna cosa com si fos la primera?",
+  "paragraphs": [
+   "Has vist mai com els nens petits es queden embadalits mirant el moviment d'un insecte o jugant amb una simple caixa de cartró? Veuen el món per primera vegada.",
+   "Nosaltres, a mesura que acumulem experiència, ens anem omplint d'idees preconcebudes. Avui recuperem aquesta mirada."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "Un vidre amb pols",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "items": [
+     "\"Ja sé com acabarà\"",
+     "\"Ja sé què dirà\"",
+     "\"Això ja ho he vist\"",
+     "Tot sembla repetit"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Un vidre net",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+    "items": [
+     "Curiositat",
+     "Obertura",
+     "Cada respiració és única",
+     "Admiració"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que viu en pilot automàtic?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: ment de principiant. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+    "title": "La trampa del \"ja ho sé tot\"",
+    "text": "Viure a través dels nostres filtres, etiquetes i històries personals ens desconnecta de la realitat present."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+    "title": "Mirar amb ulls nous",
+    "text": "La ment de principiant és una actitud d'interès, obertura i curiositat que ens permet veure qualsevol experiència com a nova."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8\"/></svg>",
+    "title": "Rebre l'efímer",
+    "text": "En observar la respiració o els pensaments amb aquesta actitud, ens adonem que cada inspiració és única i cada pensament, una aparició passatgera."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "title": "Obrir-se a l'alegria natural",
+    "text": "L'interès genuí pel que passa en cada instant ens reconnecta amb una sensació d'admiració i alegria."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "El vidre amb pols",
+  "intro": "Imagina que la teva ment és un vidre a través del qual mires la realitat.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una finestra de vidre coberta de pols i taques; a l'altra banda un paisatge borrós.\"><defs><linearGradient id=\"g261\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g261)\"/><rect x=\"70\" y=\"24\" width=\"180\" height=\"140\" rx=\"8\" fill=\"#9bb2d4\" opacity=\"0.35\"/><circle cx=\"110\" cy=\"70\" r=\"8\" fill=\"#7a8a9a\" opacity=\"0.7\"/><circle cx=\"190\" cy=\"100\" r=\"12\" fill=\"#7a8a9a\" opacity=\"0.6\"/><circle cx=\"150\" cy=\"130\" r=\"7\" fill=\"#7a8a9a\" opacity=\"0.7\"/><text x=\"160\" y=\"188\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">\"Ja ho sé\"</text></svg>",
+    "title": "S'omple de pols",
+    "text": "En la rutina, el vidre s'omple de pols i taques: <strong>\"Ja sé com acabarà aquesta reunió\", \"Ja sé què em dirà\"</strong>."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una mà passa un drap sobre el vidre i deixa una franja neta.\"><defs><linearGradient id=\"g262\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g262)\"/><rect x=\"70\" y=\"24\" width=\"180\" height=\"140\" rx=\"8\" fill=\"#9bb2d4\" opacity=\"0.35\"/><rect x=\"70\" y=\"70\" width=\"180\" height=\"40\" rx=\"0\" fill=\"#173a6b\" opacity=\"1\"/><path d=\"M110 110L160 74L210 110Z\" fill=\"#5aa9e6\" opacity=\"1\"/><path d=\"M146 84.1L160 74L174 84.1L160 81.9Z\" fill=\"#fff\" opacity=\"1\"/><path d=\"M158.4 114.4Q156 97.6 165.6 95.2L165.6 78.4Q170.4 73.6 174 78.4L174 90.4L175.2 71.2Q180 66.4 183.6 71.2L183.6 90.4L186 73.6Q190.8 70 194.4 74.8L193.2 92.8L196.8 82Q202.8 79.6 204 85.6L201.6 112Q196.8 126.4 180 126.4Q163.2 126.4 158.4 114.4Z\" fill=\"#e3edf9\" opacity=\"1\"/><text x=\"160\" y=\"188\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">netejar el vidre</text></svg>",
+    "title": "Netejar el vidre",
+    "text": "La ment de principiant consisteix a <strong>netejar aquest vidre</strong>. No és esborrar el que saps: la teva experiència continua sent valuosa."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona mira amb admiració una fulla que sosté a la mà.\"><defs><linearGradient id=\"g263\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g263)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M101 140V176M119 140V176\" stroke=\"#c6daf2\" stroke-width=\"9.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M86 110Q88 92 101 90H119Q132 92 134 110L132 142Q110 148 88 142Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"110\" cy=\"56.0\" r=\"13.0\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M89 96L84 132M131 96L136 132\" stroke=\"#e3edf9\" stroke-width=\"8.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M170 120q16-20 34 0q-16 20-34 0z\" fill=\"#5fb07a\" opacity=\"1\"/><path d=\"M172 122L202 118\" stroke=\"#2a6a4a\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M211 118L221 118\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M204 135L211 142\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M187 142L187 152\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M170 135L163 142\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M163 118L153 118\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M170 101L163 94\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M187 94L187 84\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M204 101L211 94\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M100.4 70Q110 79.6 119.6 70\" stroke=\"#5aa9e6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/></svg>",
+    "title": "Cada moment, per primera vegada",
+    "text": "Es tracta d'acostar-se a cada moment, a cada conversa i a cada tasca <strong>com si fos la primera vegada</strong> que ho vius."
+   }
+  ],
+  "note": "Avui, en una conversa o una tasca corrent, mira-la com si fos la primera vegada. Què hi descobreixes?"
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 26",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-26-ment-de-principiant/\">Escolta el conte d'aquesta setmana: Ment del Principiant</a>.",
+   "En el conte, escoltaràs que Hara entra a la sala amb ganes d'alguna cosa nova, i que Laia anuncia just el tema que necessitava: la ment de principiant. Aquella sensació d'admiració era just el que la seva ment inquieta anhelava.",
+   "Hara recorda com se sentia amb el paisatge del poble quan va tornar després d'anys a la ciutat: <strong>un tresor redescobert</strong>. Amb el temps, la rutina havia apagat la màgia. \"Com puc recuperar-la?\"",
+   "Laia proposa triar un objecte senzill, com una tassa, una fulla o una pedra. Hara tria la polsera de cuir que porta al canell."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Realment, admiro la dedicació que poses a tot el que fas.\"",
+  "diary_cite": "El que Hara diu de sobte a la seva mare, al conte de la setmana 26: Ment del Principiant."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 26",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què mirem un objecte senzill, la respiració i els pensaments com si fos la primera vegada."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

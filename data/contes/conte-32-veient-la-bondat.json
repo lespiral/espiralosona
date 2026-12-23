@@ -1,0 +1,58 @@
+{
+ "n": 32,
+ "slug": "conte-32-veient-la-bondat",
+ "page_title": "Veient la bondat: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 32, aprèn a veure la bondat. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 32: Veient la bondat",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 32, aprèn a veure la bondat. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 32: Veient la bondat. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-32-veient-la-bondat.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-32-viendo-la-bondad/",
+ "head": {
+  "side": "r",
+  "image": "capcalera-conte-32-veient-la-bondat.jpg",
+  "position": "31% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 32 de 40 · conte de mindfulness"
+ },
+ "h1": "Veient la bondat:",
+ "h1_em": "el conte de Hara",
+ "lead": "I si ens fixéssim en el que és bo? Escolta com Hara busca la bondat en les petites coses i s'atreveix a dir a la seva germana el que veu en ella.",
+ "player": {
+  "title": "Veient la bondat",
+  "audio": "cuento-32-viendo-la-bondad.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a veure la bondat (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "El somriure del forner",
+  "paragraphs": [
+   "Laia proposa canviar la mirada: \"Ens hem acostumat a veure els defectes en nosaltres i en els altres. I si decidíssim fixar-nos en el que és bo?\". Hara reconeix que la seva ment sempre va de pressa, fixant-se en el que falta.",
+   "Laia els demana començar per ells mateixos, reconeixent les seves pròpies qualitats. Hara nota una resistència al principi. Durant la setmana es proposa <strong>veure la bondat en les petites coses</strong>: el somriure del forner en oferir-li pa acabat de fer.",
+   "Amb la seva germana Amèlia, s'atreveix a dir-li el que veu en ella."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Ets molt valenta per prendre decisions que et fan feliç.\"",
+  "diary_cite": "El que Hara diu a Amèlia, amb sinceritat, al conte de la setmana 32: Veient la bondat."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 32 del curs: Veient la bondat: moure el focus del teatre",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 32",
+  "href": "/curs-atencio-plena-40-dies/sessio-32-veient-la-bondat/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

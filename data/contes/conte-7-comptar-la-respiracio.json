@@ -1,0 +1,58 @@
+{
+ "n": 7,
+ "slug": "conte-7-comptar-la-respiracio",
+ "page_title": "Comptar la respiració: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 7, aprèn a comptar la respiració. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 7: Comptar la respiració",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 7, aprèn a comptar la respiració. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 7: Comptar la respiració. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-7-comptar-la-respiracio.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-7-contar-la-respiracion/",
+ "head": {
+  "side": "l",
+  "image": "capcalera-conte-7-comptar-la-respiracio.jpg",
+  "position": "73% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 7 de 40 · conte de mindfulness"
+ },
+ "h1": "Comptar la respiració:",
+ "h1_em": "el conte de Hara",
+ "lead": "A Hara se li perd el compte de seguida. Escolta com li serveixen cinc respiracions davant d'una trucada inesperada.",
+ "player": {
+  "title": "Comptar la respiració",
+  "audio": "cuento-7-contar-la-respiracion.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a comptar la respiració (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Cinc respiracions abans de respondre",
+  "paragraphs": [
+   "A Hara li resulta més difícil del que esperava: perd el compte de seguida. Però Laia li recorda que n'hi ha prou amb tornar a començar, sense jutjar-se.",
+   "Un dia rep una trucada inesperada d'algú del seu passat i la ment se li dispara amb mil preguntes. En lloc de contestar a correcuita, <strong>fa cinc respiracions</strong>: inspirar, \"u\"; expirar, \"u\".",
+   "Després respon amb calma. I aquella setmana també compta respiracions a la cua del supermercat i quan els seus pares li fan una pregunta incòmoda, que ara afronta amb un somriure tranquil."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Només intento estar més present amb el que dic. Escoltar millor i dir menys, però que valgui la pena.\"",
+  "diary_cite": "El que Hara respon a Miquel, que la veu \"molt tranquil·la\", al conte de la setmana 7: La tècnica de comptar la respiració."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 7 del curs: Comptar la respiració com a barana de la ment",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 7",
+  "href": "/curs-atencio-plena-40-dies/sessio-7-comptar-la-respiracio/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

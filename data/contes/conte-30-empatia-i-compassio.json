@@ -1,0 +1,58 @@
+{
+ "n": 30,
+ "slug": "conte-30-empatia-i-compassio",
+ "page_title": "Empatia i compassió: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 30, aprèn a sentir empatia i compassió. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 30: Empatia i compassió",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 30, aprèn a sentir empatia i compassió. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 30: Empatia i compassió. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-30-empatia-i-compassio.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-30-empatia-y-compasion/",
+ "head": {
+  "side": "r",
+  "image": "capcalera-conte-30-empatia-i-compassio.jpg",
+  "position": "27% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 30 de 40 · conte de mindfulness"
+ },
+ "h1": "Empatia i compassió:",
+ "h1_em": "el conte de Hara",
+ "lead": "Hara pensa en la seva germana plorant sola. Escolta què fa quan, en lloc d'animar-la, es queda al seu costat.",
+ "player": {
+  "title": "Empatia i compassió",
+  "audio": "cuento-30-empatia-y-compasion.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a sentir empatia i compassió (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Quedar-se en el dolor de l'altre",
+  "paragraphs": [
+   "Laia proposa pensar en algú que hagi patit recentment i visualitzar-ne la situació amb detall. Hara pensa en la seva germana Amèlia plorant sola a casa.",
+   "Sent inquietud: la seva reacció natural és distreure's o canviar de pensament. I s'adona que, per la seva naturalesa optimista, sempre ha evitat quedar-se en el dolor dels altres, <strong>oferint solucions ràpides</strong> o distraient-los amb la seva energia.",
+   "Aquella setmana va a veure Amèlia a casa seva i, en lloc d'animar-la, es queda al seu costat."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"És molt dur, ho sé. Però estàs fent tot el que pots, i això és molt. Estic aquí amb tu.\"",
+  "diary_cite": "El que Hara diu a la seva germana Amèlia, al conte de la setmana 30: Empatia i compassió."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 30 del curs: Empatia i compassió: dues guitarres afinades",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 30",
+  "href": "/curs-atencio-plena-40-dies/sessio-30-empatia-i-compassio/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

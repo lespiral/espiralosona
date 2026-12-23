@@ -207,4 +207,56 @@
     window.addEventListener('resize', upd);
     upd();
   });
+  // Compartir (sessions i contes): WhatsApp i «Copia l'enllaç» amb l'adreça real de la pàgina, sense dades de seguiment
+  (function () {
+    var wa = document.getElementById('share-wa'), cp = document.getElementById('share-copy'), ok = document.getElementById('share-ok');
+    if (!cp) return;
+    var url = location.href.split('#')[0];
+    if (wa) wa.href = 'https://wa.me/?text=' + encodeURIComponent((wa.getAttribute('data-msg') || '') + ' ' + url);
+    function done(t) { if (ok) { ok.textContent = t; setTimeout(function () { ok.textContent = ''; }, 3500); } }
+    function fallback() {
+      var t = document.createElement('textarea'); t.value = url; t.setAttribute('readonly', '');
+      t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); done("Enllaç copiat. Ja el pots enganxar on vulguis."); }
+      catch (e) { done("No s'ha pogut copiar. Copia l'adreça des de la barra del navegador."); }
+      document.body.removeChild(t);
+    }
+    cp.addEventListener('click', function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { done("Enllaç copiat. Ja el pots enganxar on vulguis."); }, fallback);
+      } else { fallback(); }
+    });
+  })();
+
+  // Reproductor dels contes de Hara: reprodueix des de la mateixa pàgina (sense botó de descàrrega)
+  (function () {
+    var box = document.getElementById('player'), a = document.getElementById('aud');
+    if (!box || !a) return;
+    var play = document.getElementById('pl-play'), back = document.getElementById('pl-back'), fwd = document.getElementById('pl-fwd');
+    var seek = document.getElementById('pl-seek'), cur = document.getElementById('pl-cur'), dur = document.getElementById('pl-dur');
+    var spd = document.getElementById('pl-speed'), msg = document.getElementById('pl-msg');
+    var rates = [1, 1.25, 0.85], ri = 0, dragging = false;
+    function fmt(s) { if (!isFinite(s) || s < 0) return '--:--'; var m = Math.floor(s / 60), x = Math.floor(s % 60); return m + ':' + (x < 10 ? '0' : '') + x; }
+    function paint() {
+      var d = a.duration, t = a.currentTime;
+      cur.textContent = fmt(t);
+      if (isFinite(d) && d > 0) { dur.textContent = fmt(d); if (!dragging) seek.value = Math.round(t / d * 1000); }
+      seek.style.setProperty('--p', (seek.value / 10) + '%');
+    }
+    function off(t) { box.classList.add('is-off'); box.classList.remove('is-playing'); msg.textContent = t; play.setAttribute('aria-disabled', 'true'); }
+    if (box.classList.contains('is-off')) { play.setAttribute('aria-disabled', 'true'); [play, back, fwd, spd, seek].forEach(function (el) { el.disabled = true; }); return; }
+    a.addEventListener('loadedmetadata', paint);
+    a.addEventListener('timeupdate', paint);
+    a.addEventListener('play', function () { box.classList.add('is-playing'); play.setAttribute('aria-label', 'Pausar el conte'); });
+    a.addEventListener('pause', function () { box.classList.remove('is-playing'); play.setAttribute('aria-label', 'Reproduir el conte'); });
+    a.addEventListener('ended', function () { box.classList.remove('is-playing'); a.currentTime = 0; paint(); msg.textContent = 'Fi del conte. Gràcies per escoltar.'; });
+    a.addEventListener('error', function () { off("L'àudio d'aquest conte estarà disponible molt aviat."); });
+    play.addEventListener('click', function () { msg.textContent = ''; if (a.paused) { var p = a.play(); if (p && p.catch) p.catch(function () { off("No s'ha pogut reproduir l'àudio. Torna-ho a provar d'aquí a una estona."); }); } else a.pause(); });
+    back.addEventListener('click', function () { a.currentTime = Math.max(0, a.currentTime - 15); });
+    fwd.addEventListener('click', function () { if (isFinite(a.duration)) a.currentTime = Math.min(a.duration, a.currentTime + 15); });
+    seek.addEventListener('input', function () { dragging = true; if (isFinite(a.duration)) a.currentTime = seek.value / 1000 * a.duration; seek.style.setProperty('--p', (seek.value / 10) + '%'); cur.textContent = fmt(a.currentTime); });
+    seek.addEventListener('change', function () { dragging = false; });
+    spd.addEventListener('click', function () { ri = (ri + 1) % rates.length; a.playbackRate = rates[ri]; spd.textContent = 'Velocitat ' + String(rates[ri]).replace('.', ',') + '×'; });
+    if ('mediaSession' in navigator) { try { navigator.mediaSession.metadata = new MediaMetadata({ title: box.getAttribute('data-title') || 'Conte de Hara', artist: 'Aleix Boronat', album: 'Les 40 setmanes de la transformació de Hara' }); } catch (e) {} }
+  })();
 })();

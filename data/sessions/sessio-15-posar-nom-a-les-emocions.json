@@ -1,0 +1,129 @@
+{
+ "n": 15,
+ "slug": "sessio-15-posar-nom-a-les-emocions",
+ "name": "Posar nom a les emocions",
+ "page_title": "Sessió 15: Posar nom a les emocions · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 15 del curs de 40 dies d'Atenció Plena: posar nom a les emocions. Aprèn a posar nom suau a les emocions sense quedar-te atrapat en elles, amb la metàfora de veure-les des de fora. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 15: Posar nom a les emocions · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 15 del curs gratuït de 40 dies d'Atenció Plena: aprèn a posar nom suau a les emocions sense quedar-te atrapat en elles, amb la metàfora de veure-les des de fora.",
+ "og_alt": "Sessió 15 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Posar nom a les emocions amb suavitat",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-15-poner-nombre-a-las-emociones/",
+ "og_image": "og-sessio-15-posar-nom-a-les-emocions.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 15",
+ "h1": "Posar nom a les emocions",
+ "h1_em": "amb suavitat",
+ "lead": "Anomenar una emoció és <strong>separar-se una mica d'ella</strong>, el just per deixar d'estar-hi completament a dins.",
+ "chip": "Secció 3 · Habitant les emocions",
+ "breath_words": "Posa nom · Observa · Torna",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Quantes coses sents alhora?",
+  "paragraphs": [
+   "El propòsit de l'Atenció Plena no és desfer-nos dels pensaments i les emocions, sinó adonar-nos-en i deixar que es moguin amb una atenció amable.",
+   "Avui afegim una eina nova a la teva pràctica: posar nom al que sents."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "Dins de l'emoció",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "items": [
+     "Identificat amb ella",
+     "Tot es barreja",
+     "Sense distància",
+     "Costa veure-la"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Amb un nom suau",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+    "items": [
+     "La reconeixes",
+     "La veus \"des de fora\"",
+     "Notes com canvia",
+     "Tornes a la teva àncora"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que se sent barrejat per dins?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: posar nom a les emocions. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+    "title": "El poder de posar nom",
+    "text": "Anomenar una emoció amb suavitat ajuda a reconèixer-la i a observar-la de prop, sense quedar arrossegat per ella."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9c3-3 6 3 9 0s6-3 9 0M3 15c3-3 6 3 9 0s6-3 9 0\"/></svg>",
+    "title": "La dansa de les emocions",
+    "text": "L'experiència humana està plena de matisos. És normal sentir emocions diferents, fins i tot contradictòries, alhora. Observa com pugen, baixen i canvien."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v14M7.500 11h9M4.500 15c0 3 3 6 7.500 6s7.500-3 7.500-6\"/></svg>",
+    "title": "Com tornar a l'àncora",
+    "text": "Si una emoció forta et treu del teu centre: deixa anar l'aire, porta l'atenció a l'emoció, anomena-la amb suavitat i, quan baixi la intensitat, torna a la teva àncora."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "title": "També les emocions agradables",
+    "text": "De vegades costa més reconèixer i acceptar les emocions agradables, com l'alegria o el benestar. Si notes aquesta resistència, només cal notar-la."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "Veure-les des de fora",
+  "intro": "Podem sentir alhora amor, cura, tensió i cansament cap a una mateixa persona o situació.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona envoltada de diverses bombolles amb emocions diferents alhora: tendresa, tensió, cansament.\"><defs><linearGradient id=\"g151\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g151)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M151.4 141.8V176M168.6 141.8V176\" stroke=\"#c6daf2\" stroke-width=\"8.549999999999999\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M137.2 113.3Q139.1 96.2 151.4 94.3H168.6Q180.9 96.2 182.8 113.3L180.9 143.7Q160 149.4 139.1 143.7Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"62.0\" r=\"12.35\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M140.1 100L135.3 134.2M179.9 100L184.7 134.2\" stroke=\"#e3edf9\" stroke-width=\"7.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><rect x=\"23.0\" y=\"46\" width=\"82\" height=\"28\" rx=\"14\" fill=\"#e08a9a\" opacity=\"1\"/><text x=\"64\" y=\"64\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\">tendresa</text><rect x=\"216.0\" y=\"44\" width=\"80\" height=\"28\" rx=\"14\" fill=\"#ef6a5a\" opacity=\"1\"/><text x=\"256\" y=\"62\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\">tensió</text><rect x=\"14.0\" y=\"104\" width=\"92\" height=\"28\" rx=\"14\" fill=\"#5aa9e6\" opacity=\"1\"/><text x=\"60\" y=\"122\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\">cansament</text><rect x=\"224.0\" y=\"104\" width=\"76\" height=\"28\" rx=\"14\" fill=\"#5fb07a\" opacity=\"1\"/><text x=\"262\" y=\"122\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\">afecte</text></svg>",
+    "title": "Moltes emocions alhora",
+    "text": "Cap a una mateixa persona o situació podem sentir <strong>coses diferents i fins i tot contradictòries</strong> al mateix temps."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona que sosté una etiqueta amb la paraula tensió i la mira a certa distància.\"><defs><linearGradient id=\"g152\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g152)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M81 140V176M99 140V176\" stroke=\"#c6daf2\" stroke-width=\"9.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M66 110Q68 92 81 90H99Q112 92 114 110L112 142Q90 148 68 142Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"90\" cy=\"56.0\" r=\"13.0\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M70 96L66 130M110 96L96 112L91 104\" stroke=\"#e3edf9\" stroke-width=\"8.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><circle cx=\"220\" cy=\"90\" r=\"34\" fill=\"#5aa9e6\" opacity=\"0.35\"/><path d=\"M194 90C194 60 240 60 234 84C230 104 196 106 210 76C220 56 250 80 242 102\" stroke=\"#c6daf2\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><rect x=\"177.0\" y=\"126\" width=\"86\" height=\"28\" rx=\"14\" fill=\"#5aa9e6\" opacity=\"1\"/><text x=\"220\" y=\"144\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\">tensió</text><path d=\"M150 92L184 92\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M177 95.8L184 92L177 88.2\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></svg>",
+    "title": "Un nom suau",
+    "text": "Quan anomenem una emoció, és com <strong>separar-se una mica</strong>: la veiem des de fora, la reconeixem i deixem d'estar-hi completament identificats."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona asseguda al costat del riu amb una fletxa que torna a la respiració.\"><defs><linearGradient id=\"g153\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g153)\"/><path d=\"M0 130q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.5\"/><path d=\"M0 154q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0V200H0Z\" fill=\"#94bce8\" opacity=\"0.3\"/><path d=\"M65.7 114.2H88.7V130\" stroke=\"#c6daf2\" stroke-width=\"6.4799999999999995\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M55.6 83.9Q57 73.8 67.1 72.4H77.2Q85.8 73.8 85.8 83.9L84.4 114.2H57Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"70\" cy=\"49.36\" r=\"9.36\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"70\" cy=\"70\" r=\"18\" fill=\"none\" stroke=\"#94bce8\" stroke-width=\"2\" stroke-dasharray=\"3 4\"/><path d=\"M210 90v30M196 106h28M200 124a14 14 0 0 0 20 0\" stroke=\"#c6daf2\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><text x=\"210\" y=\"150\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">la teva àncora</text></svg>",
+    "title": "I tornar a l'àncora",
+    "text": "Combinem el reconeixement amb la teva àncora, la respiració o el cos, i <strong>observem com canvia</strong> quan li donem espai."
+   }
+  ],
+  "note": "Quan notis una emoció, posa-li un nom suau per dins (\"inseguretat\", \"tensió\", \"tendresa\") i torna a la respiració."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 15",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-15-posar-nom-a-les-emocions/\">Escolta el conte d'aquesta setmana: Posar nom a les emocions</a>.",
+   "En el conte, escoltaràs que Laia explica que, en anomenar una emoció, és com si de cop la veiéssim des de fora. A Hara li serveix per ordenar el que sent: la incertesa pel seu futur, la pressió amb els seus pares, la confusió amb Miquel.",
+   "Ho prova aquell mateix dia, de tornada a casa, mirant l'aigua del riu. Sent tensió a l'estómac, tanca els ulls i <strong>es pregunta</strong>: \"Què és això?\".",
+   "En dir-ho en veu alta, la sensació se suavitza. El riu continua fluint, indiferent a les seves emocions, i ella sent que també pot fluir."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Perquè si reconec com em sento, aleshores no tinc excuses per fugir.\"",
+  "diary_cite": "El que Hara respon amb humor i honestedat, al conte de la setmana 15: Posar nom a les emocions."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 15",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què combinem el reconeixement de les emocions amb la teva àncora, anomenant-les amb suavitat i observant com canvien."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

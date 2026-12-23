@@ -1,0 +1,58 @@
+{
+ "n": 24,
+ "slug": "conte-24-reconeixer-acceptar-investigar-nodrir",
+ "page_title": "Reconèixer, acceptar, investigar, nodrir (RAIN): conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 24, aprèn a reconèixer, acceptar, investigar i nodrir el que sent. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 24: Reconèixer, acceptar, investigar, nodrir (RAIN)",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 24, aprèn a reconèixer, acceptar, investigar i nodrir el que sent. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 24: Reconèixer, acceptar, investigar, nodrir (RAIN). Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-24-reconeixer-acceptar-investigar-nodrir.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-24-reconocer-aceptar-investigar-nutrir/",
+ "head": {
+  "side": "l",
+  "image": "capcalera-conte-24-reconeixer-acceptar-investigar-nodrir.jpg",
+  "position": "64% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 24 de 40 · conte de mindfulness"
+ },
+ "h1": "Reconèixer, acceptar, investigar, nodrir (RAIN):",
+ "h1_em": "el conte de Hara",
+ "lead": "Quatre paraules a la pissarra: reconèixer, acceptar, investigar i nodrir. Escolta com les prova Hara, amb curiositat.",
+ "player": {
+  "title": "Reconèixer, acceptar, investigar, nodrir (RAIN)",
+  "audio": "cuento-24-reconocer-aceptar-investigar-nutrir.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a reconèixer, acceptar, investigar i nodrir el que sent (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Quatre paraules a la pissarra",
+  "paragraphs": [
+   "Laia escriu les quatre paraules a la pissarra i explica el primer pas: reconèixer el que estàs experimentant, simplement posant nom a l'emoció. Per exemple: \"Estic nerviosa\".",
+   "A Hara, que sovint lluita amb la incomoditat de sentir-se exposada, li hauria resultat més fàcil distreure's. Però <strong>decideix provar-ho</strong> amb curiositat.",
+   "El tercer pas, Investigar, no és \"com un detectiu\", sinó amb una actitud amable i curiosa: \"Què hi ha sota aquesta emoció?\"."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"El tercer pas és Investigar, però no com a detectiu.\"",
+  "diary_cite": "Diu Laia sobre el tercer pas, amb un somriure, al conte de la setmana 24: Reconèixer, acceptar, investigar, nodrir."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 24 del curs: RAIN: quatre passos per encendre els fars",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 24",
+  "href": "/curs-atencio-plena-40-dies/sessio-24-reconeixer-acceptar-investigar-nodrir/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

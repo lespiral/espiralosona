@@ -1,0 +1,129 @@
+{
+ "n": 36,
+ "slug": "sessio-36-parlar-atent",
+ "name": "Parlar atent",
+ "page_title": "Sessió 36: Parlar atent · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 36 del curs de 40 dies d'Atenció Plena: parlar atent. Aprèn a parlar amb presència, amb la metàfora de l'aigua que flueix de tu cap als altres. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 36: Parlar atent · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 36 del curs gratuït de 40 dies d'Atenció Plena: aprèn a parlar amb presència, amb la metàfora de l'aigua que flueix de tu cap als altres.",
+ "og_alt": "Sessió 36 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Parlar atent: netejar l'aigua que surt de tu",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-36-hablar-atento/",
+ "og_image": "og-sessio-36-parlar-atent.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 36",
+ "h1": "Parlar atent:",
+ "h1_em": "netejar l'aigua que surt de tu",
+ "lead": "Parlar amb atenció no és callar el que penses: <strong>és parlar des del teu centre</strong>, amb una intenció neta.",
+ "chip": "Secció 7 · Mindfulness en les relacions",
+ "breath_words": "Pausa · Intenció · Paraula",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9c3-3 6 3 9 0s6-3 9 0M3 15c3-3 6 3 9 0s6-3 9 0\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Des d'on parles?",
+  "paragraphs": [
+   "Després d'escoltar, toca mirar l'altra meitat de la comunicació: com parlem nosaltres.",
+   "Avui practiquem prestar atenció al que diem i a des d'on ho diem."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "Sense atenció",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "items": [
+     "Parlar amb por",
+     "Necessitat de controlar",
+     "Respondre de pressa",
+     "Paraules que es deformen"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Amb atenció",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9c3-3 6 3 9 0s6-3 9 0M3 15c3-3 6 3 9 0s6-3 9 0\"/></svg>",
+    "items": [
+     "Una micropausa",
+     "Mirar el teu estat intern",
+     "Intenció neta",
+     "Paraules que construeixen"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que diu les coses amb molta cura?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: parlar atent. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9c3-3 6 3 9 0s6-3 9 0M3 15c3-3 6 3 9 0s6-3 9 0\"/></svg>",
+    "title": "El poder de la paraula",
+    "text": "Les nostres interaccions diàries es formen amb el que diem. Parlar amb presència amable ens permet construir vincles sòlids."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+    "title": "La motivació amagada",
+    "text": "Quan parlem sense atenció, la comunicació es deforma pels nostres temors inconscients, la necessitat de controlar o de tenir raó."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "title": "La pausa abans del verb",
+    "text": "Frenar una mica abans de parlar et connecta amb el teu centre i permet que les paraules neixin d'una intenció neta."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+    "title": "Paciència amb el procés",
+    "text": "Canviar hàbits de comunicació molt arrelats requereix pràctica constant. Només adonar-te de la teva intenció ja és un avenç."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "L'aigua que surt de tu",
+  "intro": "Imagina que les teves paraules són com un raig d'aigua que surt de tu cap a les persones que t'envolten.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona de qui surt un raig d'aigua neta cap a una altra persona.\"><defs><linearGradient id=\"g361\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g361)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M71.9 143.6V176M88.1 143.6V176\" stroke=\"#c6daf2\" stroke-width=\"8.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M58.4 116.6Q60.2 100.4 71.9 98.6H88.1Q99.8 100.4 101.6 116.6L99.8 145.4Q80 150.8 60.2 145.4Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"80\" cy=\"68.0\" r=\"11.700000000000001\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M61.1 104L56.6 136.4M98.9 104L103.4 136.4\" stroke=\"#e3edf9\" stroke-width=\"7.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M231.9 143.6V176M248.1 143.6V176\" stroke=\"#c6daf2\" stroke-width=\"8.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M218.4 116.6Q220.2 100.4 231.9 98.6H248.1Q259.8 100.4 261.6 116.6L259.8 145.4Q240 150.8 220.2 145.4Z\" fill=\"#c6daf2\" opacity=\"1\"/><circle cx=\"240\" cy=\"68.0\" r=\"11.700000000000001\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M221.1 104L216.6 136.4M258.9 104L263.4 136.4\" stroke=\"#c6daf2\" stroke-width=\"7.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M110 100Q160 76 208 100\" stroke=\"#5aa9e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.9\"/><path d=\"M110 100Q160 76 208 100\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.6\"/></svg>",
+    "title": "Aigua neta",
+    "text": "Quan actues des de la claredat i la presència, l'aigua és <strong>neta i transparent</strong>, i nodreix la relació."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona de qui surt un raig d'aigua tèrbola i remoguda.\"><defs><linearGradient id=\"g362\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g362)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M71.9 143.6V176M88.1 143.6V176\" stroke=\"#c6daf2\" stroke-width=\"8.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M58.4 116.6Q60.2 100.4 71.9 98.6H88.1Q99.8 100.4 101.6 116.6L99.8 145.4Q80 150.8 60.2 145.4Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"80\" cy=\"68.0\" r=\"11.700000000000001\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M61.1 104L56.6 136.4M98.9 104L103.4 136.4\" stroke=\"#e3edf9\" stroke-width=\"7.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M231.9 143.6V176M248.1 143.6V176\" stroke=\"#c6daf2\" stroke-width=\"8.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M218.4 116.6Q220.2 100.4 231.9 98.6H248.1Q259.8 100.4 261.6 116.6L259.8 145.4Q240 150.8 220.2 145.4Z\" fill=\"#c6daf2\" opacity=\"1\"/><circle cx=\"240\" cy=\"68.0\" r=\"11.700000000000001\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M221.1 104L216.6 136.4M258.9 104L263.4 136.4\" stroke=\"#c6daf2\" stroke-width=\"7.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M110 100Q160 76 208 100\" stroke=\"#8a7a5a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.9\"/><circle cx=\"150\" cy=\"86\" r=\"4\" fill=\"#6a5a3a\" opacity=\"1\"/><circle cx=\"180\" cy=\"90\" r=\"5\" fill=\"#6a5a3a\" opacity=\"1\"/><path d=\"M162.4 42L154 55.2H160L156.4 66L167.2 51.6H161.2Z\" fill=\"#e3a72f\" opacity=\"1\"/></svg>",
+    "title": "Aigua tèrbola",
+    "text": "Quan parles des del nerviosisme o l'enuig, l'aigua s'enterboleix. <strong>El missatge arriba deformat</strong>."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona fa una pausa amb la mà al pit abans de parlar i l'aigua s'aclareix.\"><defs><linearGradient id=\"g363\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g363)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M101 140V176M119 140V176\" stroke=\"#c6daf2\" stroke-width=\"9.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M86 110Q88 92 101 90H119Q132 92 134 110L132 142Q110 148 88 142Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"110\" cy=\"56.0\" r=\"13.0\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M90 96L86 130M130 96L116 112L111 104\" stroke=\"#e3edf9\" stroke-width=\"8.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><circle cx=\"110\" cy=\"118\" r=\"44\" fill=\"#5aa9e6\" opacity=\"0.2\"/><path d=\"M150 100Q190 82 230 100\" stroke=\"#5aa9e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.9\"/><text x=\"190\" y=\"150\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">pausa</text></svg>",
+    "title": "Netejar el raig",
+    "text": "Aquesta lliçó ens convida a <strong>netejar el corrent de la nostra comunicació</strong>: no callar el que penses, sinó parlar des del teu centre més savi."
+   }
+  ],
+  "note": "Abans d'una conversa difícil, fes una micropausa i pregunta't: \"Des de quin estat parlaré? Quina intenció tinc?\"."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 36",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-36-parlar-atent/\">Escolta el conte d'aquesta setmana: Parlar conscient</a>.",
+   "En el conte, escoltaràs que Hara, sempre comunicativa i espontània, i de vegades massa ràpida en les respostes, comença a reflexionar sobre el seu propi discurs.",
+   "Aquella setmana, la seva mare es mostra preocupada per la manca d'estabilitat de Hara. El primer impuls de Hara és defensar-se i enumerar els seus assoliments, però <strong>recorda el que Laia va proposar i s'atura un moment</strong>: cal dir tot això? Ajudarà realment?",
+   "S'adona que podria ser només un intent d'afirmar el seu ego."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Si una resposta no passa per aquests filtres, potser no cal dir-la.\"",
+  "diary_cite": "El que Laia proposa al grup, al conte de la setmana 36: Parlar conscient."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 36",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què practiquem aturar-nos abans de parlar i connectar amb la nostra intenció abans d'expressar-nos."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

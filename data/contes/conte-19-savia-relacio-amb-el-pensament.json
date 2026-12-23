@@ -1,0 +1,58 @@
+{
+ "n": 19,
+ "slug": "conte-19-savia-relacio-amb-el-pensament",
+ "page_title": "Sàvia relació amb el pensament: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 19, aprèn a relacionar-se amb saviesa amb els seus pensaments. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 19: Sàvia relació amb el pensament",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 19, aprèn a relacionar-se amb saviesa amb els seus pensaments. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 19: Sàvia relació amb el pensament. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-19-savia-relacio-amb-el-pensament.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-19-sabia-relacion-con-el-pensamiento/",
+ "head": {
+  "side": "l",
+  "image": "capcalera-conte-19-savia-relacio-amb-el-pensament.jpg",
+  "position": "70% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 19 de 40 · conte de mindfulness"
+ },
+ "h1": "Sàvia relació amb el pensament:",
+ "h1_em": "el conte de Hara",
+ "lead": "Darrere de molts pensaments, Hara descobreix una mateixa història de fons. Escolta com la mira amb curiositat a la vora del riu.",
+ "player": {
+  "title": "Sàvia relació amb el pensament",
+  "audio": "cuento-19-sabia-relacion-con-el-pensamiento.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a relacionar-se amb saviesa amb els seus pensaments (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Una història de fons i un nom breu",
+  "paragraphs": [
+   "Hara s'adona que, tot i que té molts pensaments, quasi tots es redueixen a una mateixa història de fons: \"no sóc suficient\".",
+   "Laia li proposa <strong>posar un nom breu a aquest tema central</strong>, com \"preocupació per l'autoestima\" o \"por al fracàs\", i mirar des d'aquí amb curiositat.",
+   "Una tarda, a la vora del riu, observa que la seva preocupació més persistent és la seva empresa de guies i, en lloc d'enganxar-s'hi, la veu amb uns altres ulls."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Interessant. Però no és una emergència, és només un patró conegut.\"",
+  "diary_cite": "El que Hara es diu en reconèixer la història de fons, al conte de la setmana 19: Sàvia relació amb els pensaments."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 19 del curs: Una sàvia relació amb el pensament: el mapa no és el paisatge",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 19",
+  "href": "/curs-atencio-plena-40-dies/sessio-19-savia-relacio-amb-el-pensament/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

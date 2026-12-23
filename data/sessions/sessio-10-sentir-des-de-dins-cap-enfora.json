@@ -1,0 +1,129 @@
+{
+ "n": 10,
+ "slug": "sessio-10-sentir-des-de-dins-cap-enfora",
+ "name": "Sentir des de dins cap enfora",
+ "page_title": "Sessió 10: Sentir des de dins cap enfora · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 10 del curs de 40 dies d'Atenció Plena: sentir des de dins cap enfora. Aprèn a recórrer el cos des del seu interior, amb la metàfora de l'instrument musical. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 10: Sentir des de dins cap enfora · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 10 del curs gratuït de 40 dies d'Atenció Plena: aprèn a recórrer el cos des del seu interior, amb la metàfora de l'instrument musical.",
+ "og_alt": "Sessió 10 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Sentir des de dins cap enfora",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-10-sentir-desde-dentro-hacia-fuera/",
+ "og_image": "og-sessio-10-sentir-des-de-dins-cap-enfora.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 10",
+ "h1": "Sentir",
+ "h1_em": "des de dins cap enfora",
+ "lead": "No és mirar el cos com un objecte: és <strong>sentir-lo des de dins</strong>, com una caixa de ressonància viva.",
+ "chip": "Secció 2 · Habitant el cos",
+ "breath_words": "Dins · Ressona · Arrela",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Quan notes el teu cos?",
+  "paragraphs": [
+   "La majoria ens relacionem amb el cos des de fora: el mirem al mirall, vigilem el seu aspecte o el notem només quan fa mal la superfície.",
+   "Avui practiquem una altra cosa: recórrer el cos i sentir-lo des de dins."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "El cos com a objecte",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+    "items": [
+     "Mirar-lo al mirall",
+     "Vigilar el seu aspecte",
+     "Notar-lo només si molesta",
+     "Viure a poca distància d'ell"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "El cos com a espai viu",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "items": [
+     "Sentir-lo des de dins",
+     "Notar mans, tronc i ventre",
+     "Acollir el que hi ha",
+     "Arrelar al present"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que se sent desconnectat del seu cos?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: sentir des de dins cap enfora. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2\"/></svg>",
+    "title": "Habitar la caixa de ressonància",
+    "text": "Practicar l'Atenció Plena del cos és passar de mirar-lo com un objecte extern a sentir-lo com un espai viu des de dins."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v14M7.500 11h9M4.500 15c0 3 3 6 7.500 6s7.500-3 7.500-6\"/></svg>",
+    "title": "Plantar les arrels",
+    "text": "Connectar amb les sensacions del ventre, el pit i la pelvis ens arrela en l'immediat, fora del món virtual dels pensaments."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+    "title": "Un mapa sense judici",
+    "text": "En recórrer el cos, allò agradable i allò desagradable es barregen. L'entrenament és observar aquest camp canviant sense barallar-s'hi."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "title": "Pauses breus al dia",
+    "text": "Regala't petits moments per notar el teu cos mentre fas les teves tasques, i fixa't com canvia el teu dia."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "L'instrument que es toca per dins",
+  "intro": "Imagina que tens a casa un violoncel o una guitarra de fusta noble.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una guitarra vista des de fora, amb una persona que la mira de lluny.\"><defs><linearGradient id=\"g101\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g101)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><ellipse cx=\"200\" cy=\"135\" rx=\"27\" ry=\"33\" fill=\"#e3a72f\"/><ellipse cx=\"200\" cy=\"108\" rx=\"18\" ry=\"21\" fill=\"#e3a72f\"/><circle cx=\"200\" cy=\"129.0\" r=\"7.5\" fill=\"#0c2142\" opacity=\"1\"/><rect x=\"195.5\" y=\"45.0\" width=\"9.0\" height=\"66.0\" rx=\"2\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M52.8 147.2V176M67.2 147.2V176\" stroke=\"#c6daf2\" stroke-width=\"7.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M40.8 123.2Q42.4 108.8 52.8 107.2H67.2Q77.6 108.8 79.2 123.2L77.6 148.8Q60 153.6 42.4 148.8Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"60\" cy=\"80.0\" r=\"10.4\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M43.2 112L39.2 140.8M76.8 112L80.8 140.8\" stroke=\"#e3edf9\" stroke-width=\"6.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M100 100L140 108\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M132.4 110.4L140 108L133.9 102.9\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></svg>",
+    "title": "Mirar-lo per fora",
+    "text": "Si només li treus la pols i <strong>el mires de lluny</strong>, coneixeràs el seu aspecte, però no el seu so."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una guitarra amb ones de so que surten de la seva caixa de ressonància.\"><defs><linearGradient id=\"g102\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g102)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><ellipse cx=\"160\" cy=\"142\" rx=\"28.8\" ry=\"35.2\" fill=\"#e3a72f\"/><ellipse cx=\"160\" cy=\"113.2\" rx=\"19.2\" ry=\"22.4\" fill=\"#e3a72f\"/><circle cx=\"160\" cy=\"135.6\" r=\"8.0\" fill=\"#0c2142\" opacity=\"1\"/><rect x=\"155.2\" y=\"46.0\" width=\"9.600000000000001\" height=\"70.4\" rx=\"2\" fill=\"#c6daf2\" opacity=\"1\"/><circle cx=\"160\" cy=\"136\" r=\"48\" fill=\"none\" stroke=\"#94bce8\" stroke-width=\"2\" stroke-dasharray=\"4 5\"/><circle cx=\"160\" cy=\"136\" r=\"66\" fill=\"none\" stroke=\"#94bce8\" stroke-width=\"2\" stroke-dasharray=\"4 6\"/><circle cx=\"160\" cy=\"136\" r=\"84\" fill=\"none\" stroke=\"#94bce8\" stroke-width=\"1.5\" stroke-dasharray=\"4 7\"/></svg>",
+    "title": "Escoltar la caixa de ressonància",
+    "text": "Per conèixer-lo de debò cal <strong>tocar-lo i sentir com vibra per dins</strong>, a la seva caixa de ressonància."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona amb una llum càlida dins del cos que s'estén cap enfora.\"><defs><linearGradient id=\"g103\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g103)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><circle cx=\"160\" cy=\"116\" r=\"70\" fill=\"#5aa9e6\" opacity=\"0.18\"/><path d=\"M151 140V176M169 140V176\" stroke=\"#c6daf2\" stroke-width=\"9.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M136 110Q138 92 151 90H169Q182 92 184 110L182 142Q160 148 138 142Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"56.0\" r=\"13.0\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M139 96L134 132M181 96L186 132\" stroke=\"#e3edf9\" stroke-width=\"8.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><circle cx=\"160\" cy=\"118\" r=\"22\" fill=\"#e3a72f\" opacity=\"0.5\"/><circle cx=\"160\" cy=\"118\" r=\"8\" fill=\"#fff3c4\" opacity=\"1\"/><circle cx=\"160\" cy=\"118\" r=\"40\" fill=\"none\" stroke=\"#94bce8\" stroke-width=\"2\" stroke-dasharray=\"4 5\"/></svg>",
+    "title": "El teu cos és aquest instrument",
+    "text": "Avui recorrem les mans, el tronc, el ventre i la pelvis per <strong>sentir-los des de dins</strong>, acollint cada sensació tal com és."
+   }
+  ],
+  "note": "Durant el dia, fes una pausa breu i sent el teu cos des de dins: com tens les mans, el ventre, el pit?"
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 10",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-10-sentir-des-de-dins-cap-enfora/\">Escolta el conte d'aquesta setmana: La consciència corporal</a>.",
+   "En el conte, escoltaràs que Hara afina la seva atenció recorrent el cos dels peus al cap: petites vibracions als dits, un lleu formigueig a les mans.",
+   "Quan li toca compartir, dubta: la sensació al ventre s'havia convertit en un impuls d'evadir-se. Laia somriu: \"És una resposta molt habitual. Si t'hi quedes amb amabilitat, potser descobriràs alguna cosa important\".",
+   "Aquesta frase l'acompanya tota la setmana. <strong>Continua practicant cada dia</strong> i el seu cos comença a parlar-li d'una manera nova."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Potser tens raó.\"",
+  "diary_cite": "El que Hara murmura, amb un somriure tímid, al conte de la setmana 10: La consciència corporal."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 10",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què recorrem mans, tronc, ventre i pelvis per sentir-los des de dins cap enfora."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

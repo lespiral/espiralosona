@@ -1,0 +1,58 @@
+{
+ "n": 20,
+ "slug": "conte-20-la-vida-sota-els-pensaments",
+ "page_title": "La vida sota els pensaments: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 20, aprèn a veure la vida que hi ha sota els pensaments. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 20: La vida sota els pensaments",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 20, aprèn a veure la vida que hi ha sota els pensaments. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 20: La vida sota els pensaments. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-20-la-vida-sota-els-pensaments.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-20-la-vida-bajo-los-pensamientos/",
+ "head": {
+  "side": "r",
+  "image": "capcalera-conte-20-la-vida-sota-els-pensaments.jpg",
+  "position": "28% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 20 de 40 · conte de mindfulness"
+ },
+ "h1": "La vida sota els pensaments:",
+ "h1_em": "el conte de Hara",
+ "lead": "De vegades els pensaments s'embolliquen. Escolta què es pregunta Hara mentre organitza una excursió i com torna al cos.",
+ "player": {
+  "title": "La vida sota els pensaments",
+  "audio": "cuento-20-la-vida-bajo-los-pensamientos.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a veure la vida que hi ha sota els pensaments (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "És real això o és només un pensament?",
+  "paragraphs": [
+   "Hara aconsegueix reconèixer amb facilitat els seus pensaments repetits, però de vegades es queda atrapada en una rumiació. Laia li diu: \"Un pensament és només un pensament\".",
+   "Aquella tarda, organitzant una excursió per a turistes, nota que la ment se li embolica. <strong>Es pregunta</strong>: \"És real això o és només un pensament?\".",
+   "Tanca els ulls, respira i porta l'atenció al cos: la calor de la llum de la tarda a la cara, el so del riu que flueix suaument."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Un moment. Això només és un pensament. No és la realitat.\"",
+  "diary_cite": "El que Hara es diu quan nota que s'embolica, al conte de la setmana 20: La vida sota els pensaments."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 20 del curs: La vida sota els pensaments: fulles i velcro",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 20",
+  "href": "/curs-atencio-plena-40-dies/sessio-20-la-vida-sota-els-pensaments/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

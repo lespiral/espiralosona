@@ -1,0 +1,129 @@
+{
+ "n": 18,
+ "slug": "sessio-18-reconeixer-el-pensament",
+ "name": "Reconèixer el pensament",
+ "page_title": "Sessió 18: Reconèixer el pensament · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 18 del curs de 40 dies d'Atenció Plena: reconèixer el pensament. Aprèn a reconèixer els pensaments amb una etiqueta suau, amb la metàfora de l'estació de trens. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 18: Reconèixer el pensament · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 18 del curs gratuït de 40 dies d'Atenció Plena: aprèn a reconèixer els pensaments amb una etiqueta suau, amb la metàfora de l'estació de trens.",
+ "og_alt": "Sessió 18 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Reconèixer el pensament: quedar-te a l'andana",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-18-reconocer-el-pensamiento/",
+ "og_image": "og-sessio-18-reconeixer-el-pensament.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 18",
+ "h1": "Reconèixer el pensament:",
+ "h1_em": "quedar-te a l'andana",
+ "lead": "No es tracta de deixar la ment en blanc: <strong>es tracta de veure passar els pensaments sense pujar a tots els trens</strong>.",
+ "chip": "Secció 4 · Reconeixent els pensaments",
+ "breath_words": "Nota · Etiqueta · Torna",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "És veritat que cal deixar la ment en blanc?",
+  "paragraphs": [
+   "Quan algú s'asseu a meditar per primera vegada, sol creure que l'objectiu és \"deixar la ment en blanc\" o fer callar els pensaments. És un mite.",
+   "La ment està dissenyada per crear pensaments de manera natural i contínua. El que entrenem és la nostra relació amb ells."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "Pujar a tots els trens",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "items": [
+     "Un pla per dinar",
+     "Un record del passat",
+     "Una preocupació",
+     "Et porten lluny sense adonar-te'n"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Quedar-te a l'andana",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+    "items": [
+     "Veus arribar el pensament",
+     "L'observes passar",
+     "Li poses una etiqueta suau",
+     "Tornes a la teva respiració"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que creu que no sap meditar?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: reconèixer el pensament. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+    "title": "La naturalesa de la ment",
+    "text": "Pensar és un procés natural. L'Atenció Plena no busca eliminar els pensaments, sinó canviar com ens hi relacionem."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "title": "El trànsit del pilot automàtic",
+    "text": "Sovint vivim fusionats amb les nostres històries mentals i confonem el que produeix la ment amb la realitat del moment."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+    "title": "L'instant del despertar",
+    "text": "Adonar-te que t'havies perdut en un pensament no és un error: és justament el moment de l'èxit, el segon en què tornes a estar despert."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 6h10M10 12h10M10 18h10M4 6h1v4M4 10h2M4 14.500a1.500 1.500 0 0 1 3 0c0 1-3 2-3 3.500h3\"/></svg>",
+    "title": "Etiquetar sense jutjar",
+    "text": "Una paraula molt suau (\"planejant\", \"recordant\") ajuda a veure el pensament amb objectivitat i afavoreix que es dissolgui sol."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "La ment com a estació de trens",
+  "intro": "Imagina que la teva ment és l'andana d'una estació molt transitada.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una andana amb un tren que arriba i una persona dreta, mirant. Sobre el tren es llegeix una paraula: preocupació.\"><defs><linearGradient id=\"g181\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g181)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><rect x=\"0\" y=\"150\" width=\"320\" height=\"26\" rx=\"0\" fill=\"#1b4683\" opacity=\"1\"/><rect x=\"138.0\" y=\"120.0\" width=\"104.0\" height=\"30.0\" rx=\"5.0\" fill=\"#5aa9e6\" opacity=\"1\"/><rect x=\"156.0\" y=\"126.0\" width=\"16.0\" height=\"12.0\" rx=\"2\" fill=\"#0c2142\" opacity=\"0.85\"/><rect x=\"182.0\" y=\"126.0\" width=\"16.0\" height=\"12.0\" rx=\"2\" fill=\"#0c2142\" opacity=\"0.85\"/><rect x=\"208.0\" y=\"126.0\" width=\"16.0\" height=\"12.0\" rx=\"2\" fill=\"#0c2142\" opacity=\"0.85\"/><circle cx=\"160.0\" cy=\"153\" r=\"5.0\" fill=\"#c6daf2\" opacity=\"1\"/><circle cx=\"220.0\" cy=\"153\" r=\"5.0\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M52.8 147.2V176M67.2 147.2V176\" stroke=\"#c6daf2\" stroke-width=\"7.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M40.8 123.2Q42.4 108.8 52.8 107.2H67.2Q77.6 108.8 79.2 123.2L77.6 148.8Q60 153.6 42.4 148.8Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"60\" cy=\"80.0\" r=\"10.4\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M43.2 112L39.2 140.8M76.8 112L80.8 140.8\" stroke=\"#e3edf9\" stroke-width=\"6.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><text x=\"190\" y=\"112\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">preocupació</text><path d=\"M0 152L320 152\" stroke=\"#c6daf2\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\"1\"/></svg>",
+    "title": "Cada pensament és un tren",
+    "text": "Cada pensament (un pla per dinar, un record, una preocupació) és <strong>un tren que arriba a l'andana</strong>."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Tres trens surten de l'estació mentre una persona es queda dreta a l'andana.\"><defs><linearGradient id=\"g182\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g182)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><rect x=\"0\" y=\"150\" width=\"320\" height=\"26\" rx=\"0\" fill=\"#1b4683\" opacity=\"1\"/><rect x=\"221.4\" y=\"93.5\" width=\"57.2\" height=\"16.5\" rx=\"2.75\" fill=\"#94bce8\" opacity=\"1\"/><rect x=\"231.3\" y=\"96.8\" width=\"8.8\" height=\"6.6000000000000005\" rx=\"2\" fill=\"#0c2142\" opacity=\"0.85\"/><rect x=\"245.6\" y=\"96.8\" width=\"8.8\" height=\"6.6000000000000005\" rx=\"2\" fill=\"#0c2142\" opacity=\"0.85\"/><rect x=\"259.9\" y=\"96.8\" width=\"8.8\" height=\"6.6000000000000005\" rx=\"2\" fill=\"#0c2142\" opacity=\"0.85\"/><circle cx=\"233.5\" cy=\"113\" r=\"2.75\" fill=\"#c6daf2\" opacity=\"1\"/><circle cx=\"266.5\" cy=\"113\" r=\"2.75\" fill=\"#c6daf2\" opacity=\"1\"/><rect x=\"221.4\" y=\"133.5\" width=\"57.2\" height=\"16.5\" rx=\"2.75\" fill=\"#94bce8\" opacity=\"1\"/><rect x=\"231.3\" y=\"136.8\" width=\"8.8\" height=\"6.6000000000000005\" rx=\"2\" fill=\"#0c2142\" opacity=\"0.85\"/><rect x=\"245.6\" y=\"136.8\" width=\"8.8\" height=\"6.6000000000000005\" rx=\"2\" fill=\"#0c2142\" opacity=\"0.85\"/><rect x=\"259.9\" y=\"136.8\" width=\"8.8\" height=\"6.6000000000000005\" rx=\"2\" fill=\"#0c2142\" opacity=\"0.85\"/><circle cx=\"233.5\" cy=\"153\" r=\"2.75\" fill=\"#c6daf2\" opacity=\"1\"/><circle cx=\"266.5\" cy=\"153\" r=\"2.75\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M71.9 143.6V176M88.1 143.6V176\" stroke=\"#c6daf2\" stroke-width=\"8.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M58.4 116.6Q60.2 100.4 71.9 98.6H88.1Q99.8 100.4 101.6 116.6L99.8 145.4Q80 150.8 60.2 145.4Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"80\" cy=\"68.0\" r=\"11.700000000000001\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M61.1 104L56.6 136.4M98.9 104L103.4 136.4\" stroke=\"#e3edf9\" stroke-width=\"7.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><text x=\"250\" y=\"78\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">se'n van</text><path d=\"M200 112L232 112\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M225 115.8L232 112L225 108.2\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></svg>",
+    "title": "Quedar-se a l'andana",
+    "text": "El nostre hàbit és pujar cegament al primer tren que s'atura. L'entrenament consisteix a <strong>quedar-se a l'andana</strong>, veure acostar-se el tren i veure'l marxar."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un telèfon amb una notificació i una etiqueta suau: planejant.\"><defs><linearGradient id=\"g183\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g183)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><rect x=\"134.5\" y=\"55.0\" width=\"51.0\" height=\"90.0\" rx=\"9.0\" fill=\"#e3edf9\" opacity=\"1\"/><rect x=\"139.0\" y=\"64.0\" width=\"42.0\" height=\"69.0\" rx=\"3\" fill=\"#0c2142\" opacity=\"0.9\"/><rect x=\"124\" y=\"70\" width=\"72\" height=\"26\" rx=\"8\" fill=\"#5aa9e6\" opacity=\"1\"/><text x=\"160\" y=\"87\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\">planejant</text><text x=\"160\" y=\"164\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">només la notes</text><text x=\"160\" y=\"182\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">i tornes a la respiració</text></svg>",
+    "title": "Una notificació a la pantalla",
+    "text": "Si et distreu un pensament, tracta'l com una notificació del mòbil: <strong>no obris l'aplicació</strong>, només nota l'avís, posa-li una etiqueta suau i torna a la teva respiració."
+   }
+  ],
+  "note": "Quan t'adonis que t'has perdut en un pensament, digues-li per dins \"planejant\" o \"recordant\" i torna a la teva respiració. Aquest és el moment de l'èxit."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 18",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-18-reconeixer-el-pensament/\">Escolta el conte d'aquesta setmana: Reconeixement del pensament</a>.",
+   "En el conte, escoltaràs que Laia compara els pensaments amb núvols en un cel obert: els convertim en tempestes quan hi estem aferrats o intentem fer-los desaparèixer.",
+   "Hara ha viscut gairebé tota la vida dins d'una tempesta de pensaments: plans de futur, records, mil idees. Aquella nit s'asseu vora la finestra, tanca els ulls i <strong>es centra en la respiració</strong>. Gairebé de seguida la ment es dispara.",
+   "Prova d'etiquetar-los amb suavitat: \"planejant\", \"dubtant\", \"recordant\". I cada vegada, torna a respirar."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"'Què faré demà al matí?' 'Potser hauria de començar aquell nou projecte amb Miquel.' 'No, potser no és bona idea.' 'Recorda trucar la Marta...'\"",
+  "diary_cite": "Els pensaments que Hara reconeix i etiqueta, un a un, al conte de la setmana 18: Reconeixement del pensament."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 18",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què, quan un pensament et distregui de la respiració, el tractem com una notificació: el notes, li poses una etiqueta suau i tornes."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "n": 37,
+ "slug": "conte-37-confiar-i-habitar-el-teu-ser",
+ "page_title": "Confiar i habitar el teu ser: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 37, aprèn a confiar i habitar el seu propi ésser. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 37: Confiar i habitar el teu ser",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 37, aprèn a confiar i habitar el seu propi ésser. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 37: Confiar i habitar el teu ser. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-37-confiar-i-habitar-el-teu-ser.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-37-confiar-y-habitar-el-ser/",
+ "head": {
+  "side": "l",
+  "image": "capcalera-conte-37-confiar-i-habitar-el-teu-ser.jpg",
+  "position": "85% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 37 de 40 · conte de mindfulness"
+ },
+ "h1": "Confiar i habitar el teu ser:",
+ "h1_em": "el conte de Hara",
+ "lead": "De vegades la vida sembla un conjunt de fragments sense connexió. Escolta què li passa a Hara quan la seva germana la crida plorant.",
+ "player": {
+  "title": "Confiar i habitar el teu ser",
+  "audio": "cuento-37-confiar-y-habitar-el-ser.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a confiar i habitar el seu propi ésser (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Un lloc segur dins d'un mateix",
+  "paragraphs": [
+   "Hara ha notat en si mateixa una transformació subtil però profunda. Tanmateix, de vegades sent que la seva vida continua sent un conjunt de fragments sense connexió.",
+   "Durant la meditació, Laia els guia cap a <strong>un lloc segur dins d'ells</strong>, al qual poden tornar cada vegada que ho necessitin. Hara en surt més connectada i en pau que de costum.",
+   "Pocs dies després, la seva germana Amèlia la crida plorant, esgotada i insegura. Hara li respon amb calma."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Amèlia, no necessites saber-ho tot ara mateix. És normal no tenir les respostes.\"",
+  "diary_cite": "El que Hara diu a la seva germana per telèfon, al conte de la setmana 37: Confiar i habitar el teu ser."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 37 del curs: Confiar i habitar el teu ser: flotar d'esquenes",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 37",
+  "href": "/curs-atencio-plena-40-dies/sessio-37-confiar-i-habitar-el-teu-ser/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

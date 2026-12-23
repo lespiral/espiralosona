@@ -1,0 +1,129 @@
+{
+ "n": 34,
+ "slug": "sessio-34-conflicte",
+ "name": "Conflicte",
+ "page_title": "Sessió 34: Conflicte · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 34 del curs de 40 dies d'Atenció Plena: conflicte. Aprèn a afrontar un conflicte amb consciència, amb la metàfora del castell medieval. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 34: Conflicte · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 34 del curs gratuït de 40 dies d'Atenció Plena: aprèn a afrontar un conflicte amb consciència, amb la metàfora del castell medieval.",
+ "og_alt": "Sessió 34 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Conflicte: baixar el pont llevadís",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-34-conflicto/",
+ "og_image": "og-sessio-34-conflicte.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 34",
+ "h1": "Conflicte:",
+ "h1_em": "baixar el pont llevadís",
+ "lead": "Davant d'un atac, el cervell primitiu s'encén. L'Atenció Plena ens dona <strong>un instant per aturar la guerra</strong>.",
+ "chip": "Secció 7 · Mindfulness en les relacions",
+ "breath_words": "Atura't · Sent · Dialoga",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 5 6v6c0 4.500 3 7.500 7 9 4-1.500 7-4.500 7-9V6z\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Què fas quan et sents atacat?",
+  "paragraphs": [
+   "Quan ens sentim atacats o incompresos, el nostre cervell primitiu s'encén en una fracció de segon.",
+   "Avui practiquem aturar-nos enmig de la reacció, per poder respondre d'una altra manera."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "Pujar el pont llevadís",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "items": [
+     "Lluita, fugida o bloqueig",
+     "Llançar fletxes de retrets",
+     "Tancar-se per dins",
+     "El conflicte creix"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Baixar el pont",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 5 6v6c0 4.500 3 7.500 7 9 4-1.500 7-4.500 7-9V6z\"/></svg>",
+    "items": [
+     "Aturar el pilot automàtic",
+     "Sentir la teva pròpia por o tristesa",
+     "Posar-te a la pell de l'altre",
+     "Parlar amb empatia"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que es tanca o s'encén en les discussions?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: conflicte. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 5 6v6c0 4.500 3 7.500 7 9 4-1.500 7-4.500 7-9V6z\"/></svg>",
+    "title": "Desactivar l'alarma primitiva",
+    "text": "El nostre instint de supervivència davant l'amenaça ens bloqueja, ens fa fugir o atacar. La consciència plena frena aquesta cadena."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "title": "Fer-se amic de la pròpia vulnerabilitat",
+    "text": "Abans de solucionar el de fora, cal acollir el de dins: atendre i cuidar la teva pròpia por, tristesa o ràbia."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+    "title": "La por darrere de l'armadura",
+    "text": "Quasi sempre, l'actitud agressiva o distant de l'altra persona amaga sentiments bloquejats, com no sentir-se atesa."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 0 1 12 0c0 3-3 4-3 7a3 3 0 0 1-6 0\"/><path d=\"M9.500 9a2.500 2.500 0 0 1 5 0\"/></svg>",
+    "title": "Comunicació honesta",
+    "text": "Parlar expressant només els teus sentiments i necessitats (\"jo sento...\") en lloc d'assenyalar i culpar l'altra persona."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "El castell medieval",
+  "intro": "Quan ens sentim atacats, reaccionem com un castell medieval assetjat.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un castell amb el pont llevadís pujat i fletxes que volen.\"><defs><linearGradient id=\"g341\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g341)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><rect x=\"100\" y=\"70\" width=\"120\" height=\"106\" rx=\"3\" fill=\"#5d7ea8\" opacity=\"1\"/><rect x=\"90\" y=\"56\" width=\"30\" height=\"40\" rx=\"3\" fill=\"#5d7ea8\" opacity=\"1\"/><rect x=\"200\" y=\"56\" width=\"30\" height=\"40\" rx=\"3\" fill=\"#5d7ea8\" opacity=\"1\"/><rect x=\"146\" y=\"110\" width=\"28\" height=\"66\" rx=\"4\" fill=\"#0a1a34\" opacity=\"1\"/><path d=\"M60 120l40-20M60 140l44-10\" stroke=\"#ef6a5a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M100 100l-8 0\" stroke=\"#ef6a5a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/></svg>",
+    "title": "Pujar el pont llevadís",
+    "text": "Pugem ràpidament el pont, <strong>tanquem totes les portes</strong> i ens protegim darrere les muralles: fugim o ens bloquegem."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"El castell amb fletxes que es creuen al cel entre dos bàndols.\"><defs><linearGradient id=\"g342\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g342)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><rect x=\"30\" y=\"100\" width=\"70\" height=\"76\" rx=\"3\" fill=\"#5d7ea8\" opacity=\"1\"/><rect x=\"220\" y=\"100\" width=\"70\" height=\"76\" rx=\"3\" fill=\"#5d7ea8\" opacity=\"1\"/><path d=\"M100 110Q160 70 220 110\" stroke=\"#ef6a5a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M220 130Q160 90 100 130\" stroke=\"#e3a72f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M151.6 77.6L168.4 94.4M168.4 77.6L151.6 94.4\" stroke=\"#ef6a5a\" stroke-width=\"4.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/></svg>",
+    "title": "Llançar fletxes",
+    "text": "O, al contrari, <strong>llancem \"fletxes\"</strong> en forma de retrets i culpes: és la lluita. El problema és que així el conflicte s'alimenta."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"El pont llevadís baixat i dues persones que es troben enmig.\"><defs><linearGradient id=\"g343\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g343)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><rect x=\"30\" y=\"100\" width=\"70\" height=\"76\" rx=\"3\" fill=\"#5d7ea8\" opacity=\"1\"/><rect x=\"220\" y=\"100\" width=\"70\" height=\"76\" rx=\"3\" fill=\"#5d7ea8\" opacity=\"1\"/><rect x=\"100\" y=\"164\" width=\"120\" height=\"12\" rx=\"2\" fill=\"#94bce8\" opacity=\"1\"/><path d=\"M125 144.2V164M134.9 144.2V164\" stroke=\"#c6daf2\" stroke-width=\"4.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M116.8 127.7Q117.9 117.8 125 116.7H134.9Q142.1 117.8 143.2 127.7L142.1 145.3Q130 148.6 117.9 145.3Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"130\" cy=\"98.0\" r=\"7.15\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M118.5 120L115.7 139.8M141.6 120L144.3 139.8\" stroke=\"#e3edf9\" stroke-width=\"4.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M185.1 144.2V164M194.9 144.2V164\" stroke=\"#c6daf2\" stroke-width=\"4.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M176.8 127.7Q177.9 117.8 185.1 116.7H194.9Q202.1 117.8 203.2 127.7L202.1 145.3Q190 148.6 177.9 145.3Z\" fill=\"#c6daf2\" opacity=\"1\"/><circle cx=\"190\" cy=\"98.0\" r=\"7.15\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M178.4 120L175.7 139.8M201.6 120L204.3 139.8\" stroke=\"#c6daf2\" stroke-width=\"4.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M160 93.6C142.4 82.4 148.8 69.6 160 77.6C171.2 69.6 177.6 82.4 160 93.6Z\" fill=\"#ef6a5a\" opacity=\"1\"/></svg>",
+    "title": "Baixar el pont",
+    "text": "L'Atenció Plena ens dona el mecanisme per <strong>aturar la guerra</strong>: respirar, sentir el que hi ha a dins i baixar el pont per dialogar."
+   }
+  ],
+  "note": "La propera vegada que et sentis atacat, abans de respondre, respira una vegada i nota què sents. Després, parla dels teus sentiments amb un \"jo sento...\"."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 34",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-34-conflicte/\">Escolta el conte d'aquesta setmana: Gestionar els conflictes amb consciència</a>.",
+   "En el conte, escoltaràs que Hara arriba a la sessió amb curiositat i preocupació, després d'una discussió amb la seva mare que la va deixar incòmoda. Laia proposa quatre passos per afrontar els conflictes amb més consciència.",
+   "El primer és <strong>aturar-se</strong>: la majoria de les coses que lamentem en un conflicte passen quan reaccionem automàticament. El segon, entrar a la pròpia pell: què hi ha realment darrere de la ràbia?",
+   "El tercer és posar-se a la pell de l'altre, i el quart, comunicar-se amb empatia."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Aturar-se, entrar en la pròpia pell, posar-se a la pell de l'altre i comunicar-se amb empatia.\"",
+  "diary_cite": "Els quatre passos que proposa Laia, al conte de la setmana 34: Gestionar els conflictes amb consciència."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 34",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què ens aturem enmig d'una situació tensa, sentim el que hi ha a dins i ens preparem per dialogar."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

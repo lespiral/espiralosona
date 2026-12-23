@@ -1,0 +1,58 @@
+{
+ "n": 15,
+ "slug": "conte-15-posar-nom-a-les-emocions",
+ "page_title": "Posar nom a les emocions: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 15, aprèn a posar nom a les emocions. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 15: Posar nom a les emocions",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 15, aprèn a posar nom a les emocions. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 15: Posar nom a les emocions. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-15-posar-nom-a-les-emocions.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-15-poner-nombre-a-las-emociones/",
+ "head": {
+  "side": "r",
+  "image": "capcalera-conte-15-posar-nom-a-les-emocions.jpg",
+  "position": "30% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 15 de 40 · conte de mindfulness"
+ },
+ "h1": "Posar nom a les emocions:",
+ "h1_em": "el conte de Hara",
+ "lead": "En posar nom a una emoció, sembla que la veiem des de fora. Escolta com ho prova Hara vora el riu.",
+ "player": {
+  "title": "Posar nom a les emocions",
+  "audio": "cuento-15-poner-nombre-a-las-emociones.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a posar nom a les emocions (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Una pregunta davant l'aigua: què és això?",
+  "paragraphs": [
+   "Laia explica que, en posar nom a una emoció, és com si de cop la veiéssim des de fora. A Hara li serveix per ordenar el que sent: la incertesa pel seu futur, la pressió amb els seus pares, la confusió amb Miquel.",
+   "Ho prova aquell mateix dia, de tornada a casa, mirant l'aigua del riu. Sent tensió a l'estómac, tanca els ulls i <strong>es pregunta</strong>: \"Què és això?\".",
+   "En dir-ho en veu alta, la sensació se suavitza. El riu continua fluint, indiferent a les seves emocions, i ella sent que també pot fluir."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Perquè si reconec com em sento, aleshores no tinc excuses per fugir.\"",
+  "diary_cite": "El que Hara respon amb humor i honestedat, al conte de la setmana 15: Posar nom a les emocions."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 15 del curs: Posar nom a les emocions amb suavitat",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 15",
+  "href": "/curs-atencio-plena-40-dies/sessio-15-posar-nom-a-les-emocions/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

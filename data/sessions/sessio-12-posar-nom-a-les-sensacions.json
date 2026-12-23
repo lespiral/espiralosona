@@ -1,0 +1,129 @@
+{
+ "n": 12,
+ "slug": "sessio-12-posar-nom-a-les-sensacions",
+ "name": "Posar nom a les sensacions",
+ "page_title": "Sessió 12: Posar nom a les sensacions · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 12 del curs de 40 dies d'Atenció Plena: posar nom a les sensacions. Practica posar nom a les sensacions del cos, amb la metàfora de la llanterna. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 12: Posar nom a les sensacions · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 12 del curs gratuït de 40 dies d'Atenció Plena: practica posar nom a les sensacions del cos, amb la metàfora de la llanterna.",
+ "og_alt": "Sessió 12 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Posar nom a les sensacions: encendre la llanterna",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-12-nombrar-las-sensaciones/",
+ "og_image": "og-sessio-12-posar-nom-a-les-sensacions.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 12",
+ "h1": "Posar nom a les sensacions:",
+ "h1_em": "encendre la llanterna",
+ "lead": "Posar nom al que sents és com encendre una llanterna en una habitació a les fosques: <strong>es veu clar el que hi ha</strong>.",
+ "chip": "Secció 2 · Habitant el cos",
+ "breath_words": "Posa nom · Observa · Deixa ser",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Què passa quan no saps què passa?",
+  "paragraphs": [
+   "Quan una sensació ens incomoda i no sabem què és, la vivim a les fosques, i això genera inquietud i resistència.",
+   "Avui provem una eina molt senzilla: posar un nom suau al que sentim."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "A les fosques",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+    "items": [
+     "Un soroll que espanta",
+     "No saps què és",
+     "El cos es posa en alerta",
+     "Resistència"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Amb la llanterna",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
+    "items": [
+     "Veus el que hi ha",
+     "Li poses nom",
+     "Observes amb calma",
+     "L'alarma baixa"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que s'angoixa amb el que sent?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: posar nom a les sensacions. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
+    "title": "Encendre la llanterna",
+    "text": "Identificar i posar nom al que sentim ens ajuda a ser testimonis de la situació i a no quedar-nos atrapats en el malestar."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+    "title": "Paraules senzilles",
+    "text": "Dir per dins \"pressió\", \"calor\" o \"tensió\" ajuda a veure la sensació amb claredat i la fa més fàcil d'acompanyar."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "title": "L'actitud d'investigador",
+    "text": "Fes una pausa i pregunta't: \"Què està passant dins meu ara mateix?\". Deixa que la resposta surti del cos, no dels pensaments."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v14M7.500 11h9M4.500 15c0 3 3 6 7.500 6s7.500-3 7.500-6\"/></svg>",
+    "title": "Tornar a l'àncora",
+    "text": "Després de posar nom a la sensació, pots tornar a la respiració o a una altra àncora que et doni estabilitat."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "La llanterna a la foscor",
+  "intro": "Imagina que ets sol a casa, és de nit i de sobte sents un soroll fort al passadís.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona en una habitació a les fosques, amb un signe d'interrogació i una ombra al passadís.\"><defs><linearGradient id=\"g121\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g121)\"/><circle cx=\"40\" cy=\"40\" r=\"1.6\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"280\" cy=\"36\" r=\"1.6\" fill=\"#fff\" opacity=\"0.9\"/><rect x=\"40\" y=\"60\" width=\"240\" height=\"116\" rx=\"4\" fill=\"#0a1a34\" opacity=\"1\"/><path d=\"M241.9 143.6V176M258.1 143.6V176\" stroke=\"#c6daf2\" stroke-width=\"8.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M228.4 116.6Q230.2 100.4 241.9 98.6H258.1Q269.8 100.4 271.6 116.6L269.8 145.4Q250 150.8 230.2 145.4Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"250\" cy=\"68.0\" r=\"11.700000000000001\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M231.1 104L226.6 136.4M268.9 104L273.4 136.4\" stroke=\"#e3edf9\" stroke-width=\"7.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><rect x=\"60\" y=\"100\" width=\"40\" height=\"76\" rx=\"3\" fill=\"#102a4f\" opacity=\"1\"/><text x=\"80\" y=\"94\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#94bce8\" text-anchor=\"middle\">?</text><text x=\"80\" y=\"196\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"1\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\"></text></svg>",
+    "title": "Un soroll a la foscor",
+    "text": "El cor s'accelera i <strong>el cos es prepara per al pitjor</strong>, perquè no saps què ha estat."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una llanterna il·lumina el passadís i revela un gat al costat d'un llibre caigut.\"><defs><linearGradient id=\"g122\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g122)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M70 114L172 94L172 146L70 126Z\" fill=\"#fff3c4\" opacity=\"0.28\"/><rect x=\"48\" y=\"112\" width=\"24\" height=\"16\" rx=\"3\" fill=\"#c6daf2\" opacity=\"1\"/><rect x=\"66\" y=\"114\" width=\"8\" height=\"12\" rx=\"2\" fill=\"#e3a72f\" opacity=\"1\"/><rect x=\"176\" y=\"150\" width=\"36\" height=\"8\" rx=\"2\" fill=\"#94bce8\" opacity=\"1\"/><path d=\"M230 176Q230 150 250 148Q268 148 268 176Z\" fill=\"#c6daf2\" opacity=\"1\"/><circle cx=\"268\" cy=\"146\" r=\"0.1\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M244 140L248 130L254 140M258 140L262 130L268 140\" stroke=\"#c6daf2\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M32.8 147.2V176M47.2 147.2V176\" stroke=\"#c6daf2\" stroke-width=\"7.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M20.8 123.2Q22.4 108.8 32.8 107.2H47.2Q57.6 108.8 59.2 123.2L57.6 148.8Q40 153.6 22.4 148.8Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"40\" cy=\"80.0\" r=\"10.4\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M23.2 112L19.2 140.8M56.8 112L60.8 140.8\" stroke=\"#e3edf9\" stroke-width=\"6.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/></svg>",
+    "title": "Encens la llanterna",
+    "text": "Quan l'encens, veus que només ha estat el gat, que ha tirat un llibre. <strong>Saber què és ho canvia tot</strong>."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona sosté una llanterna encesa sobre el seu pit, que il·lumina una paraula: tensió.\"><defs><linearGradient id=\"g123\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g123)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M121 140V176M139 140V176\" stroke=\"#c6daf2\" stroke-width=\"9.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M106 110Q108 92 121 90H139Q152 92 154 110L152 142Q130 148 108 142Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"130\" cy=\"56.0\" r=\"13.0\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M109 96L104 132M151 96L156 132\" stroke=\"#e3edf9\" stroke-width=\"8.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M200 106L252 86L252 138L200 118Z\" fill=\"#fff3c4\" opacity=\"0.28\"/><rect x=\"178\" y=\"104\" width=\"24\" height=\"16\" rx=\"3\" fill=\"#c6daf2\" opacity=\"1\"/><rect x=\"196\" y=\"106\" width=\"8\" height=\"12\" rx=\"2\" fill=\"#e3a72f\" opacity=\"1\"/><rect x=\"222.0\" y=\"96\" width=\"80\" height=\"28\" rx=\"14\" fill=\"#5aa9e6\" opacity=\"1\"/><text x=\"262\" y=\"114\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\">tensió</text><rect x=\"212.0\" y=\"136\" width=\"64\" height=\"28\" rx=\"14\" fill=\"#2a6fbf\" opacity=\"1\"/><text x=\"244\" y=\"154\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\">calor</text></svg>",
+    "title": "Posar nom és encendre la llum",
+    "text": "Amb una sensació incòmoda passa igual: <strong>anomenar-la (\"pressió\", \"calor\", \"tensió\")</strong> la il·lumina i redueix la confusió."
+   }
+  ],
+  "note": "Quan sentis alguna cosa incòmoda, fes una pausa i posa-li un nom suau per dins: \"pressió\", \"calor\", \"tensió\". I mira com canvia."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 12",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-12-posar-nom-a-les-sensacions/\">Escolta el conte d'aquesta setmana: Posar nom a les sensacions</a>.",
+   "En el conte, escoltaràs que a Hara li costa més del que esperava posar nom a les sensacions. Ho prova mentre es prepara un te: tensió per la feina, presa, un toc d'irritació.",
+   "Dos dies després, en una conversa amb els seus pares sobre la botiga, ells li comenten que li falta constància. Hara sent que el pit se li tanca.",
+   "En lloc de reaccionar, <strong>anomena per dins el que sent</strong>: tensió, una sensació d'ofec al pit i, a sota, una manca de força."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Em sento... tensa. I després... també tinc una sensació d'ofec al pit.\"",
+  "diary_cite": "El que Hara anomena per dins mentre escolta els seus pares, al conte de la setmana 12: Posar nom a les sensacions."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 12",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> per començar a despertar aquest procés, fent-nos una pregunta clau: \"Què està passant dins meu ara mateix?\"."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

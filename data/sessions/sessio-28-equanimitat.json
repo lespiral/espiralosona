@@ -1,0 +1,129 @@
+{
+ "n": 28,
+ "slug": "sessio-28-equanimitat",
+ "name": "Equanimitat",
+ "page_title": "Sessió 28: Equanimitat · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 28 del curs de 40 dies d'Atenció Plena: equanimitat. Aprèn a mantenir l'equilibri davant d'allò que canvia, amb la metàfora de la quilla d'un veler. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 28: Equanimitat · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 28 del curs gratuït de 40 dies d'Atenció Plena: aprèn a mantenir l'equilibri davant d'allò que canvia, amb la metàfora de la quilla d'un veler.",
+ "og_alt": "Sessió 28 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Equanimitat: la quilla del veler",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-28-ecuanimidad/",
+ "og_image": "og-sessio-28-equanimitat.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 28",
+ "h1": "Equanimitat:",
+ "h1_em": "la quilla del veler",
+ "lead": "No es tracta d'aturar la tempesta, sinó de tenir <strong>un pes interior que et mantingui estable</strong>.",
+ "chip": "Secció 6 · El cor i l'autocompassió",
+ "breath_words": "Equilibri · Quilla · Pau",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v14M7.500 11h9M4.500 15c0 3 3 6 7.500 6s7.500-3 7.500-6\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Què t'ajuda a no bolcar quan la vida s'agita?",
+  "paragraphs": [
+   "L'oceà de la vida no sempre és controlable: de vegades l'aigua és una bassa d'oli i d'altres es lleven tempestes ferotges.",
+   "Avui entrenem l'equanimitat: afrontar totes les experiències amb una ment equilibrada."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "Sense equilibri",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "items": [
+     "Bolcar amb la tempesta",
+     "Aferrar-se a allò agradable",
+     "Rebutjar allò difícil",
+     "Agitació"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Amb equanimitat",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v14M7.500 11h9M4.500 15c0 3 3 6 7.500 6s7.500-3 7.500-6\"/></svg>",
+    "items": [
+     "Estabilitat profunda",
+     "Sentir sense perdre el centre",
+     "Veure el que és passatger",
+     "Pau"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que es belluga molt amb els alts i baixos?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: equanimitat. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v14M7.500 11h9M4.500 15c0 3 3 6 7.500 6s7.500-3 7.500-6\"/></svg>",
+    "title": "Estabilitat a la tempesta",
+    "text": "L'equanimitat ens dona un \"pes interior\" o estabilitat profunda (la quilla) per no bolcar davant les dificultats."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "title": "Equanimitat no és indiferència",
+    "text": "Tenir equilibri no vol dir que res no t'importi. Pots sentir dolor, compassió i empatia de manera molt profunda, però sense perdre el teu centre."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "title": "La saviesa del que és passatger",
+    "text": "Ser equànime es basa a reconèixer que tot sorgeix i passa (persones, emocions, problemes). Acceptar-ho porta pau."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+    "title": "Irradiar pau",
+    "text": "Quan el teu cor se serena i s'equilibra, et converteixes en un far de tranquil·litat per a tu i per al món."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "La quilla del veler",
+  "intro": "Imagina un veler navegant en alta mar.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un veler sobre un mar agitat amb onades altes.\"><defs><linearGradient id=\"g281\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g281)\"/><path d=\"M0 140q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.55\"/><path d=\"M0 158q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0V200H0Z\" fill=\"#94bce8\" opacity=\"0.35\"/><path d=\"M0 176q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.5\"/><path d=\"M130 126H190L180 140H140Z\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M160 126L160 88\" stroke=\"#94bce8\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M163 90L186 120H163Z\" fill=\"#fff\" opacity=\"1\"/><path d=\"M0 128q30 -10 60 0q30 -10 60 0q30 -10 60 0q30 -10 60 0q30 -10 60 0q30 -10 60 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.45\"/></svg>",
+    "title": "El mar no sempre està en calma",
+    "text": "De vegades és una bassa d'oli i de vegades hi ha tempestes. <strong>L'equanimitat no consisteix a aturar la tempesta</strong> ni a tancar els ulls."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"El mateix veler inclinat pel vent, amb una quilla visible sota el buc.\"><defs><linearGradient id=\"g282\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g282)\"/><path d=\"M0 110q30 -10 60 0q30 -10 60 0q30 -10 60 0q30 -10 60 0q30 -10 60 0q30 -10 60 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.45\"/><path d=\"M0 130q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0V200H0Z\" fill=\"#94bce8\" opacity=\"0.4\"/><path d=\"M0 150q27 -9 54 0q27 -9 54 0q27 -9 54 0q27 -9 54 0q27 -9 54 0q27 -9 54 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.5\"/><path d=\"M130 100H190L180 114H140Z\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M160 100L160 62\" stroke=\"#94bce8\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M163 64L186 94H163Z\" fill=\"#fff\" opacity=\"1\"/><rect x=\"154\" y=\"114\" width=\"12\" height=\"48\" rx=\"3\" fill=\"#e3a72f\" opacity=\"1\"/></svg>",
+    "title": "La quilla profunda",
+    "text": "És com <strong>la quilla del vaixell</strong>: aquell gran contrapès sota el buc que li dona estabilitat. El vent l'inclina, però no el bolca."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un far sobre unes roques, amb una llum que il·lumina el mar en calma.\"><defs><linearGradient id=\"g283\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g283)\"/><rect x=\"150\" y=\"70\" width=\"20\" height=\"90\" rx=\"2\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M146 70L160 50L174 70Z\" fill=\"#ef6a5a\" opacity=\"1\"/><rect x=\"152\" y=\"76\" width=\"16\" height=\"10\" rx=\"2\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M176 80L200 80\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.35\"/><path d=\"M173.9 88L194.6 100\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.35\"/><path d=\"M168 93.9L180 114.6\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.35\"/><path d=\"M160 96L160 120\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.35\"/><path d=\"M152 93.9L140 114.6\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.35\"/><path d=\"M146.1 88L125.4 100\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.35\"/><path d=\"M144 80L120 80\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.35\"/><path d=\"M146.1 72L125.4 60\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.35\"/><path d=\"M152 66.1L140 45.4\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.35\"/><path d=\"M160 64L160 40\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.35\"/><path d=\"M168 66.1L180 45.4\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.35\"/><path d=\"M173.9 72L194.6 60\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.35\"/><path d=\"M0 150q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.5\"/><path d=\"M0 168q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0V200H0Z\" fill=\"#94bce8\" opacity=\"0.35\"/></svg>",
+    "title": "Construir la teva quilla interior",
+    "text": "Entrenar l'equanimitat és construir aquesta quilla: afrontar totes les experiències amb una ment equilibrada, sabent que <strong>tota tempesta acaba passant</strong>."
+   }
+  ],
+  "note": "Quan alguna cosa et sacsegi, recorda la quilla. Respira, sent els teus peus i repeteix per dins: \"això també passarà\"."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 28",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-28-equanimitat/\">Escolta el conte d'aquesta setmana: Equanimitat</a>.",
+   "En el conte, escoltaràs que Laia aclareix que l'equanimitat no és indiferència, sinó un equilibri interior que es manté ferm malgrat els alts i baixos. Per a una persona tan intensa com Hara, la idea és nova.",
+   "Laia proposa observar els sentiments com onades que pugen i baixen, anomenant-los (\"ira\", \"tristesa\") sense identificar-s'hi. <strong>Hara ho prova</strong> primer en coses petites.",
+   "Quan la seva germana Amèlia, desbordada per una mudança, li demana ajuda, en lloc de saltar a organitzar-ho tot, es queda al seu costat amb calma."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"No sé com t'ho fas per estar tan tranquil·la aquests dies.\"",
+  "diary_cite": "Li diu la seva germana a Hara, al conte de la setmana 28: Equanimitat."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 28",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> per cultivar un cor serè i equilibrat, i desitjar pau i equilibri a nosaltres mateixos i als altres."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

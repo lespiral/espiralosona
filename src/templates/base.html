@@ -10,10 +10,11 @@
   {% if noindex %}<meta name="robots" content="noindex">{% endif %}
   {% if canonical %}<link rel="canonical" href="{{ canonical }}">
   <meta property="og:url" content="{{ canonical }}">{% endif %}
-  <meta property="og:title" content="{{ page_title or site.name }}">
-  <meta property="og:description" content="{{ page_description or site.description }}">
-  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ og_title or page_title or site.name }}">
+  <meta property="og:description" content="{{ og_description or page_description or site.description }}">
+  <meta property="og:type" content="{% block og_type %}website{% endblock %}">
   <meta property="og:locale" content="ca_ES">
+  {% block head_extra %}{% endblock %}
   {% if favicon %}<link rel="icon" type="image/png" sizes="48x48" href="{{ aroot }}assets/img/favicon-48.png"><link rel="apple-touch-icon" href="{{ aroot }}assets/img/apple-touch-icon.png">{% endif %}
   <link rel="preload" href="{{ aroot }}assets/fonts/inter-300-600.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="{{ aroot }}assets/fonts/playfair-display-400-600.woff" as="font" type="font/woff" crossorigin>

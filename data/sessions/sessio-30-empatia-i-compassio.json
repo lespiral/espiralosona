@@ -1,0 +1,129 @@
+{
+ "n": 30,
+ "slug": "sessio-30-empatia-i-compassio",
+ "name": "Empatia i compassió",
+ "page_title": "Sessió 30: Empatia i compassió · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 30 del curs de 40 dies d'Atenció Plena: empatia i compassió. Aprèn a obrir-te al dolor aliè amb compassió, amb la metàfora de les dues guitarres que ressonen. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 30: Empatia i compassió · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 30 del curs gratuït de 40 dies d'Atenció Plena: aprèn a obrir-te al dolor aliè amb compassió, amb la metàfora de les dues guitarres que ressonen.",
+ "og_alt": "Sessió 30 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Empatia i compassió: dues guitarres afinades",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-30-empatia-y-compasion/",
+ "og_image": "og-sessio-30-empatia-i-compassio.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 30",
+ "h1": "Empatia i compassió:",
+ "h1_em": "dues guitarres afinades",
+ "lead": "L'empatia és una capacitat natural. Amb l'estrès al damunt, es bloqueja; <strong>l'atenció amable ens ajuda a treure'ns aquesta manta</strong>.",
+ "chip": "Secció 7 · Mindfulness en les relacions",
+ "breath_words": "Ressona · Reconeix · Respon",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Què t'impedeix sentir amb l'altre?",
+  "paragraphs": [
+   "Comencem una nova etapa: l'Atenció Plena en les relacions. I comencem per una capacitat que ja tenim, l'empatia, i per la seva companya, la compassió.",
+   "Avui practiquem obrir-nos al dolor d'una altra persona sense apartar la mirada."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "Amb la manta de l'estrès",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "items": [
+     "Terminis i preocupacions",
+     "Conflictes a casa",
+     "Menys connexió",
+     "Menys flexibilitat"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Sense la manta",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "items": [
+     "Ressonar amb l'altre",
+     "Més perspectiva",
+     "Reconèixer el seu dolor",
+     "Voler ajudar"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que necessita sentir-se escoltat?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: empatia i compassió. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "title": "L'estrès bloqueja la connexió",
+    "text": "L'empatia és una capacitat real, però quan vivim desbordats per exigències o conflictes, els nostres circuits es bloquegen."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
+    "title": "Entrenar amb consciència",
+    "text": "La pràctica regular de mindfulness ajuda a recuperar flexibilitat i perspectiva en la nostra relació amb els altres."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 0 1 12 0c0 3-3 4-3 7a3 3 0 0 1-6 0\"/><path d=\"M9.500 9a2.500 2.500 0 0 1 5 0\"/></svg>",
+    "title": "Reconèixer i respondre",
+    "text": "La compassió basada en Atenció Plena té dos passos: primer, adonar-nos amb claredat del dolor aliè sense apartar-nos; després, respondre amb ganes d'ajudar."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9c3-3 6 3 9 0s6-3 9 0M3 15c3-3 6 3 9 0s6-3 9 0\"/></svg>",
+    "title": "Un sofriment universal",
+    "text": "Quan respires amb el dolor d'una persona concreta que se sent sola o que fracassa, el teu cor s'obre a una experiència comuna a tots."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "Les dues guitarres",
+  "intro": "Imagina dues guitarres afinades exactament igual, col·locades una al costat de l'altra.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Dues guitarres iguals, una al costat de l'altra, i ones de so que van d'una a l'altra.\"><defs><linearGradient id=\"g301\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g301)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><ellipse cx=\"100\" cy=\"141\" rx=\"23.4\" ry=\"28.6\" fill=\"#e3a72f\"/><ellipse cx=\"100\" cy=\"117.6\" rx=\"15.6\" ry=\"18.2\" fill=\"#e3a72f\"/><circle cx=\"100\" cy=\"135.8\" r=\"6.5\" fill=\"#0c2142\" opacity=\"1\"/><rect x=\"96.1\" y=\"63.0\" width=\"7.800000000000001\" height=\"57.2\" rx=\"2\" fill=\"#c6daf2\" opacity=\"1\"/><ellipse cx=\"220\" cy=\"141\" rx=\"23.4\" ry=\"28.6\" fill=\"#e3a72f\"/><ellipse cx=\"220\" cy=\"117.6\" rx=\"15.6\" ry=\"18.2\" fill=\"#e3a72f\"/><circle cx=\"220\" cy=\"135.8\" r=\"6.5\" fill=\"#0c2142\" opacity=\"1\"/><rect x=\"216.1\" y=\"63.0\" width=\"7.800000000000001\" height=\"57.2\" rx=\"2\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M130 130Q160 110 190 130\" stroke=\"#94bce8\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.8\"/><path d=\"M130 146Q160 126 190 146\" stroke=\"#94bce8\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.5\"/></svg>",
+    "title": "Una corda vibra i l'altra respon",
+    "text": "Si toques una corda d'una guitarra, <strong>la mateixa corda de l'altra comença a vibrar sola</strong>. Això és l'empatia natural."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"La segona guitarra coberta per una manta gruixuda amb les paraules terminis i preocupacions.\"><defs><linearGradient id=\"g302\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g302)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><ellipse cx=\"100\" cy=\"141\" rx=\"23.4\" ry=\"28.6\" fill=\"#e3a72f\"/><ellipse cx=\"100\" cy=\"117.6\" rx=\"15.6\" ry=\"18.2\" fill=\"#e3a72f\"/><circle cx=\"100\" cy=\"135.8\" r=\"6.5\" fill=\"#0c2142\" opacity=\"1\"/><rect x=\"96.1\" y=\"63.0\" width=\"7.800000000000001\" height=\"57.2\" rx=\"2\" fill=\"#c6daf2\" opacity=\"1\"/><rect x=\"184\" y=\"80\" width=\"72\" height=\"92\" rx=\"10\" fill=\"#5d7ea8\" opacity=\"1\"/><text x=\"220\" y=\"120\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\">estrès</text><path d=\"M130 130Q150 126 164 132\" stroke=\"#94bce8\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.6\"/><path d=\"M162.3 122.3L177.7 137.7M177.7 122.3L162.3 137.7\" stroke=\"#ef6a5a\" stroke-width=\"3.8500000000000005\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/></svg>",
+    "title": "Una manta pesada",
+    "text": "Si cobreixes la segona guitarra amb una manta gruixuda, que representa l'estrès, <strong>la corda ja no pot rebre la vibració</strong>."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una mà retira la manta i les dues guitarres tornen a vibrar.\"><defs><linearGradient id=\"g303\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g303)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><ellipse cx=\"100\" cy=\"141\" rx=\"23.4\" ry=\"28.6\" fill=\"#e3a72f\"/><ellipse cx=\"100\" cy=\"117.6\" rx=\"15.6\" ry=\"18.2\" fill=\"#e3a72f\"/><circle cx=\"100\" cy=\"135.8\" r=\"6.5\" fill=\"#0c2142\" opacity=\"1\"/><rect x=\"96.1\" y=\"63.0\" width=\"7.800000000000001\" height=\"57.2\" rx=\"2\" fill=\"#c6daf2\" opacity=\"1\"/><ellipse cx=\"220\" cy=\"141\" rx=\"23.4\" ry=\"28.6\" fill=\"#e3a72f\"/><ellipse cx=\"220\" cy=\"117.6\" rx=\"15.6\" ry=\"18.2\" fill=\"#e3a72f\"/><circle cx=\"220\" cy=\"135.8\" r=\"6.5\" fill=\"#0c2142\" opacity=\"1\"/><rect x=\"216.1\" y=\"63.0\" width=\"7.800000000000001\" height=\"57.2\" rx=\"2\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M130 130Q160 108 190 130\" stroke=\"#94bce8\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.9\"/><path d=\"M130 150Q160 128 190 150\" stroke=\"#94bce8\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.6\"/><rect x=\"138\" y=\"36\" width=\"44\" height=\"22\" rx=\"8\" fill=\"#5d7ea8\" opacity=\"1\"/><text x=\"160\" y=\"80\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">sense manta</text></svg>",
+    "title": "Treure la manta",
+    "text": "L'Atenció Plena ens ajuda a <strong>treure aquesta manta</strong>. Així recuperem la capacitat de ressonar amb els altres."
+   }
+  ],
+  "note": "Avui, quan algú t'expliqui alguna cosa difícil, respira un instant i deixa que el seu dolor ressoni en tu, sense intentar arreglar-lo."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 30",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-30-empatia-i-compassio/\">Escolta el conte d'aquesta setmana: Empatia i compassió</a>.",
+   "En el conte, escoltaràs que Laia proposa pensar en algú que hagi patit recentment i visualitzar-ne la situació amb detall. Hara pensa en la seva germana Amèlia plorant sola a casa.",
+   "Sent inquietud: la seva reacció natural és distreure's o canviar de pensament. I s'adona que, per la seva naturalesa optimista, sempre ha evitat quedar-se en el dolor dels altres, <strong>oferint solucions ràpides</strong> o distraient-los amb la seva energia.",
+   "Aquella setmana va a veure Amèlia a casa seva i, en lloc d'animar-la, es queda al seu costat."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"És molt dur, ho sé. Però estàs fent tot el que pots, i això és molt. Estic aquí amb tu.\"",
+  "diary_cite": "El que Hara diu a la seva germana Amèlia, al conte de la setmana 30: Empatia i compassió."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 30",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què ens obrim al dolor d'una altra persona amb empatia i compassió, i li desitgem benestar."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

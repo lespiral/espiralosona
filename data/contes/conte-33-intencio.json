@@ -1,0 +1,58 @@
+{
+ "n": 33,
+ "slug": "conte-33-intencio",
+ "page_title": "Intenció: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 33, aprèn a posar una intenció. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 33: Intenció",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 33, aprèn a posar una intenció. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 33: Intenció. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-33-intencio.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-33-intencion/",
+ "head": {
+  "side": "l",
+  "image": "capcalera-conte-33-intencio.jpg",
+  "position": "77% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 33 de 40 · conte de mindfulness"
+ },
+ "h1": "Intenció:",
+ "h1_em": "el conte de Hara",
+ "lead": "Què mou realment Hara? Escolta com un sopar amb la família li mostra que les intencions es perden enmig de les reaccions.",
+ "player": {
+  "title": "Intenció",
+  "audio": "cuento-33-intencion.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a posar una intenció (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Una brúixola per començar el dia",
+  "paragraphs": [
+   "Hara arriba a la sessió amb una pregunta que no la deixa en pau: què és el que la mou realment? Laia explica que les intencions són com la brúixola que guia les nostres accions.",
+   "Hara recorda l'últim sopar amb la família, quan va respondre de manera agra a la seva germana Amèlia, que li havia comentat que canvia de feina i de projectes cada pocs mesos. <strong>\"És curiós com es perden les intencions enmig de les reaccions\"</strong>, diu al grup.",
+   "Laia la convida a començar el dia amb una intenció, abans de res."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Imagineu-vos començar el dia amb una intenció.\"",
+  "diary_cite": "Proposa Laia al grup, al conte de la setmana 33: La importància de l'intenció."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 33 del curs: Intenció: quina llavor regaràs",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 33",
+  "href": "/curs-atencio-plena-40-dies/sessio-33-intencio/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

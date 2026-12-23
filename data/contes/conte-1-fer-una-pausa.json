@@ -1,0 +1,58 @@
+{
+ "n": 1,
+ "slug": "conte-1-fer-una-pausa",
+ "page_title": "Fer una pausa: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 1, aprèn a fer una pausa. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 1: Fer una pausa",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 1, aprèn a fer una pausa. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 1: Fer una pausa. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-1-fer-una-pausa.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-1-hacer-una-pausa/",
+ "head": {
+  "side": "l",
+  "image": "capcalera-conte-1-fer-una-pausa.jpg",
+  "position": "68% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 1 de 40 · conte de mindfulness"
+ },
+ "h1": "Fer una pausa:",
+ "h1_em": "el conte de Hara",
+ "lead": "Hara comença el curs amb una barreja d'entusiasme i escepticisme: de debò n'hi ha prou amb fer una pausa? Escolta com ho prova al seu dia a dia.",
+ "player": {
+  "title": "Fer una pausa",
+  "audio": "cuento-1-hacer-una-pausa.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a fer una pausa (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Una pausa enmig de la botiga familiar",
+  "paragraphs": [
+   "Hara arriba a la seva primera sessió de mindfulness amb una barreja d'entusiasme i escepticisme. Quan sent que el primer pas és fer una pausa, li sembla massa simple per a algú amb tantes idees i projectes en marxa.",
+   "Aquella mateixa tarda, a la botiga familiar, la seva mare la interromp amb to exigent per una comanda que no ha arribat. El seu primer impuls és defensar-se. Però recorda el que ha après: s'atura, tanca els ulls un instant i respira. Quan els obre, veu el cansament a la mirada de la seva mare i respon amb veu calmada: <strong>\"Ho revisaré ara mateix, mare.\"</strong>",
+   "Els dies següents continua provant petites pauses: quan corre vora el riu, o quan escolta la seva parella abans d'imposar la seva opinió sobre on sopar."
+  ],
+  "diary_kicker": "El diari de Hara",
+  "diary": "\"En lloc de reaccionar com sempre, he fet una pausa. He respirat. I, per un instant, he sentit que la meva ment es calmava.\"",
+  "diary_cite": "De \"Les 40 setmanes de Hara\", setmana 1: Fer una pausa."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 1 del curs: Fer una pausa per fer-te present",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la metàfora i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 1",
+  "href": "/curs-atencio-plena-40-dies/sessio-1-fer-una-pausa/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

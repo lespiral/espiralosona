@@ -1,0 +1,58 @@
+{
+ "n": 12,
+ "slug": "conte-12-posar-nom-a-les-sensacions",
+ "page_title": "Posar nom a les sensacions: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 12, aprèn a posar nom a les sensacions. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 12: Posar nom a les sensacions",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 12, aprèn a posar nom a les sensacions. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 12: Posar nom a les sensacions. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-12-posar-nom-a-les-sensacions.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-12-nombrar-las-sensaciones/",
+ "head": {
+  "side": "l",
+  "image": "capcalera-conte-12-posar-nom-a-les-sensacions.jpg",
+  "position": "75% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 12 de 40 · conte de mindfulness"
+ },
+ "h1": "Posar nom a les sensacions:",
+ "h1_em": "el conte de Hara",
+ "lead": "Posar nom al que se sent és més difícil del que sembla. Escolta com ho prova Hara amb un te i amb els seus pares.",
+ "player": {
+  "title": "Posar nom a les sensacions",
+  "audio": "cuento-12-nombrar-las-sensaciones.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a posar nom a les sensacions (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Posar nom al que se sent",
+  "paragraphs": [
+   "Hara troba més difícil del que esperava posar nom a les sensacions. Ho prova mentre es prepara un te: tensió per la feina, pressa, un toc d'irritació.",
+   "Dos dies després, en una conversa amb els seus pares sobre la botiga, li comenten que li falta constància. Hara sent que el pit se li tanca.",
+   "En lloc de reaccionar, <strong>anomena per dins el que sent</strong>: tensió, una sensació d'ofec al pit i, a sota, una manca de força."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Em sento... tensa. I després... també tinc una sensació d'ofec al pit.\"",
+  "diary_cite": "El que Hara anomena per dins mentre escolta els seus pares, al conte de la setmana 12: Posar nom a les sensacions."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 12 del curs: Posar nom a les sensacions: encendre la llanterna",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 12",
+  "href": "/curs-atencio-plena-40-dies/sessio-12-posar-nom-a-les-sensacions/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

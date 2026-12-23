@@ -1,0 +1,129 @@
+{
+ "n": 40,
+ "slug": "sessio-40-aspiracio-i-visio",
+ "name": "Aspiració i visió",
+ "page_title": "Sessió 40: Aspiració i visió · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 40 del curs de 40 dies d'Atenció Plena: aspiració i visió. Tanca el curs amb una aspiració clara, amb la metàfora de la brúixola i l'estrella. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 40: Aspiració i visió · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 40 del curs gratuït de 40 dies d'Atenció Plena: tanca el curs amb una aspiració clara, amb la metàfora de la brúixola i l'estrella.",
+ "og_alt": "Sessió 40 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Aspiració i visió: l'estrella que guia la teva navegació",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-40-aspiracion-y-vision/",
+ "og_image": "og-sessio-40-aspiracio-i-visio.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 40",
+ "h1": "Aspiració i visió:",
+ "h1_em": "l'estrella que guia la teva navegació",
+ "lead": "Avui tanquem un cicle, i no és un final: <strong>és un punt de partida</strong>.",
+ "chip": "Secció 8 · Viure despert: propòsit i acció",
+ "breath_words": "Visió · Compromís · Tornar a començar",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Quina estrella vols seguir?",
+  "paragraphs": [
+   "Durant aquestes sessions hem après a ancorar-nos en el present, a fer espai a les emocions difícils i a obrir el cor.",
+   "Avui explorem com mantenir tot això viu amb una aspiració clara."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "Un objectiu",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
+    "items": [
+     "Una destinació en un mapa",
+     "O hi arribes o no hi arribes",
+     "Frustració si no s'arriba",
+     "Pressió"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Una visió",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+    "items": [
+     "Una estrella que guia",
+     "Direcció i sentit",
+     "Compromís amable",
+     "Tornar a començar"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que està començant alguna cosa nova?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: aspiració i visió. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
+    "title": "Visió vs. expectativa",
+    "text": "Una expectativa genera frustració quan la realitat no coincideix; una visió o aspiració genera direcció. Ens dona un propòsit."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "title": "El compromís amable",
+    "text": "Mantenir la pràctica en el futur requerirà constància, però aquest compromís ha de néixer de l'amor propi i de l'amabilitat."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 12a9 9 0 1 0 3-6.7L3 8\"/><path d=\"M3 3v5h5\"/></svg>",
+    "title": "Tornar a començar",
+    "text": "L'habilitat més important que t'emportes d'aquestes 40 sessions és la capacitat de tornar a començar, les vegades que faci falta."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9c3-3 6 3 9 0s6-3 9 0M3 15c3-3 6 3 9 0s6-3 9 0\"/></svg>",
+    "title": "L'efecte expansiu",
+    "text": "La teva pràctica individual mai no és només per a tu. Quan vius amb visió i presència, et converteixes en un refugi de pau i claredat."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "La brúixola i l'estrella",
+  "intro": "Pensem en la visió com la brúixola d'un veler.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un mapa amb un port marcat amb una creu i una línia fins a ell.\"><defs><linearGradient id=\"g401\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g401)\"/><rect x=\"60\" y=\"30\" width=\"200\" height=\"120\" rx=\"8\" fill=\"#e9dcb8\" opacity=\"1\"/><path d=\"M90 120Q150 70 220 60\" stroke=\"#c0584a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M211.6 51.6L228.4 68.4M228.4 51.6L211.6 68.4\" stroke=\"#ef6a5a\" stroke-width=\"4.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><text x=\"160\" y=\"170\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">un objectiu: el port</text></svg>",
+    "title": "Un objectiu és un port",
+    "text": "En la vida diària funcionem per objectius. Un objectiu és <strong>una destinació en un mapa</strong>: o hi arribes o no hi arribes."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un veler amb una estrella brillant al cel que el guia.\"><defs><linearGradient id=\"g402\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g402)\"/><circle cx=\"60\" cy=\"30\" r=\"1.6\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"260\" cy=\"40\" r=\"1.6\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"220\" cy=\"20\" r=\"1.6\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"160\" cy=\"30\" r=\"9\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M174 30L186 30\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M169.9 39.9L178.4 48.4\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M160 44L160 56\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M150.1 39.9L141.6 48.4\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M146 30L134 30\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M150.1 20.1L141.6 11.6\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M160 16L160 4\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M169.9 20.1L178.4 11.6\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M0 140q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.5\"/><path d=\"M130 130H190L180 144H140Z\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M160 130L160 92\" stroke=\"#94bce8\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M163 94L186 124H163Z\" fill=\"#fff\" opacity=\"1\"/><path d=\"M0 160q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0V200H0Z\" fill=\"#94bce8\" opacity=\"0.35\"/></svg>",
+    "title": "Una visió és una estrella",
+    "text": "L'aspiració no és el port on vols arribar, sinó <strong>l'estrella que guia la teva navegació</strong>."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona dreta a la proa mirant cap a l'estrella, amb el mar en calma.\"><defs><linearGradient id=\"g403\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g403)\"/><circle cx=\"50\" cy=\"40\" r=\"1.6\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"280\" cy=\"30\" r=\"1.6\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"230\" cy=\"36\" r=\"9\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M244 36L256 36\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M239.9 45.9L248.4 54.4\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M230 50L230 62\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M220.1 45.9L211.6 54.4\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M216 36L204 36\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M220.1 26.1L211.6 17.6\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M230 22L230 10\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M239.9 26.1L248.4 17.6\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.5\"/><path d=\"M113.7 124.8V150M126.3 124.8V150\" stroke=\"#c6daf2\" stroke-width=\"6.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M103.2 103.8Q104.6 91.2 113.7 89.8H126.3Q135.4 91.2 136.8 103.8L135.4 126.2Q120 130.4 104.6 126.2Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"120\" cy=\"66.0\" r=\"9.1\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M105.3 94L101.8 119.2M134.7 94L138.2 119.2\" stroke=\"#e3edf9\" stroke-width=\"5.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M0 150q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.5\"/><path d=\"M0 168q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0V200H0Z\" fill=\"#94bce8\" opacity=\"0.35\"/><path d=\"M150 100L200 56\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M197.3 63.5L200 56L192.2 57.8\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></svg>",
+    "title": "Dies de calma i de tempesta",
+    "text": "Trobaràs dies de calma plana i tempestes inesperades. <strong>L'estrella continua allà</strong>, i pots tornar a orientar-te, una vegada i una altra."
+   }
+  ],
+  "note": "Escriu en una frase la teva aspiració: \"Vull viure amb...\". I torna-hi cada vegada que et perdis."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 40",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-40-aspiracio-i-visio/\">Escolta el conte d'aquesta setmana: Aspiració i Visió a Llarg Termini</a>.",
+   "En el conte, escoltaràs que Hara arriba a la setmana final amb una barreja d'emoció i nostàlgia. Laia diu: \"Això no és el final. És només el començament del teu veritable viatge interior\".",
+   "Hara recorda la primera sessió, quan només buscava una manera de donar sentit a la seva vida inquieta. Aquella nit es pren un moment per <strong>visualitzar com vol que sigui la seva vida</strong> a partir d'ara.",
+   "No vol perdre el seu esperit d'aventura, però ara entén que l'aventura no consisteix només a explorar llocs nous, sinó a explorar-se a si mateixa."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Vull viure amb plenitud.\"",
+  "diary_cite": "El que Hara es repeteix de camí a casa, al conte de la setmana 40: Aspiració i Visió a Llarg Termini."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 40",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què connectem amb la nostra aspiració més profunda i amb el compromís amable de continuar practicant."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

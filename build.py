@@ -227,7 +227,86 @@ env.filters["ytid"] = youtube_id
 env.globals.update(icon=icon, pic=pic, site=site, noindex=NOINDEX, version=str(int(time.time())), articles=articles,
                    logo=(IMG / "logo-espiral.png").exists(), favicon=(IMG / "favicon-48.png").exists())
 
+# ── Curs gratuït de 40 dies d'Atenció Plena (sessions) i contes de Hara ─────────────────────────────
+# data/curs-40-dies.json: dades comunes. data/sessions/<adreça>.json → /curs-atencio-plena-40-dies/<adreça>/
+# data/contes/conte-N-….json → /contes-de-hara/<adreça>/ i data/contes/index.json → /contes-de-hara/
+CURS = json.loads((DATA / "curs-40-dies.json").read_text(encoding="utf-8"))
+SESS_DIR, CONTE_DIR = CURS["sessions_path"], CURS["stories_path"]
+
+
+def _rl(v, root=""):
+    """Els enllaços interns que comencen per «/» passen a relatius al lloc (com la resta de la web)."""
+    return Markup(re.sub(r'href="/(?!/)', lambda m: f'href="{root}', str(v)))
+
+
+def _svgi(v):
+    """Les icones SVG en línia: sense lector de pantalla si són decoratives, i amb la classe «i»."""
+    v = str(v)
+    if "role=\"img\"" not in v[:200]:
+        v = re.sub(r"^<svg\b", '<svg class="i" aria-hidden="true" focusable="false"', v, count=1)
+    return Markup(v)
+
+
+env.filters["rl"] = _rl
+env.filters["svgi"] = _svgi
+
+
+def _load_dir(folder, prefix):
+    out = []
+    for f in sorted((DATA / folder).glob(prefix + "*.json")):
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as e:
+            errors.append(f"{f.relative_to(ROOT)}: el JSON no és correcte ({e})")
+            continue
+        if d.get("slug") != f.stem:
+            errors.append(f"{f.relative_to(ROOT)}: el camp slug ({d.get('slug')}) ha de ser igual que el nom del fitxer")
+        out.append(d)
+    out.sort(key=lambda d: d["n"])
+    if [d["n"] for d in out] != list(range(1, len(out) + 1)):
+        errors.append(f"data/{folder}: els números de les peces no són consecutius des de 1")
+    return out
+
+
+sessions = _load_dir("sessions", "sessio-")
+contes = _load_dir("contes", "conte-")
+contes_index = json.loads((DATA / "contes" / "index.json").read_text(encoding="utf-8"))
+for _d in sessions:
+    _d["path"] = f"{SESS_DIR}/{_d['slug']}"
+for _d in contes:
+    _d["path"] = f"{CONTE_DIR}/{_d['slug']}"
+    _d["name"] = _d["player"]["title"]
+for _p in (SESS_DIR, CONTE_DIR):
+    if _p in slugs or _p in {a["slug"] for a in articles}:
+        errors.append(f"L'adreça /{_p}/ ja és una altra pàgina de la web")
+# Enllaços creuats: cada sessió porta al seu conte i cada conte a la seva sessió
+for _s, _c in zip(sessions, contes):
+    if f'href="/{_c["path"]}/"' not in " ".join(_s["hara"]["paragraphs"]):
+        errors.append(f"{_s['slug']}: la secció de Hara no enllaça amb /{_c['path']}/")
+    if _c["pair"]["href"] != f"/{_s['path']}/":
+        errors.append(f"{_c['slug']}: enllaça amb {_c['pair']['href']} i hauria de ser /{_s['path']}/")
+if len(sessions) != len(contes):
+    errors.append(f"hi ha {len(sessions)} sessions i {len(contes)} contes")
+if errors:
+    print("No s'ha generat la web. Cal arreglar:", *("- " + e for e in errors), sep="\n")
+    sys.exit(1)
+
+
+def _ld(d):
+    return Markup(json.dumps(d, ensure_ascii=False).replace("</", "<\\/"))
+
+
+def _ld_pair(title, headline_name, url, desc, image, extra=None):
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": headline_name, "description": desc, "inLanguage": "ca",
+           "mainEntityOfPage": url, "image": image, "author": {"@type": "Person", "name": CURS["author"]["name"]},
+           "publisher": {"@type": "Organization", "name": site["name"], "url": SITE_URL}}
+    if extra:
+        art.update(extra)
+    return art
+
 PAGES = []
+EXTRA_SITEMAPS = {}   # nom del fitxer → (urls, amb hreflang)
+NEW_PAGES = []         # (camí, html) de les pàgines de sessions i contes, per comprovar-ne els enllaços
 
 
 def render(template, path, slug=None, **ctx):
@@ -256,6 +335,65 @@ art_section = next((p["slug"] for p in pages if any(s.get("type") == "articles" 
 for a in articles:
     pending += render("article.html", a["slug"], a["slug"], section=art_section, page_title=a.get("seo_title") or a["title"],
                       page_description=a.get("description") or a["summary"], article=a, articles_slug=art_section).count("[PENDENT]")
+
+# Sessions del curs
+_course_title = CURS["course"]["title"]
+for i, s in enumerate(sessions):
+    prev, nxt = (sessions[i - 1] if i else None), (sessions[i + 1] if i + 1 < len(sessions) else None)
+    url = SITE_URL + s["path"] + "/"
+    img = SITE_URL + "assets/img/" + s["og_image"].split("/")[-1]
+    if not (IMG / s["og_image"].split("/")[-1]).exists():
+        errors.append(f"{s['slug']}: falta la imatge src/img/{s['og_image']}")
+    bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Inici", "item": SITE_URL},
+        {"@type": "ListItem", "position": 2, "name": _course_title, "item": SITE_URL + CURS["course"]["slug"] + "/"},
+        {"@type": "ListItem", "position": 3, "name": f"Sessió {s['n']}: {s['name']}", "item": url}]}
+    html = render("sessio.html", s["path"], s["slug"], section=CURS["course"]["slug"], page_title=s["page_title"], page_description=s["description"],
+                  og_title=s["og_title"], og_description=s["og_description"], s=s, curs=CURS, prev=prev, next=nxt, og_image_url=img,
+                  jsonld_article=_ld(_ld_pair(None, f"Sessió {s['n']}: {s['name']}", url, s["description"], img)), jsonld_breadcrumbs=_ld(bc))
+    NEW_PAGES.append((s["path"], html))
+    pending += html.count("[PENDENT]")
+
+# Contes de Hara
+n_audio = n_header = 0
+for i, c in enumerate(contes):
+    prev, nxt = (contes[i - 1] if i else None), (contes[i + 1] if i + 1 < len(contes) else None)
+    url = SITE_URL + c["path"] + "/"
+    img = SITE_URL + "assets/img/" + c["og_image"]
+    if not (IMG / c["og_image"]).exists():
+        errors.append(f"{c['slug']}: falta la imatge src/img/{c['og_image']}")
+    has_audio = (SRC / "audio" / c["player"]["audio"]).exists()
+    has_header = (IMG / c["head"]["image"]).exists()
+    n_audio += has_audio
+    n_header += has_header
+    art = _ld_pair(None, f"{c['h1']} {c['h1_em']}", url, c["description"], img)
+    if has_audio:
+        art["audio"] = {"@type": "AudioObject", "name": f"{c['h1']} {c['h1_em']}", "contentUrl": SITE_URL + "assets/audio/" + c["player"]["audio"], "encodingFormat": "audio/mpeg", "inLanguage": "ca"}
+    bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Inici", "item": SITE_URL},
+        {"@type": "ListItem", "position": 2, "name": "Els contes de Hara", "item": SITE_URL + CONTE_DIR + "/"},
+        {"@type": "ListItem", "position": 3, "name": c["name"], "item": url}]}
+    c["player"]["sub"], c["player"]["tip"], c["ctx"], c["chip"] = CURS["tale"]["player_sub"], CURS["tale"]["player_tip"], CURS["tale"]["ctx"], CURS["tale"]["chip"]
+    html = render("conte.html", c["path"], c["slug"], section=CURS["course"]["slug"], page_title=c["page_title"], page_description=c["description"],
+                  og_title=c["og_title"], og_description=c["og_description"], c=c, curs=CURS, prev=prev, next=nxt, og_image_url=img,
+                  has_audio=has_audio, has_header=has_header, session_path=sessions[i]["path"],
+                  jsonld_article=_ld(art), jsonld_breadcrumbs=_ld(bc))
+    NEW_PAGES.append((c["path"], html))
+    pending += html.count("[PENDENT]")
+_ix = contes_index
+_ix_img = SITE_URL + "assets/img/" + _ix["og_image"]
+if not (IMG / _ix["og_image"]).exists():
+    errors.append(f"falta la imatge src/img/{_ix['og_image']}")
+_coll = {"@context": "https://schema.org", "@type": "CollectionPage", "name": _ix["h1"], "description": _ix["description"], "inLanguage": "ca", "url": SITE_URL + CONTE_DIR + "/",
+         "publisher": {"@type": "Organization", "name": site["name"], "url": SITE_URL},
+         "hasPart": [{"@type": "Article", "name": c["h1"] + " " + c["h1_em"], "url": SITE_URL + c["path"] + "/"} for c in contes]}
+html = render("contes-index.html", CONTE_DIR, CONTE_DIR, section=CURS["course"]["slug"], page_title=_ix["page_title"], page_description=_ix["description"],
+              og_title=_ix["og_title"], og_description=_ix["og_description"], ix=_ix, curs=CURS, og_image_url=_ix_img, jsonld_collection=_ld(_coll))
+NEW_PAGES.append((CONTE_DIR, html))
+EXTRA_SITEMAPS["sitemap-sessions.xml"] = ([(SITE_URL + s["path"] + "/", s["es_url"]) for s in sessions], True)
+EXTRA_SITEMAPS["sitemap-contes.xml"] = ([(SITE_URL + CONTE_DIR + "/", None)] + [(SITE_URL + c["path"] + "/", None) for c in contes], False)
+SPECIAL_URLS = {u for urls, _ in EXTRA_SITEMAPS.values() for u, _x in urls}
+
 # Textos legals (data/legal.json): avís legal, política de privacitat i política de galetes
 _legal = json.loads((DATA / "legal.json").read_text(encoding="utf-8"))
 legal_pending = 0
@@ -289,6 +427,29 @@ for old, to in (site.get("redirects") or {}).items():
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(REDIRECT.format(title=site["name"], to=to), encoding="utf-8")
     n_redirects += 1
+
+# Els enllaços interns de les pàgines noves han de portar a una pàgina o fitxer que existeixi
+_known = {p["slug"] for p in pages} | {a["slug"] for a in articles} | {p for p, _h in NEW_PAGES} | set(_legal["pages"]) | {""}
+_known |= set((site.get("redirects") or {}).keys())
+for _path, _html in NEW_PAGES:
+    _depth = len([x for x in _path.split("/") if x])
+    for _h in {x.split("?")[0] for x in re.findall(r'(?:href|src)="([^"#]+)', _html)}:
+        if re.match(r"(https?:|mailto:|tel:|//)", _h):
+            continue
+        parts = [x for x in _h.split("/") if x]
+        up = 0
+        while parts and parts[0] == "..":
+            parts.pop(0)
+            up += 1
+        if up != _depth and _h.startswith("../"):
+            errors.append(f"/{_path}/: enllaç amb una ruta relativa estranya: {_h}")
+            continue
+        target = "/".join(parts)
+        if target.startswith("assets/"):
+            if not (SRC / target[len("assets/"):]).exists():
+                errors.append(f"/{_path}/: falta el fitxer {_h}")
+        elif target.strip("/") not in _known and not target.endswith((".css", ".js")):
+            errors.append(f"/{_path}/: enllaç trencat: {_h}")
 if errors:
     print("No s'ha generat la web. Cal arreglar:", *("- " + e for e in errors), sep="\n")
     shutil.rmtree(OUT)
@@ -299,6 +460,8 @@ shutil.copy(SRC / "site.css", OUT / "assets" / "site.css")
 shutil.copy(SRC / "site.js", OUT / "assets" / "site.js")
 if IMG.exists():
     shutil.copytree(IMG, OUT / "assets" / "img")
+if (SRC / "audio").exists():
+    shutil.copytree(SRC / "audio", OUT / "assets" / "audio")
 if (SRC / "fonts").exists():
     shutil.copytree(SRC / "fonts", OUT / "assets" / "fonts")
 (OUT / ".nojekyll").write_text("")
@@ -307,8 +470,21 @@ if NOINDEX:
 else:
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n")
     today = time.strftime("%Y-%m-%d")
-    urls = "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in PAGES)
-    (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n', encoding="utf-8")
+    # sitemap.xml és un índex: pàgines de la web, sessions del curs (amb hreflang ca/es) i contes de Hara
+    own = [u for u in PAGES if u not in SPECIAL_URLS]
+    urls = "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in own)
+    (OUT / "sitemap-pagines.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n', encoding="utf-8")
+    names = ["sitemap-pagines.xml"]
+    for name, (items, alt) in EXTRA_SITEMAPS.items():
+        ns = ' xmlns:xhtml="http://www.w3.org/1999/xhtml"' if alt else ""
+        body = ""
+        for u, es in items:
+            links = f'    <xhtml:link rel="alternate" hreflang="ca" href="{u}"/>\n    <xhtml:link rel="alternate" hreflang="es" href="{es}"/>\n' if es else ""
+            body += f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{today}</lastmod>\n{links}  </url>\n"
+        (OUT / name).write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"{ns}>\n{body}</urlset>\n', encoding="utf-8")
+        names.append(name)
+    idx = "".join(f"  <sitemap><loc>{SITE_URL}{n}</loc><lastmod>{today}</lastmod></sitemap>\n" for n in names)
+    (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{idx}</sitemapindex>\n', encoding="utf-8")
 if (ROOT / "CNAME").exists():
     shutil.copy(ROOT / "CNAME", OUT / "CNAME")
 
@@ -321,5 +497,5 @@ for name, p in sorted(pending_imgs.items()):
     lines.append(f"| `{name}` | {', '.join(sorted(p['pages']))} | {p['orig']} |")
 (ROOT / "IMATGES-PENDENTS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-print(f"Fet: {len(pages) + 1} pàgines; {len(articles)} articles publicats ({n_future} programats); {n_redirects} adreces antigues redirigides; {len(pending_imgs)} imatges pendents; "
+print(f"Fet: {len(pages) + 1} pàgines; {len(sessions)} sessions i {len(contes)} contes (+ índex; {n_audio} àudios, {n_header} capçaleres); {len(articles)} articles publicats ({n_future} programats); {n_redirects} adreces antigues redirigides; {len(pending_imgs)} imatges pendents; "
       f"{pending} marques [PENDENT]; {legal_pending} «Per confirmar» als textos legals. adreça={SITE_URL} cercadors={'no' if NOINDEX else 'sí'}")

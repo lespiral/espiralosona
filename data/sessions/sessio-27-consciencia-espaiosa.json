@@ -1,0 +1,129 @@
+{
+ "n": 27,
+ "slug": "sessio-27-consciencia-espaiosa",
+ "name": "Consciència espaiosa",
+ "page_title": "Sessió 27: Consciència espaiosa · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 27 del curs de 40 dies d'Atenció Plena: consciència espaiosa. Aprèn a crear espai al voltant del que sents, amb la metàfora de l'abella a l'armari i al prat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 27: Consciència espaiosa · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 27 del curs gratuït de 40 dies d'Atenció Plena: aprèn a crear espai al voltant del que sents, amb la metàfora de l'abella a l'armari i al prat.",
+ "og_alt": "Sessió 27 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Consciència espaiosa: el prat de l'abella",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-27-conciencia-espaciosa/",
+ "og_image": "og-sessio-27-consciencia-espaiosa.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 27",
+ "h1": "Consciència espaiosa:",
+ "h1_em": "el prat de l'abella",
+ "lead": "Quan la ment és estreta, tot ens ofega. Quan és àmplia, <strong>hi ha lloc per a tot el que arriba</strong>.",
+ "chip": "Secció 6 · El cor i l'autocompassió",
+ "breath_words": "Espai · Cel · Permet",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Quant d'espai tens al voltant del que sents?",
+  "paragraphs": [
+   "Avui practiquem donar espai a l'experiència. En lloc de barallar-nos amb el que arriba, ampliem la consciència perquè hi càpiga.",
+   "Una ment àmplia ens permet treballar amb més claredat i fluir amb més calma."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "Una ment estreta",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "items": [
+     "El problema ho ocupa tot",
+     "Pensaments que ofeguen",
+     "Dolor sense espai",
+     "Més reactivitat"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Una consciència espaiosa",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8\"/></svg>",
+    "items": [
+     "Hi ha lloc per a tot",
+     "Respires i et relaxes",
+     "No et baralles amb el que passa",
+     "Més claredat"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que se sent ofegat pel que li passa?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: consciència espaiosa. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8\"/></svg>",
+    "title": "L'espai redueix la reactivitat",
+    "text": "Davant d'emocions fortes o molèsties físiques intenses, crear sensació d'espai et permet respirar, relaxar-te i respondre amb més claredat."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+    "title": "No ets els núvols, ets el cel",
+    "text": "Els sons, les sensacions i els pensaments són fenòmens que van i vénen. Tu ets l'espai on passen."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+    "title": "Deixar de resistir",
+    "text": "Una consciència àmplia no es baralla amb el que passa: permet que les coses sorgeixin i s'esvaeixin."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "title": "Una presència refugi",
+    "text": "Descansar en aquesta consciència amorosa ens connecta amb la nostra veritable naturalesa. Des d'aquí, fem d'àncora per als altres."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "L'abella a l'armari",
+  "intro": "Imagina que ets tancat en un armari petit i de sobte hi entra una abella.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un armari petit i fosc amb una persona i una abella enorme que ho omple tot.\"><defs><linearGradient id=\"g271\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g271)\"/><rect x=\"100\" y=\"24\" width=\"120\" height=\"150\" rx=\"6\" fill=\"#0a1a34\" opacity=\"1\"/><rect x=\"96\" y=\"20\" width=\"128\" height=\"158\" rx=\"6\" fill=\"none\" opacity=\"1\"/><path d=\"M154.6 154.4V176M165.4 154.4V176\" stroke=\"#c6daf2\" stroke-width=\"5.3999999999999995\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M145.6 136.4Q146.8 125.6 154.6 124.4H165.4Q173.2 125.6 174.4 136.4L173.2 155.6Q160 159.2 146.8 155.6Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"104.0\" r=\"7.8\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M147.4 128L144.4 149.6M172.6 128L175.6 149.6\" stroke=\"#e3edf9\" stroke-width=\"4.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><circle cx=\"130\" cy=\"90\" r=\"18\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M124 82L136 82\" stroke=\"#0c2142\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M124 92L136 92\" stroke=\"#0c2142\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M122 72q-12-14-22 0q10 8 22 0z\" stroke=\"#c6daf2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/></svg>",
+    "title": "Una abella a l'armari",
+    "text": "El pànic i la molèstia són absoluts: <strong>no hi ha espai ni per a tu ni per a l'abella</strong>. El problema ocupa tota la teva realitat."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una abella petita volant en un prat obert amb flors.\"><defs><linearGradient id=\"g272\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g272)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M60 176L60 142\" stroke=\"#5fb07a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M60 160.7Q74 157.3 76 148.8Q62 152.2 60 160.7Z\" fill=\"#5fb07a\"/><circle cx=\"60\" cy=\"135\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"67\" cy=\"142\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"60\" cy=\"149\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"53\" cy=\"142\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"60\" cy=\"142\" r=\"4\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M120 176L120 132\" stroke=\"#5fb07a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M120 156.2Q134 151.8 136 140.8Q122 145.2 120 156.2Z\" fill=\"#5fb07a\"/><circle cx=\"120\" cy=\"125\" r=\"5.5\" fill=\"#e08a9a\" opacity=\"1\"/><circle cx=\"127\" cy=\"132\" r=\"5.5\" fill=\"#e08a9a\" opacity=\"1\"/><circle cx=\"120\" cy=\"139\" r=\"5.5\" fill=\"#e08a9a\" opacity=\"1\"/><circle cx=\"113\" cy=\"132\" r=\"5.5\" fill=\"#e08a9a\" opacity=\"1\"/><circle cx=\"120\" cy=\"132\" r=\"4\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M240 176L240 138\" stroke=\"#5fb07a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M240 158.9Q254 155.1 256 145.6Q242 149.4 240 158.9Z\" fill=\"#5fb07a\"/><circle cx=\"240\" cy=\"131\" r=\"5.5\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"247\" cy=\"138\" r=\"5.5\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"240\" cy=\"145\" r=\"5.5\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"233\" cy=\"138\" r=\"5.5\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"240\" cy=\"138\" r=\"4\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M284 176L284 130\" stroke=\"#5fb07a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M284 155.3Q298 150.7 300 139.2Q286 143.8 284 155.3Z\" fill=\"#5fb07a\"/><circle cx=\"284\" cy=\"123\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"291\" cy=\"130\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"284\" cy=\"137\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"277\" cy=\"130\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"284\" cy=\"130\" r=\"4\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"170\" cy=\"90\" r=\"7\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M166 86L174 86\" stroke=\"#0c2142\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M165 82q-6-8-12-2\" stroke=\"#c6daf2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M190 100q16 6 30-4\" stroke=\"#94bce8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.6\"/></svg>",
+    "title": "La mateixa abella en un prat",
+    "text": "Ara imagina aquesta mateixa abella volant <strong>en un prat immens</strong>. Ja no és un problema: hi ha espai per a ella i per a tu."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona dreta sota un cel enorme amb núvols que passen.\"><defs><linearGradient id=\"g273\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g273)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><circle cx=\"160\" cy=\"60\" r=\"100\" fill=\"#5aa9e6\" opacity=\"0.15\"/><g fill=\"#94bce8\" opacity=\"0.75\"><circle cx=\"70\" cy=\"50\" r=\"16.0\"/><circle cx=\"88\" cy=\"54\" r=\"13\"/><circle cx=\"52\" cy=\"55\" r=\"12\"/><rect x=\"44\" y=\"55\" width=\"52\" height=\"12\" rx=\"6\"/></g><g fill=\"#94bce8\" opacity=\"0.75\"><circle cx=\"240\" cy=\"70\" r=\"19.2\"/><circle cx=\"261.6\" cy=\"74.8\" r=\"15.6\"/><circle cx=\"218.4\" cy=\"76\" r=\"14.4\"/><rect x=\"208.8\" y=\"76\" width=\"62.4\" height=\"14.4\" rx=\"7.2\"/></g><path d=\"M151.9 143.6V176M168.1 143.6V176\" stroke=\"#c6daf2\" stroke-width=\"8.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M138.4 116.6Q140.2 100.4 151.9 98.6H168.1Q179.8 100.4 181.6 116.6L179.8 145.4Q160 150.8 140.2 145.4Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"68.0\" r=\"11.700000000000001\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M142 104L124 113M178 104L196 113\" stroke=\"#e3edf9\" stroke-width=\"7.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><text x=\"160\" y=\"30\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">el cel</text></svg>",
+    "title": "La teva ment com a prat",
+    "text": "Amb l'Atenció Plena aprenem a <strong>convertir la ment en aquest prat immens</strong>, on tot hi cap."
+   }
+  ],
+  "note": "Quan alguna cosa t'aclapari, imagina el cel obert. Això que sents continua allà, però ara té molt més espai al voltant."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 27",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-27-consciencia-espaiosa/\">Escolta el conte d'aquesta setmana: Consciència Espaiosa</a>.",
+   "En el conte, escoltaràs que Laia proposa imaginar que sobrevola la seva vida: quan ens fixem massa en els detalls d'un pensament o d'una emoció, ens quedem atrapats, \"com fixar-se només en una branca i oblidar tot el bosc\".",
+   "Hara tanca els ulls i s'imagina sobrevolant-ho tot: la fricció amb els seus pares, els dubtes sobre Miquel. A mesura que segueix les indicacions, <strong>el cos es relaxa i la seva percepció s'amplia</strong>.",
+   "L'endemà, a la botiga, intenta veure la seva mare i el seu pare amb aquesta nova mirada."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Miquel, sé que estàs entusiasmat amb aquest projecte. Potser estic mirant-ho massa des d'un punt de vista limitat. Explica'm més.\"",
+  "diary_cite": "El que Hara diu a Miquel, amb una calma que el sorprèn, al conte de la setmana 27: Consciència Espaiosa."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 27",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què descansem en una consciència espaiosa, àmplia i amorosa, que deixa lloc a tot el que apareix."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "sessions_path": "curs-atencio-plena-40-dies",
+ "stories_path": "contes-de-hara",
+ "course": {
+  "slug": "atencio-plena-grup-gener-2027",
+  "title": "Curs gratuït d'Atenció Plena"
+ },
+ "author": {
+  "name": "Aleix Boronat",
+  "role": "Professor i mentor de mindfulness",
+  "avatar": "aleix-boronat.jpg"
+ },
+ "vic": {
+  "title": "Psicòlegs i terapeutes gestalt a Vic",
+  "html": "A L'Espiral d'Osona, a Vic, som un equip de psicòlegs i terapeutes gestalt: psicoteràpia humanista i mindfulness, amb sessions presencials i en línia. Si vols acompanyament personal, coneix els nostres <a href=\"{root}psicoleg-vic/\">psicòlegs a Vic</a> (psicoteràpia per a adults) o la <a href=\"{root}mentoria-en-mindfulness/\">mentoria en mindfulness</a>."
+ },
+ "puente": {
+  "title": "Del benestar personal al benestar compartit",
+  "paragraphs": [
+   "El mindfulness ens ajuda a prendre consciència del que passa dins nostre. Però no tot el que ens passa neix dins nostre. Som éssers interdependents, profundament vinculats a la realitat social i ecològica que habitem.",
+   "Mestres budistes com Thich Nhat Hanh, amb el mindfulness compromès, i Joanna Macy, amb l'Esperança Activa, ens conviden a ampliar aquesta consciència més enllà de nosaltres mateixos i a descobrir com la cura personal, la compassió i la transformació del món poden formar part d'un mateix camí."
+  ]
+ },
+ "elara": {
+  "title": "Atura't, reflexiona i fes un pas",
+  "pending": "[PENDENT] La primera frase d'aquest bloc és una redacció provisional: cal que l'Aleix la confirmi.",
+  "paragraphs": [
+   "A moltes persones els preocupa el que passa al món i senten que hi ha ben poc que puguin fer.",
+   "<strong>Camins d'Esperança [Activa]</strong> és una proposta gratuïta d'Elara Social i L'Espiral per reconnectar amb tu, amb els altres i amb el món, en set passos i amb caminades a prop de casa."
+  ],
+  "who": "<strong>Aleix Boronat</strong> és el guia de les pràctiques.",
+  "button": {
+   "l1": "Escolta, reflexiona i camina",
+   "l2": "Busca un espai a prop teu",
+   "l3": "esperançaactiva.cat",
+   "href": "https://esperançaactiva.cat/"
+  },
+  "steps_title": "Què trobaràs",
+  "steps": [
+   "<strong>Cinc cursos gratuïts per transformar el malestar en Esperança Activa:</strong> un pas possible a través de set pràctiques guiades de mindfulness. Estan en preparació: deixa el teu correu a la web i t'avisen quan s'obri el primer.",
+   "<strong>I, si vols, un moment d'integració.</strong> Caminades per fer una pausa i estar present, que surten des de diferents espais i poblacions."
+  ]
+ },
+ "tale": {
+  "chip": "Àudio en català · Amb la veu d'Aleix Boronat",
+  "ctx": "Hara segueix un curs de mindfulness (Atenció Plena) i, setmana a setmana, aprèn a portar-lo al seu dia a dia.",
+  "player_sub": "Conte en català · Veu d'Aleix Boronat",
+  "player_tip": "Busca un moment tranquil, posa't còmode o còmoda i deixa que el conte t'acompanyi. Pots pausar-lo quan vulguis."
+ }
+}

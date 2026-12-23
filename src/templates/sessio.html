@@ -1,0 +1,154 @@
+{% extends "base.html" %}
+{% block og_type %}article{% endblock %}
+{% block head_extra %}
+  <link rel="alternate" hreflang="ca" href="{{ canonical }}">
+  <link rel="alternate" hreflang="es" href="{{ s.es_url }}">
+  <meta property="og:image" content="{{ og_image_url }}">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ s.og_alt }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ og_title or page_title }}">
+  <meta name="twitter:description" content="{{ og_description or page_description }}">
+  <meta name="twitter:image" content="{{ og_image_url }}">
+  <script type="application/ld+json">{{ jsonld_article }}</script>
+  <script type="application/ld+json">{{ jsonld_breadcrumbs }}</script>
+{% endblock %}
+{% block content %}
+{# Una sessió del curs gratuït de 40 dies: data/sessions/<adreça>.json + les dades comunes de data/curs-40-dies.json #}
+<section class="pagehead pagehead--ses">
+  <div class="wrap pagehead__in reveal">
+    <nav class="crumbs" aria-label="Fil d'Ariadna">
+      <a href="{{ root }}">Inici</a><span aria-hidden="true">›</span><a href="{{ root }}{{ curs.course.slug }}/">{{ curs.course.title }}</a><span aria-hidden="true">›</span>Sessió {{ s.n }}
+    </nav>
+    <p class="pagehead__kicker">{{ s.kicker }}</p>
+    <h1 class="pagehead__title">{{ s.h1 }} <em>{{ s.h1_em }}</em></h1>
+    <p class="pagehead__lead">{{ s.lead|rl(root) }}</p>
+    <p><span class="chip">{{ s.chip }}</span></p>
+    <div class="breath" aria-hidden="true">
+      <div class="breath__ring"></div><div class="breath__ring breath__ring--2"></div>
+      <div class="breath__core">{{ s.breath_svg|svgi }}</div>
+    </div>
+    <p class="breath-words">{{ s.breath_words }}</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="s-inici">
+  <div class="wrap">
+    <div class="ses-split">
+      <div class="ses-split__text">
+        <p class="band__kicker">{{ s.start.kicker }}</p>
+        <h2 id="s-inici">{{ s.start.title }}</h2>
+        {% for t in s.start.paragraphs %}<p>{{ t|rl(root) }}</p>{% endfor %}
+        {% if s.start.fact %}<p class="fact">{{ s.start.fact|rl(root) }}</p>{% endif %}
+      </div>
+      <div class="vs">
+        {% for v in s.start.vs %}
+        <div class="vs__card vs__card--{{ v.tone }}">
+          <div class="vs__head"><span class="vs__ico" aria-hidden="true">{{ v.svg|svgi }}</span><h3>{{ v.title }}</h3></div>
+          <div class="vs__body"><ul>{% for li in v["items"] %}<li>{{ li }}</li>{% endfor %}</ul></div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="share" aria-labelledby="s-compartir">
+  <div class="wrap">
+    <div class="share__in">
+      <div>
+        <h2 id="s-compartir">{{ s.share.title }}</h2>
+        <p>{{ s.share.text }}</p>
+      </div>
+      <div class="share__act">
+        <a class="btn btn--wa" id="share-wa" data-msg="{{ s.share.message }}" href="https://wa.me/?text={{ (s.share.message ~ ' ' ~ canonical)|urlencode }}" target="_blank" rel="noopener">{{ icon('whatsapp') }} Comparteix per WhatsApp</a>
+        <button type="button" class="btn btn--outline" id="share-copy">Copia l'enllaç</button>
+      </div>
+    </div>
+    <p class="share__ok" id="share-ok" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="band band--soft" aria-labelledby="s-idees">
+  <div class="wrap">
+    <div class="band__head">
+      <p class="band__kicker">{{ s.ideas.kicker }}</p>
+      <h2 class="band__title" id="s-idees">{{ s.ideas.title }}</h2>
+      <p class="band__intro">{{ s.ideas.intro }}</p>
+    </div>
+    <ul class="cards cards--{{ s.ideas.cards|length }}">
+      {% for c in s.ideas.cards %}
+      <li class="card reveal"><div class="card__body">
+        <span class="card__icon" aria-hidden="true">{{ c.svg|svgi }}</span>
+        <h3 class="card__title">{{ c.title }}</h3>
+        <p>{{ c.text }}</p>
+      </div></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band band--dark" aria-labelledby="s-metafora">
+  <div class="wrap">
+    <div class="band__head">
+      <p class="band__kicker">{{ s.metaphor.kicker }}</p>
+      <h2 class="band__title" id="s-metafora">{{ s.metaphor.title }}</h2>
+      <p class="band__intro">{{ s.metaphor.intro }}</p>
+    </div>
+    <ol class="journey">
+      {% for st in s.metaphor.steps %}
+      <li class="jstep"><div class="scene"><span class="scene__n" aria-hidden="true">{{ loop.index }}</span>{{ st.svg|svgi }}</div>
+        <h3>{{ st.title }}</h3>
+        <p>{{ st.text|rl(root) }}</p>
+      </li>
+      {% endfor %}
+    </ol>
+    <p class="road-note">{{ s.metaphor.note }}</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="s-hara">
+  <div class="wrap">
+    <div class="ses-split">
+      <div class="ses-split__text">
+        <p class="band__kicker">{{ s.hara.kicker }}</p>
+        <h2 id="s-hara">{{ s.hara.title }}</h2>
+        {% for t in s.hara.paragraphs %}<p>{{ t|rl(root) }}</p>{% endfor %}
+      </div>
+      <figure class="diary">
+        <span class="diary__k">{{ s.hara.diary_kicker }}</span>
+        <blockquote>{{ s.hara.diary }}</blockquote>
+        <figcaption>{{ s.hara.diary_cite }}</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="band band--soft" aria-labelledby="s-practica">
+  <div class="wrap">
+    <aside class="byline" aria-label="Qui imparteix la sessió">
+      <img class="byline__avatar" src="{{ aroot }}assets/img/{{ curs.author.avatar }}" width="64" height="64" alt="{{ curs.author.name }}" loading="lazy" decoding="async">
+      <p class="byline__text"><span class="byline__k">Impartit per</span><strong class="byline__name">{{ curs.author.name }}</strong><span class="byline__role">{{ curs.author.role }}</span></p>
+    </aside>
+    <div class="cta-box cta-box--split">
+      <div class="cta-box__main">
+        <p class="band__kicker">{{ s.practice.kicker }}</p>
+        <h2 id="s-practica">{{ s.practice.title }}</h2>
+        {% for t in s.practice.paragraphs %}<p>{{ t|rl(root) }}</p>{% endfor %}
+      </div>
+      <div class="cta-box__act">
+        <a class="btn btn--light" href="{{ s.practice.button_href|rl(root) }}">{{ s.practice.button }}</a>
+        <p class="cta-box__note">{{ s.practice.note }}</p>
+      </div>
+    </div>
+    <nav class="conte-nav" aria-label="Més sessions del curs">
+      {% if prev %}<a class="prev" href="{{ root }}{{ prev.path }}/"><small>Sessió anterior · {{ prev.n }}</small><strong>{{ prev.name }}</strong></a>{% else %}<span></span>{% endif %}
+      {% if next %}<a class="next" href="{{ root }}{{ next.path }}/"><small>Sessió següent · {{ next.n }}</small><strong>{{ next.name }}</strong></a>{% else %}<span></span>{% endif %}
+      <p class="conte-nav__all"><a href="{{ root }}{{ curs.stories_path }}/">Veure tots els contes de Hara</a> · <a href="{{ root }}{{ curs.course.slug }}/">{{ curs.course.title }}</a></p>
+    </nav>
+    {% include "_vic.html" %}
+  </div>
+</section>
+{% endblock %}

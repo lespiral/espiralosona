@@ -1,0 +1,58 @@
+{
+ "n": 26,
+ "slug": "conte-26-ment-de-principiant",
+ "page_title": "Ment de principiant: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 26, aprèn a mirar amb ment de principiant. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 26: Ment de principiant",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 26, aprèn a mirar amb ment de principiant. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 26: Ment de principiant. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-26-ment-de-principiant.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-26-mente-de-principiante/",
+ "head": {
+  "side": "l",
+  "image": "capcalera-conte-26-ment-de-principiant.jpg",
+  "position": "66% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 26 de 40 · conte de mindfulness"
+ },
+ "h1": "Ment de principiant:",
+ "h1_em": "el conte de Hara",
+ "lead": "Hara arriba amb ganes d'alguna cosa nova i Laia anuncia just el tema que necessitava. Escolta què fa amb una polsera de cuir.",
+ "player": {
+  "title": "Ment de principiant",
+  "audio": "cuento-26-mente-de-principiante.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a mirar amb ment de principiant (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Mirar amb ulls nous el que ja coneix",
+  "paragraphs": [
+   "Hara entra a la sala amb ganes d'alguna cosa nova i Laia anuncia just el tema que necessitava: la ment de principiant. Aquella sensació d'assombrament era just el que la seva ment inquieta anhelava.",
+   "Hara recorda com se sentia amb el paisatge del poble quan va tornar després d'anys a la ciutat: <strong>un tresor redescobert</strong>. Amb el temps, la rutina n'havia apagat la màgia. \"Com puc recuperar-la?\"",
+   "Laia proposa triar un objecte senzill, com una tassa, una fulla o una pedra. Hara tria la polsera de cuir que du al canell."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Realment, admiro la dedicació que poses a tot el que fas.\"",
+  "diary_cite": "El que Hara diu de sobte a la seva mare, al conte de la setmana 26: Ment del Principiant."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 26 del curs: Ment de principiant: netejar el vidre",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 26",
+  "href": "/curs-atencio-plena-40-dies/sessio-26-ment-de-principiant/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

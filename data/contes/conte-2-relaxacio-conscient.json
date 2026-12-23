@@ -1,0 +1,58 @@
+{
+ "n": 2,
+ "slug": "conte-2-relaxacio-conscient",
+ "page_title": "Relaxació conscient: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 2, aprèn a deixar anar la tensió del cos. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 2: Relaxació conscient",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 2, aprèn a deixar anar la tensió del cos. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 2: Relaxació conscient. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-2-relaxacio-conscient.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-2-relajacion-consciente/",
+ "head": {
+  "side": "r",
+  "image": "capcalera-conte-2-relaxacio-conscient.jpg",
+  "position": "30% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 2 de 40 · conte de mindfulness"
+ },
+ "h1": "Relaxació conscient:",
+ "h1_em": "el conte de Hara",
+ "lead": "Per a Hara, que mai no està quieta, relaxar-se sembla gairebé impossible. Escolta què descobreix quan s'atura a notar el seu cos.",
+ "player": {
+  "title": "Relaxació conscient",
+  "audio": "cuento-2-relajacion-consciente.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a deixar anar la tensió del cos (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Una tensió a l'espatlla, abans de sortir d'excursió",
+  "paragraphs": [
+   "Hara torna al grup de mentoria amb curiositat, però continua inquieta: sempre hi ha una part d'ella a punt d'esclatar en energia. Quan Laia anuncia el tema de la setmana, la relaxació conscient, pensa: <strong>\"Relaxar-me? Jo no estic mai quieta!\"</strong>",
+   "L'endemà, mentre prepara la motxilla per a una excursió amb turistes, nota un punt de tensió a l'espatlla dreta. Recorda la sessió, s'asseu a la vora del llit, tanca els ulls uns segons i relaxa l'espatlla de manera conscient. És un canvi petit, però significatiu.",
+   "Durant la ruta per la muntanya, una turista gran li diu que la veu molt centrada. I a la nit, abans d'adormir-se, Hara repassa el seu cos amb atenció, de la mandíbula a l'estómac, i s'adorm amb una pau que no coneixia."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Si no pots relaxar-te, et perds la meitat de l'experiència.\"",
+  "diary_cite": "Paraules d'una turista a Hara, al conte de la setmana 2: Relaxació conscient."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 2 del curs: Relaxació conscient per deixar anar la tensió",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 2",
+  "href": "/curs-atencio-plena-40-dies/sessio-2-relaxacio-conscient/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

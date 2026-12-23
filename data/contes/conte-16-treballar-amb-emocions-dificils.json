@@ -1,0 +1,58 @@
+{
+ "n": 16,
+ "slug": "conte-16-treballar-amb-emocions-dificils",
+ "page_title": "Treballar amb emocions difícils: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 16, aprèn a acompanyar les emocions difícils. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 16: Treballar amb emocions difícils",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 16, aprèn a acompanyar les emocions difícils. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 16: Treballar amb emocions difícils. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-16-treballar-amb-emocions-dificils.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-16-trabajar-con-emociones-dificiles/",
+ "head": {
+  "side": "r",
+  "image": "capcalera-conte-16-treballar-amb-emocions-dificils.jpg",
+  "position": "39% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 16 de 40 · conte de mindfulness"
+ },
+ "h1": "Treballar amb emocions difícils:",
+ "h1_em": "el conte de Hara",
+ "lead": "Una emoció difícil necessita espai. Escolta què fa Hara quan els seus pares discuteixen i sent ràbia.",
+ "player": {
+  "title": "Treballar amb emocions difícils",
+  "audio": "cuento-16-trabajar-con-emociones-dificiles.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a acompanyar les emocions difícils (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Ràbia i tristesa a la botiga",
+  "paragraphs": [
+   "Laia explica que el que necessita una emoció difícil és espai. A Hara li toca de prop: normalment es resisteix al que sent i es distreu.",
+   "Aquella mateixa tarda, a la botiga, els seus pares discuteixen sobre una decisió i sent una onada de ràbia. <strong>Tanca els ulls, respira</strong> i es pregunta: \"Què està passant dins meu ara?\". \"Ràbia. I també tristesa.\"",
+   "Després, en lloc d'intervenir de seguida, es queda amb ells amb calma."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Entenc que tinguis por. I no cal que prenguem cap decisió ara. Només estiguem aquí, junts, amb tot el que sentim.\"",
+  "diary_cite": "El que Hara diu a la seva mare, amb suavitat, al conte de la setmana 16: Treballar amb emocions difícils."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 16 del curs: Treballar amb emocions difícils: deixar de tirar llenya al foc",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 16",
+  "href": "/curs-atencio-plena-40-dies/sessio-16-treballar-amb-emocions-dificils/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

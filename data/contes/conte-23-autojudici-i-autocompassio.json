@@ -1,0 +1,58 @@
+{
+ "n": 23,
+ "slug": "conte-23-autojudici-i-autocompassio",
+ "page_title": "Autojudici i autocompassió: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 23, aprèn a passar de l'autojudici a l'autocompassió. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 23: Autojudici i autocompassió",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 23, aprèn a passar de l'autojudici a l'autocompassió. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 23: Autojudici i autocompassió. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-23-autojudici-i-autocompassio.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-23-autojuicio-y-autocompasion/",
+ "head": {
+  "side": "r",
+  "image": "capcalera-conte-23-autojudici-i-autocompassio.jpg",
+  "position": "26% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 23 de 40 · conte de mindfulness"
+ },
+ "h1": "Autojudici i autocompassió:",
+ "h1_em": "el conte de Hara",
+ "lead": "Què ens diem quan pensem en un error? Escolta què descobreix Hara en sentir les seves pròpies frases com si fossin d'una altra persona.",
+ "player": {
+  "title": "Autojudici i autocompassió",
+  "audio": "cuento-23-autojuicio-y-autocompasion.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a passar de l'autojudici a l'autocompassió (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Frases breus i tallants",
+  "paragraphs": [
+   "Laia proposa pensar en un error recent i preguntar-se: \"Què em dic quan penso en aquest error?\". La resposta de Hara arriba de seguida, en frases breus i tallants.",
+   "\"Només observeu aquestes frases com si fos una altra persona qui us parla.\" Hara s'imagina <strong>una dona enfadada que camina de pressa pel carrer</strong>, i s'allunya una mica del dolor.",
+   "Així descobreix que, quan es tracta amb compassió, s'obre un espai de possibilitat i d'aprenentatge real."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Quan som compassius amb nosaltres mateixos, obrim un espai de possibilitat, d'aprenentatge real.\"",
+  "diary_cite": "El que Laia diu a Hara, al conte de la setmana 23: Autojudici i autocompassió."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 23 del curs: Autojudici i autocompassió: el jutge de la graderia",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 23",
+  "href": "/curs-atencio-plena-40-dies/sessio-23-autojudici-i-autocompassio/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

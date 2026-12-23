@@ -1,0 +1,129 @@
+{
+ "n": 39,
+ "slug": "sessio-39-nodrir-un-cor-agrait",
+ "name": "Nodrir un cor agraït",
+ "page_title": "Sessió 39: Nodrir un cor agraït · Curs de 40 dies d'Atenció Plena",
+ "description": "Sessió 39 del curs de 40 dies d'Atenció Plena: nodrir un cor agraït. Cultiva la gratitud com una manera de mirar, amb la metàfora de la càmera amb filtre. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Sessió 39: Nodrir un cor agraït · Curs de 40 dies d'Atenció Plena",
+ "og_description": "Sessió 39 del curs gratuït de 40 dies d'Atenció Plena: cultiva la gratitud com una manera de mirar, amb la metàfora de la càmera amb filtre.",
+ "og_alt": "Sessió 39 del curs de 40 dies d'Atenció Plena de L'Espiral d'Osona: Nodrir un cor agraït: netejar l'objectiu de la càmera",
+ "es_url": "https://lespiral.cat/atencion-plena-40-dias/sesion-39-nutrir-un-corazon-agradecido/",
+ "og_image": "og-sessio-39-nodrir-un-cor-agrait.jpg",
+ "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 39",
+ "h1": "Nodrir un cor agraït:",
+ "h1_em": "netejar l'objectiu de la càmera",
+ "lead": "La gratitud és una resposta natural. Amb l'atenció plena, <strong>traiem el filtre que només veu el que falla</strong>.",
+ "chip": "Secció 8 · Viure despert: propòsit i acció",
+ "breath_words": "Mira · Aprecia · Agraeix",
+ "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+ "start": {
+  "kicker": "El punt de partida",
+  "title": "Què veus quan mires el teu dia?",
+  "paragraphs": [
+   "La gratitud és una resposta completament natural, gairebé com l'alegria instintiva d'un nadó.",
+   "Però, per defecte, la nostra ment té un filtre instal·lat: el biaix de negativitat. Avui aprenem a netejar-lo."
+  ],
+  "vs": [
+   {
+    "tone": "auto",
+    "title": "Amb el filtre posat",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+    "items": [
+     "Fixar-te en el que falta",
+     "Revisar conflictes",
+     "Petites molèsties",
+     "Menys gaudi"
+    ]
+   },
+   {
+    "tone": "plena",
+    "title": "Amb la lent neta",
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+    "items": [
+     "Atenció a l'aquí i ara",
+     "Apreciar el que hi ha",
+     "Dir-ho en veu alta",
+     "Alegria sense motiu especial"
+    ]
+   }
+  ]
+ },
+ "share": {
+  "title": "Coneixes algú que sap donar les gràcies?",
+  "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
+  "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: nodrir un cor agraït. Crec que et pot anar bé. "
+ },
+ "ideas": {
+  "kicker": "Idees clau de la sessió",
+  "title": "El que es practica avui",
+  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "cards": [
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+    "title": "Impacte directe en el benestar",
+    "text": "La gratitud es pot cultivar. Amb la pràctica, canvia com vivim els nostres dies i com cuidem els vincles."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
+    "title": "Fixar-se en allò agradable",
+    "text": "Quan notis que et sents feliç o tranquil, fes una pausa per fixar-te en com se sent allò dins teu."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 0 1 12 0c0 3-3 4-3 7a3 3 0 0 1-6 0\"/><path d=\"M9.500 9a2.500 2.500 0 0 1 5 0\"/></svg>",
+    "title": "El poder de la veu",
+    "text": "Expressar apreci per una altra persona millora els vincles. Dir en veu alta la gratitud també la fa més real."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+    "title": "L'actitud d'apreciació",
+    "text": "En plena floració, la gratitud ens porta a ser feliços sense necessitat d'un motiu concret ni que les coses surtin com volem."
+   }
+  ]
+ },
+ "metaphor": {
+  "kicker": "La metàfora d'avui",
+  "title": "L'objectiu de la càmera",
+  "intro": "Pensa en la teva ment com l'objectiu d'una càmera fotogràfica.",
+  "steps": [
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una càmera amb una lent fosca i un paisatge apagat a la pantalla.\"><defs><linearGradient id=\"g391\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g391)\"/><rect x=\"90\" y=\"70\" width=\"140\" height=\"80\" rx=\"12\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"110\" r=\"30\" fill=\"#0a1a34\" opacity=\"1\"/><circle cx=\"160\" cy=\"110\" r=\"18\" fill=\"#5d7ea8\" opacity=\"1\"/><rect x=\"120\" y=\"56\" width=\"30\" height=\"14\" rx=\"3\" fill=\"#c6daf2\" opacity=\"1\"/><circle cx=\"210\" cy=\"84\" r=\"4\" fill=\"#ef6a5a\" opacity=\"1\"/><text x=\"160\" y=\"170\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">filtre: \"el que falla\"</text></svg>",
+    "title": "Un filtre instal·lat",
+    "text": "La nostra \"càmera\" mental ve amb un filtre per defecte: <strong>el biaix de negativitat</strong>, que busca el que falla."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"La càmera amb taques a la lent: un correu sense resposta i un núvol de pluja.\"><defs><linearGradient id=\"g392\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g392)\"/><rect x=\"90\" y=\"70\" width=\"140\" height=\"80\" rx=\"12\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"110\" r=\"30\" fill=\"#0a1a34\" opacity=\"1\"/><circle cx=\"160\" cy=\"110\" r=\"18\" fill=\"#5d7ea8\" opacity=\"1\"/><circle cx=\"150\" cy=\"100\" r=\"5\" fill=\"#8a8a8a\" opacity=\"1\"/><circle cx=\"174\" cy=\"120\" r=\"6\" fill=\"#8a8a8a\" opacity=\"1\"/><g fill=\"#94bce8\" opacity=\"0.8\"><circle cx=\"60\" cy=\"46\" r=\"11.2\"/><circle cx=\"72.6\" cy=\"48.8\" r=\"9.1\"/><circle cx=\"47.4\" cy=\"49.5\" r=\"8.4\"/><rect x=\"41.8\" y=\"49.5\" width=\"36.4\" height=\"8.4\" rx=\"4.2\"/></g><rect x=\"240\" y=\"40\" width=\"36\" height=\"24\" rx=\"3\" fill=\"#c6daf2\" opacity=\"1\"/><text x=\"258\" y=\"56\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#0c2142\" text-anchor=\"middle\">@</text></svg>",
+    "title": "Petites taques",
+    "text": "Pensem en el correu que no ens han respost o en la pluja el dia de l'excursió: <strong>el dia es veu agredit per petites molèsties</strong>."
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"La lent neta, la càmera mostra un paisatge lluminós amb sol i flors.\"><defs><linearGradient id=\"g393\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g393)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><rect x=\"90\" y=\"70\" width=\"140\" height=\"80\" rx=\"12\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"110\" r=\"30\" fill=\"#0a1a34\" opacity=\"1\"/><circle cx=\"160\" cy=\"110\" r=\"22\" fill=\"#5aa9e6\" opacity=\"1\"/><circle cx=\"160\" cy=\"108\" r=\"8\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M173 108L179 108\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M169.2 117.2L173.4 121.4\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M160 121L160 127\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M150.8 117.2L146.6 121.4\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M147 108L141 108\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M150.8 98.8L146.6 94.6\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M160 95L160 89\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M169.2 98.8L173.4 94.6\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M204 110L218 110\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.4\"/><path d=\"M195.6 135.9L206.9 144.1\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.4\"/><path d=\"M173.6 151.8L177.9 165.2\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.4\"/><path d=\"M146.4 151.8L142.1 165.2\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.4\"/><path d=\"M124.4 135.9L113.1 144.1\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.4\"/><path d=\"M116 110L102 110\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.4\"/><path d=\"M124.4 84.1L113.1 75.9\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.4\"/><path d=\"M146.4 68.2L142.1 54.8\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.4\"/><path d=\"M173.6 68.2L177.9 54.8\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.4\"/><path d=\"M195.6 84.1L206.9 75.9\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.4\"/><path d=\"M250 176L250 136\" stroke=\"#5fb07a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M250 158Q264 154 266 144Q252 148 250 158Z\" fill=\"#5fb07a\"/><circle cx=\"250\" cy=\"129\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"257\" cy=\"136\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"250\" cy=\"143\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"243\" cy=\"136\" r=\"5.5\" fill=\"#ef6a5a\" opacity=\"1\"/><circle cx=\"250\" cy=\"136\" r=\"4\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M60 176L60 142\" stroke=\"#5fb07a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M60 160.7Q74 157.3 76 148.8Q62 152.2 60 160.7Z\" fill=\"#5fb07a\"/><circle cx=\"60\" cy=\"135\" r=\"5.5\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"67\" cy=\"142\" r=\"5.5\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"60\" cy=\"149\" r=\"5.5\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"53\" cy=\"142\" r=\"5.5\" fill=\"#e3a72f\" opacity=\"1\"/><circle cx=\"60\" cy=\"142\" r=\"4\" fill=\"#e3a72f\" opacity=\"1\"/></svg>",
+    "title": "Netejar la lent",
+    "text": "L'Atenció Plena <strong>neteja aquesta lent</strong>: en lloc de revisar conflictes, la nostra atenció es fixa en l'aquí i l'ara."
+   }
+  ],
+  "note": "Cada nit, anomena tres coses per les quals donar les gràcies, encara que siguin petites. I, si pots, digues-ho a algú."
+ },
+ "hara": {
+  "kicker": "Un conte de Hara · Setmana 39",
+  "title": "Així ho porta Hara al seu dia a dia",
+  "paragraphs": [
+   "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-39-nodrir-un-cor-agrait/\">Escolta el conte d'aquesta setmana: Nodrir un Cor Agraït</a>.",
+   "En el conte, escoltaràs que Laia defineix la gratitud com \"el cor de la plenitud\". Hara decideix aplicar aquest exercici amb la mateixa dedicació amb què emprèn qualsevol aventura: cada matí anota tres coses per les quals està agraïda.",
+   "Un matí, després d'una nit de tempesta, <strong>surt a passejar pel bosc</strong> i el troba transformat: les fulles cobertes de gotes que brillen al sol i el riu amb un color més viu.",
+   "Posa a prova la seva gratitud en un dia difícil, després d'una llarga excursió amb turistes que s'han queixat tota l'estona. Al final del dia, escriu un missatge d'agraïment a la seva família."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Gràcies per haver-me estimat sempre, tal com sóc. Gràcies per haver-me donat aquest lloc on tornar.\"",
+  "diary_cite": "El que Hara diu a la seva família, al conte de la setmana 39: Nodrir un Cor Agraït."
+ },
+ "practice": {
+  "kicker": "Part pràctica de la sessió 39",
+  "title": "Porta aquesta sessió a la pràctica",
+  "paragraphs": [
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què cultivem la gratitud i l'apreciació, notant com se sent dins nostre."
+  ],
+  "button": "Conèixer el curs gratuït",
+  "button_href": "/atencio-plena-grup-gener-2027/",
+  "note": "El curs i els àudios són en català."
+ }
+}

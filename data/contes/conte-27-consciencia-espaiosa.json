@@ -1,0 +1,58 @@
+{
+ "n": 27,
+ "slug": "conte-27-consciencia-espaiosa",
+ "page_title": "Consciència espaiosa: conte de mindfulness de Hara",
+ "description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 27, aprèn a ampliar la mirada amb una consciència espaiosa. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_title": "Conte de mindfulness · Hara, setmana 27: Consciència espaiosa",
+ "og_description": "Conte de mindfulness en àudio: Hara segueix un curs d'Atenció Plena i, a la setmana 27, aprèn a ampliar la mirada amb una consciència espaiosa. En català, amb la veu d'Aleix Boronat. Un recurs de L'Espiral d'Osona, psicòlegs i terapeutes gestalt a Vic.",
+ "og_alt": "El conte de Hara, setmana 27: Consciència espaiosa. Àudio en català amb la veu d'Aleix Boronat",
+ "og_image": "og-conte-27-consciencia-espaiosa.jpg",
+ "es_url": "https://lespiral.cat/cuentos-de-hara/cuento-27-conciencia-espaciosa/",
+ "head": {
+  "side": "r",
+  "image": "capcalera-conte-27-consciencia-espaiosa.jpg",
+  "position": "30% bottom",
+  "serie": "Les 40 setmanes de la transformació de Hara",
+  "serie_n": "Setmana 27 de 40 · conte de mindfulness"
+ },
+ "h1": "Consciència espaiosa:",
+ "h1_em": "el conte de Hara",
+ "lead": "Laia proposa sobrevolar la pròpia vida per veure el bosc i no només la branca. Escolta com ho prova Hara amb els seus pares i amb Miquel.",
+ "player": {
+  "title": "Consciència espaiosa",
+  "audio": "cuento-27-conciencia-espaciosa.mp3"
+ },
+ "share": {
+  "title": "Coneixes algú a qui li agradaria escoltar aquest conte?",
+  "text": "Reenvia aquesta pàgina per WhatsApp o copia l'enllaç.",
+  "message": "T'envio un conte de mindfulness: Hara, que segueix un curs d'Atenció Plena, aprèn a ampliar la mirada amb una consciència espaiosa (àudio en català, amb la veu d'Aleix Boronat). Crec que et pot agradar."
+ },
+ "about": {
+  "kicker": "Sobre aquest conte",
+  "title": "Veure el bosc, no només la branca",
+  "paragraphs": [
+   "Laia proposa imaginar que sobrevola la seva vida: quan ens fixem massa en els detalls d'un pensament o d'una emoció, ens quedem atrapats, \"com fixar-se només en una branca i oblidar tot el bosc\".",
+   "Hara tanca els ulls i s'imagina sobrevolant-ho tot: la fricció amb els seus pares, els dubtes sobre Miquel. A mesura que segueix les indicacions, <strong>el cos es relaxa i la seva percepció s'amplia</strong>.",
+   "L'endemà, a la botiga, intenta veure la seva mare i el seu pare amb aquesta mirada nova."
+  ],
+  "diary_kicker": "Una frase del conte",
+  "diary": "\"Miquel, sé que estàs entusiasmat amb aquest projecte. Potser estic mirant-ho massa des d'un punt de vista limitat. Explica'm més.\"",
+  "diary_cite": "El que Hara diu a Miquel, amb una calma que el sorprèn, al conte de la setmana 27: Consciència Espaiosa."
+ },
+ "pair": {
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z\"/><path d=\"M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z\"/></svg>",
+  "kicker": "Amplia el que aprèn Hara",
+  "title": "Sessió 27 del curs: Consciència espaiosa: el prat de l'abella",
+  "paragraph": "Descobreix la sessió del curs que acompanya aquest conte: la idea, la pràctica i les eines per portar-la al teu dia a dia. Si vols practicar-ho amb acompanyament, <a href=\"/atencio-plena-grup-gener-2027/\">coneix el curs gratuït</a>.",
+  "button": "Veure la sessió 27",
+  "href": "/curs-atencio-plena-40-dies/sessio-27-consciencia-espaiosa/"
+ },
+ "cta": {
+  "kicker": "Les 40 setmanes de Hara",
+  "title": "Segueix el camí de Hara, setmana a setmana",
+  "paragraph": "Aquest és un dels <strong>40 contes de Hara</strong>: una història en àudio per a cada setmana de pràctica d'Atenció Plena, narrada per Aleix Boronat. Pots escoltar-los en ordre o triar el que més t'ajudi avui.",
+  "button": "Veure tots els contes",
+  "href": "/contes-de-hara/",
+  "note": "Els contes són en català."
+ }
+}

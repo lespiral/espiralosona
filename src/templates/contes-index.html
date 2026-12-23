@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block head_extra %}
+  <meta property="og:image" content="{{ og_image_url }}">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ og_title or page_title }}">
+  <meta name="twitter:description" content="{{ og_description or page_description }}">
+  <meta name="twitter:image" content="{{ og_image_url }}">
+  <script type="application/ld+json">{{ jsonld_collection }}</script>
+{% endblock %}
+{% block content %}
+{# L'índex dels 40 contes de Hara: data/contes/index.json #}
+<section class="pagehead">
+  <div class="wrap pagehead__in reveal">
+    <p class="pagehead__kicker">{{ ix.kicker }}</p>
+    <h1 class="pagehead__title">{{ ix.h1 }}</h1>
+    <p class="pagehead__lead">{{ ix.lead }}</p>
+    <p style="margin-top:16px"><span class="chip">{{ ix.chip }}</span></p>
+  </div>
+</section>
+<section class="band" aria-labelledby="c-llista">
+  <div class="wrap">
+    <h2 id="c-llista" class="sr-only">Llista dels 40 contes</h2>
+    <ol class="hub">
+      {% for it in ix["items"] %}
+      <li><a href="{{ root }}{{ it.href.lstrip('/') }}"><small>{{ it.week }}</small><strong>{{ it.title }}</strong><span>{{ it.text }}</span></a></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+{% endblock %}
