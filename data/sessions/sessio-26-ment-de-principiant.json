@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
@@ -70,13 +70,13 @@
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8\"/></svg>",
-    "title": "Rebre l'efímer",
+    "title": "Rebre allò efímer",
     "text": "En observar la respiració o els pensaments amb aquesta actitud, ens adonem que cada inspiració és única i cada pensament, una aparició passatgera."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
     "title": "Obrir-se a l'alegria natural",
-    "text": "L'interès genuí pel que passa en cada instant ens reconnecta amb una sensació d'admiració i alegria."
+    "text": "L'interès genuí pel que passa a cada instant ens reconnecta amb una sensació d'admiració i alegria."
    }
   ]
  },
@@ -98,23 +98,23 @@
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona mira amb admiració una fulla que sosté a la mà.\"><defs><linearGradient id=\"g263\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g263)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M101 140V176M119 140V176\" stroke=\"#c6daf2\" stroke-width=\"9.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M86 110Q88 92 101 90H119Q132 92 134 110L132 142Q110 148 88 142Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"110\" cy=\"56.0\" r=\"13.0\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M89 96L84 132M131 96L136 132\" stroke=\"#e3edf9\" stroke-width=\"8.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M170 120q16-20 34 0q-16 20-34 0z\" fill=\"#5fb07a\" opacity=\"1\"/><path d=\"M172 122L202 118\" stroke=\"#2a6a4a\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M211 118L221 118\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M204 135L211 142\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M187 142L187 152\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M170 135L163 142\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M163 118L153 118\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M170 101L163 94\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M187 94L187 84\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M204 101L211 94\" stroke=\"#fff3c4\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M100.4 70Q110 79.6 119.6 70\" stroke=\"#5aa9e6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/></svg>",
     "title": "Cada moment, per primera vegada",
-    "text": "Es tracta d'acostar-se a cada moment, a cada conversa i a cada tasca <strong>com si fos la primera vegada</strong> que ho vius."
+    "text": "Es tracta d'apropar-se a cada moment, a cada conversa i a cada tasca <strong>com si fos la primera vegada</strong> que ho vius."
    }
   ],
-  "note": "Avui, en una conversa o una tasca corrent, mira-la com si fos la primera vegada. Què hi descobreixes?"
+  "note": "Avui, en una conversa o una tasca corrent, mira-la com si fos la primera vegada. Què descobreixes?"
  },
  "hara": {
   "kicker": "Un conte de Hara · Setmana 26",
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-26-ment-de-principiant/\">Escolta el conte d'aquesta setmana: Ment del Principiant</a>.",
-   "En el conte, escoltaràs que Hara entra a la sala amb ganes d'alguna cosa nova, i que Laia anuncia just el tema que necessitava: la ment de principiant. Aquella sensació d'admiració era just el que la seva ment inquieta anhelava.",
+   "Al conte, escoltaràs que Hara entra a la sala amb ganes d'alguna cosa nova, i que Laia anuncia just el tema que necessitava: la ment de principiant. Aquella sensació d'admiració era just el que la seva ment inquieta anhelava.",
    "Hara recorda com se sentia amb el paisatge del poble quan va tornar després d'anys a la ciutat: <strong>un tresor redescobert</strong>. Amb el temps, la rutina havia apagat la màgia. \"Com puc recuperar-la?\"",
-   "Laia proposa triar un objecte senzill, com una tassa, una fulla o una pedra. Hara tria la polsera de cuir que porta al canell."
+   "Laia proposa triar un objecte senzill, com una tassa, una fulla o una pedra. Hara tria la polsera de cuir que du al canell."
   ],
   "diary_kicker": "Una frase del conte",
-  "diary": "\"Realment, admiro la dedicació que poses a tot el que fas.\"",
-  "diary_cite": "El que Hara diu de sobte a la seva mare, al conte de la setmana 26: Ment del Principiant."
+  "diary": "\"Mare, de debò, admiro la dedicació que poses en tot el que fas.\"",
+  "diary_cite": "El que Hara diu de sobte a la seva mare. De \"Les 40 setmanes de Hara\", setmana 26: Ment del Principiant (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 26",

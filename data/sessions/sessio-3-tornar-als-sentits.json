@@ -12,7 +12,7 @@
  "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 3",
  "h1": "Tornar als sentits per",
  "h1_em": "arribar al present",
- "lead": "La porta més directa a l'aquí i l'ara són <strong>els teus sentits</strong>: només poden viure el que està passant en aquest moment.",
+ "lead": "La porta més directa a l'aquí i l'ara són <strong>els teus sentits</strong>: només poden viure allò que està passant en aquest moment.",
  "chip": "Secció 1 · Els fonaments de la presència",
  "breath_words": "Escolta · Sent · Torna",
  "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 0 1 12 0c0 3-3 4-3 7a3 3 0 0 1-6 0\"/><path d=\"M9.500 9a2.500 2.500 0 0 1 5 0\"/></svg>",
@@ -56,17 +56,17 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
     "title": "El pilot automàtic",
-    "text": "Quasi tot el dia divaguem per paisatges mentals diferents del lloc on som. Aquest hàbit ens impedeix viure amb plenitud."
+    "text": "Quasi tot el dia divaguem per paisatges mentals diferents del lloc on som. Aquest hàbit ens impedeix viure en plenitud."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 0 1 12 0c0 3-3 4-3 7a3 3 0 0 1-6 0\"/><path d=\"M9.500 9a2.500 2.500 0 0 1 5 0\"/></svg>",
     "title": "Els sentits, una àncora fiable",
-    "text": "L'oïda i les sensacions del cos (un formigueig, la pressió, la temperatura) només existeixen en temps real: ens fan aterrar."
+    "text": "L'oïda i les sensacions del cos (una formiguejada, la pressió, la temperatura) només existeixen en temps real: ens fan aterrar."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9c3-3 6 3 9 0s6-3 9 0M3 15c3-3 6 3 9 0s6-3 9 0\"/></svg>",
@@ -88,17 +88,17 @@
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona dreta amb la mirada perduda. Dos pensaments amb les paraules ahir i demà l'estiren cap als costats, sota un rellotge.\"><defs><linearGradient id=\"g31\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g31)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><circle cx=\"160\" cy=\"24\" r=\"13\" fill=\"#e3edf9\"/><path d=\"M160 17v7l5 3\" stroke=\"#1b4683\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"/><g stroke=\"#94bce8\" stroke-width=\"1.4\" stroke-dasharray=\"3 4\" opacity=\".9\"><path d=\"M96 62 146 64M224 62 174 64\"/></g><rect x=\"22\" y=\"46\" width=\"76\" height=\"32\" rx=\"16\" fill=\"#5aa9e6\"/><rect x=\"222\" y=\"46\" width=\"76\" height=\"32\" rx=\"16\" fill=\"#5aa9e6\"/><g font-family=\"Inter,system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\"><text x=\"60\" y=\"67\">ahir</text><text x=\"260\" y=\"67\">demà</text></g><path d=\"M150 150V186M170 150V186\" stroke=\"#c6daf2\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M132 102Q134 84 150 82H170Q186 84 188 102L186 152Q160 160 134 152Z\" fill=\"#e3edf9\"/><circle cx=\"160\" cy=\"66\" r=\"14\" fill=\"#e3edf9\"/><path d=\"M140 98 134 138M180 98 186 138\" stroke=\"#e3edf9\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>",
     "title": "La sala d'espera mental",
-    "text": "Passem bona part de la vida <strong>desitjant ser en un altre lloc o en un altre moment</strong>. La ment crea una realitat virtual i ens hi atrapa, amb preocupacions, projeccions i plans sense fi."
+    "text": "Passem bona part de la vida <strong>desitjant ser en un altre lloc o en un altre moment</strong>. La ment crea una realitat virtual i ens atrapa en ella, amb preocupacions, projeccions i plans sense fi."
    },
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un pont sobre un precipici. A l'esquerra, un núvol de pensaments; a la dreta, una llum amb les paraules aquí i ara. Els sentits de l'oïda i del tacte sostenen el pont.\"><defs><linearGradient id=\"g32\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g32)\"/><path d=\"M0 122H74V200H0Z\" fill=\"#0c2142\"/><path d=\"M246 122H320V200H246Z\" fill=\"#0c2142\"/><path d=\"M74 122Q160 70 246 122\" fill=\"none\" stroke=\"#94bce8\" stroke-width=\"3\"/><path d=\"M100 106V122M130 94V122M160 91V122M190 94V122M220 106V122\" stroke=\"#5aa9e6\" stroke-width=\"2\" opacity=\".8\"/><path d=\"M70 122H250\" stroke=\"#e3edf9\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"132\" cy=\"102\" r=\"5.500\" fill=\"#e3edf9\"/><path d=\"M132 108V118\" stroke=\"#e3edf9\" stroke-width=\"5\" stroke-linecap=\"round\"/><g fill=\"#94bce8\" opacity=\".75\"><circle cx=\"30\" cy=\"58\" r=\"14\"/><circle cx=\"46\" cy=\"64\" r=\"11\"/><circle cx=\"16\" cy=\"66\" r=\"9\"/></g><path d=\"M20 84c10 8 20-4 28 4\" stroke=\"#94bce8\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\"/><circle cx=\"284\" cy=\"78\" r=\"26\" fill=\"#5aa9e6\" opacity=\".28\"/><circle cx=\"284\" cy=\"78\" r=\"14\" fill=\"#fff\"/><g font-family=\"Inter,system-ui,sans-serif\" font-size=\"11\" fill=\"#c6daf2\" text-anchor=\"middle\"><text x=\"40\" y=\"150\" font-size=\"10.5\">pensaments</text><text x=\"284\" y=\"150\">aquí i ara</text></g><g font-family=\"Inter,system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\"><text x=\"124\" y=\"146\">oïda</text><text x=\"196\" y=\"146\">tacte</text></g><g stroke=\"#e3edf9\" stroke-width=\"1\" opacity=\".6\"><path d=\"M124 130V136M196 130V136\"/></g></svg>",
     "title": "Un pont que només va al present",
-    "text": "Els teus sentits no tenen botó de retrocés ni poden saltar al futur. <strong>El cos només pot sentir, escoltar i viure l'aquí i l'ara.</strong>"
+    "text": "Els teus sentits no tenen botó de marxa enrere ni poden saltar al futur. <strong>El cos només pot sentir, escoltar i viure l'aquí i l'ara.</strong>"
    },
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona envoltada d'ones que arriben de sons propers i llunyans, marcats amb punts de color corall.\"><defs><linearGradient id=\"g33\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g33)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><circle cx=\"160\" cy=\"104\" r=\"52\" fill=\"none\" stroke=\"#5aa9e6\" stroke-opacity=\".5\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"104\" r=\"76\" fill=\"none\" stroke=\"#5aa9e6\" stroke-opacity=\".32\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"104\" r=\"100\" fill=\"none\" stroke=\"#5aa9e6\" stroke-opacity=\".18\" stroke-width=\"2\"/><path d=\"M150 150V186M170 150V186\" stroke=\"#c6daf2\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M132 102Q134 84 150 82H170Q186 84 188 102L186 152Q160 160 134 152Z\" fill=\"#e3edf9\"/><circle cx=\"160\" cy=\"66\" r=\"14\" fill=\"#e3edf9\"/><path d=\"M140 98 134 138M180 98 186 138\" stroke=\"#e3edf9\" stroke-width=\"9\" stroke-linecap=\"round\"/><g fill=\"#ef6a5a\"><circle cx=\"64\" cy=\"48\" r=\"5\"/><circle cx=\"244\" cy=\"62\" r=\"5\"/><circle cx=\"262\" cy=\"136\" r=\"5\"/><circle cx=\"104\" cy=\"132\" r=\"4\"/></g><g stroke=\"#ef6a5a\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\" opacity=\".8\"><path d=\"M74 42q6 6 0 12M82 38q10 10 0 20\"/><path d=\"M254 56q6 6 0 12\"/></g><g font-family=\"Inter,system-ui,sans-serif\" font-size=\"11\" fill=\"#c6daf2\" text-anchor=\"middle\"><text x=\"64\" y=\"34\">lluny</text><text x=\"262\" y=\"154\">lluny</text><text x=\"104\" y=\"150\">a prop</text></g></svg>",
     "title": "Obrir-se a la simfonia de sons",
-    "text": "Aprenem a rebre els sons propers i llunyans tal com arriben, i a <strong>habitar la vivor del propi cos</strong>, sense buscar res en particular."
+    "text": "Aprenem a rebre els sons propers i llunyans tal com arriben, i a <strong>habitar la vivacitat del propi cos</strong>, sense buscar res en particular."
    }
   ],
   "note": "De camí a la feina, a la dutxa o a la cua del supermercat: durant un o dos minuts, escolta els sons que t'envolten i nota el pes del teu cos sobre el terra."
@@ -108,19 +108,19 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-3-tornar-als-sentits/\">Escolta el conte d'aquesta setmana: Tornar als sentits</a>.",
-   "En el conte, escoltaràs que Hara entra a la sessió amb calma i curiositat. Quan sent \"Tornar als sentits\", pensa que potser serà massa simple.",
+   "Al conte, escoltaràs que Hara entra a la sessió amb calma i curiositat. Quan sent \"Tornar als sentits\", pensa que potser serà massa simple.",
    "L'endemà, mentre prepara l'esmorzar, es fixa en la fruita: la pell rugosa de les taronges, les gotetes de suc d'una poma acabada de tallar. Més tard, passejant vora el riu, tanca els ulls i escolta l'aigua, les fulles i els ocells.",
    "Quan la seva germana Amèlia la visita, en lloc de pensar què dir, <strong>Hara es limita a escoltar</strong>. I la seva germana s'obre encara més."
   ],
   "diary_kicker": "Una frase del conte",
-  "diary": "\"Potser només estic més present amb el que tinc davant.\"",
-  "diary_cite": "Paraules de Hara, al conte de la setmana 3: Tornar als sentits."
+  "diary": "\"Potser només estic més present amb el que tinc al davant.\"",
+  "diary_cite": "El que Hara respon a la seva germana. De \"Les 40 setmanes de Hara\", setmana 3: Tornar als sentits (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 3",
   "title": "Porta aquesta sessió a la pràctica",
   "paragraphs": [
-   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què obrim l'atenció als sons que ens envolten i recorrem el cos, notant la vivor de les mans, els peus i el pit."
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què obrim l'atenció als sons que ens envolten i recorrem el cos, notant la vivacitat de les mans, els peus i el pit."
   ],
   "button": "Conèixer el curs gratuït",
   "button_href": "/atencio-plena-grup-gener-2027/",

@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8\"/></svg>",
@@ -66,7 +66,7 @@
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
     "title": "No ets els núvols, ets el cel",
-    "text": "Els sons, les sensacions i els pensaments són fenòmens que van i vénen. Tu ets l'espai on passen."
+    "text": "Els sons, les sensacions i els pensaments són fenòmens que van i vénen. Tu ets l'espai on ocorren."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
@@ -76,14 +76,14 @@
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
     "title": "Una presència refugi",
-    "text": "Descansar en aquesta consciència amorosa ens connecta amb la nostra veritable naturalesa. Des d'aquí, fem d'àncora per als altres."
+    "text": "Descansar en aquesta consciència amorosa ens connecta amb la nostra veritable naturalesa. Des d'aquí, servim d'àncora per als altres."
    }
   ]
  },
  "metaphor": {
   "kicker": "La metàfora d'avui",
   "title": "L'abella a l'armari",
-  "intro": "Imagina que ets tancat en un armari petit i de sobte hi entra una abella.",
+  "intro": "Imagina que estàs tancat en un armari petit i de sobte hi entra una abella.",
   "steps": [
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un armari petit i fosc amb una persona i una abella enorme que ho omple tot.\"><defs><linearGradient id=\"g271\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g271)\"/><rect x=\"100\" y=\"24\" width=\"120\" height=\"150\" rx=\"6\" fill=\"#0a1a34\" opacity=\"1\"/><rect x=\"96\" y=\"20\" width=\"128\" height=\"158\" rx=\"6\" fill=\"none\" opacity=\"1\"/><path d=\"M154.6 154.4V176M165.4 154.4V176\" stroke=\"#c6daf2\" stroke-width=\"5.3999999999999995\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M145.6 136.4Q146.8 125.6 154.6 124.4H165.4Q173.2 125.6 174.4 136.4L173.2 155.6Q160 159.2 146.8 155.6Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"104.0\" r=\"7.8\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M147.4 128L144.4 149.6M172.6 128L175.6 149.6\" stroke=\"#e3edf9\" stroke-width=\"4.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><circle cx=\"130\" cy=\"90\" r=\"18\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M124 82L136 82\" stroke=\"#0c2142\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M124 92L136 92\" stroke=\"#0c2142\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M122 72q-12-14-22 0q10 8 22 0z\" stroke=\"#c6daf2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/></svg>",
@@ -101,20 +101,20 @@
     "text": "Amb l'Atenció Plena aprenem a <strong>convertir la ment en aquest prat immens</strong>, on tot hi cap."
    }
   ],
-  "note": "Quan alguna cosa t'aclapari, imagina el cel obert. Això que sents continua allà, però ara té molt més espai al voltant."
+  "note": "Quan alguna cosa t'aclapari, imagina el cel obert. El que sents continua sent-hi, però ara té molt més espai al voltant."
  },
  "hara": {
   "kicker": "Un conte de Hara · Setmana 27",
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-27-consciencia-espaiosa/\">Escolta el conte d'aquesta setmana: Consciència Espaiosa</a>.",
-   "En el conte, escoltaràs que Laia proposa imaginar que sobrevola la seva vida: quan ens fixem massa en els detalls d'un pensament o d'una emoció, ens quedem atrapats, \"com fixar-se només en una branca i oblidar tot el bosc\".",
+   "Al conte, escoltaràs que Laia proposa imaginar que sobrevola la seva vida: quan ens fixem massa en els detalls d'un pensament o una emoció, ens quedem atrapats, \"com fixar-se només en una branca i oblidar tot el bosc\".",
    "Hara tanca els ulls i s'imagina sobrevolant-ho tot: la fricció amb els seus pares, els dubtes sobre Miquel. A mesura que segueix les indicacions, <strong>el cos es relaxa i la seva percepció s'amplia</strong>.",
    "L'endemà, a la botiga, intenta veure la seva mare i el seu pare amb aquesta nova mirada."
   ],
   "diary_kicker": "Una frase del conte",
-  "diary": "\"Miquel, sé que estàs entusiasmat amb aquest projecte. Potser estic mirant-ho massa des d'un punt de vista limitat. Explica'm més.\"",
-  "diary_cite": "El que Hara diu a Miquel, amb una calma que el sorprèn, al conte de la setmana 27: Consciència Espaiosa."
+  "diary": "\"Miquel, sé que estàs entusiasmat amb aquest projecte. Potser ho estic mirant des d'un punt de vista massa limitat. Explica'm més.\"",
+  "diary_cite": "El que Hara diu a Miquel, amb una calma que el sorprèn. De \"Les 40 setmanes de Hara\", setmana 27: Consciència Espaiosa (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 27",

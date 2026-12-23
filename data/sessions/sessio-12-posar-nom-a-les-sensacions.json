@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.500\"/><path d=\"M12 12h.01\"/></svg>",
@@ -108,13 +108,13 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-12-posar-nom-a-les-sensacions/\">Escolta el conte d'aquesta setmana: Posar nom a les sensacions</a>.",
-   "En el conte, escoltaràs que a Hara li costa més del que esperava posar nom a les sensacions. Ho prova mentre es prepara un te: tensió per la feina, presa, un toc d'irritació.",
+   "Al conte, escoltaràs que a Hara li costa més del que esperava posar nom a les sensacions. Ho prova mentre es prepara un te: tensió per la feina, presa, un toc d'irritació.",
    "Dos dies després, en una conversa amb els seus pares sobre la botiga, ells li comenten que li falta constància. Hara sent que el pit se li tanca.",
    "En lloc de reaccionar, <strong>anomena per dins el que sent</strong>: tensió, una sensació d'ofec al pit i, a sota, una manca de força."
   ],
   "diary_kicker": "Una frase del conte",
   "diary": "\"Em sento... tensa. I després... també tinc una sensació d'ofec al pit.\"",
-  "diary_cite": "El que Hara anomena per dins mentre escolta els seus pares, al conte de la setmana 12: Posar nom a les sensacions."
+  "diary_cite": "El que Hara anomena per dins mentre escolta els seus pares. De \"Les 40 setmanes de Hara\", setmana 12: Posar nom a les sensacions (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 12",

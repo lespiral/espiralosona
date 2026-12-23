@@ -21,7 +21,7 @@
   "title": "On et refugies quan tot és massa?",
   "paragraphs": [
    "Tots tenim moments en què la por, la vergonya o la desesperança són tan intenses que ens deixen sense recursos.",
-   "En aquests moments, provar una pràctica clàssica i mirar de cara el que sentim pot ser contraproduent. Avui aprenem una altra cosa."
+   "En aquests moments, intentar una pràctica clàssica i mirar de cara el que sentim pot ser contraproduent. Avui aprenem una altra cosa."
   ],
   "vs": [
    {
@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 5 6v6c0 4.500 3 7.500 7 9 4-1.500 7-4.500 7-9V6z\"/></svg>",
@@ -71,7 +71,7 @@
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
     "title": "La tendresa de la pell",
-    "text": "Fer servir el tacte (posar les mans suaument sobre el cor o el ventre) és una via directa per comunicar tendresa al cos."
+    "text": "Usar el tacte (posar les mans suaument sobre el cor o el ventre) és una via directa per comunicar tendresa al cos."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
@@ -108,13 +108,13 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-25-emocions-i-recursos-interiors/\">Escolta el conte d'aquesta setmana: Desenvolupar Recursos Interns</a>.",
-   "En el conte, escoltaràs que Laia proposa crear un \"refugi interior\" on tornar sempre que faci falta. Hara tanca els ulls i visualitza la vora del riu del seu poble, sobre l'herba, sota un pi majestuós, un lloc que la reconforta des de petita.",
-   "\"L'estabilitat del pi\", pensa. <strong>Sent la força d'aquest arbre</strong>, que hi és des de sempre, observant sense alterar-se pel pas del temps ni per les tempestes.",
+   "Al conte, escoltaràs que Laia proposa crear un \"refugi interior\" al qual tornar sempre que calgui. Hara tanca els ulls i visualitza la vora del riu del seu poble, sobre l'herba, sota un pi majestuós, un lloc que la reconforta des de petita.",
+   "\"L'estabilitat del pi\", pensa. <strong>Sent la força d'aquest arbre</strong>, que fa tant de temps que és allà, observant sense alterar-se pel pas del temps ni per les tempestes.",
    "Al grup, una altra participant comparteix el seu propi refugi: un jardí secret, càlid i ple de flors."
   ],
   "diary_kicker": "Una frase del conte",
   "diary": "\"Jo vaig imaginar un jardí secret.\"",
-  "diary_cite": "Comparteix una altra participant del grup, al conte de la setmana 25: Desenvolupar Recursos Interns."
+  "diary_cite": "El que comparteix una altra participant del grup. De \"Les 40 setmanes de Hara\", setmana 25: Desenvolupar Recursos Interns (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 25",

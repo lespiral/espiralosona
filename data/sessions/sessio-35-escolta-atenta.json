@@ -18,7 +18,7 @@
  "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 0 1 12 0c0 3-3 4-3 7a3 3 0 0 1-6 0\"/><path d=\"M9.500 9a2.500 2.500 0 0 1 5 0\"/></svg>",
  "start": {
   "kicker": "El punt de partida",
-  "title": "Escoltes o estàs preparant la teva resposta?",
+  "title": "Escoltes o estàs preparant la resposta?",
   "paragraphs": [
    "Moltes vegades, quan algú ens parla (un amic, un fill, un company), creiem que estem escoltant. Però, si som honestos, la nostra ment sol ser en un altre lloc.",
    "Avui practiquem una altra manera d'escoltar."
@@ -49,14 +49,14 @@
   ]
  },
  "share": {
-  "title": "Coneixes algú que escolta de veritat?",
+  "title": "Coneixes algú que escolta de debò?",
   "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
   "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: escolta atenta. Crec que et pot anar bé. "
  },
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
@@ -70,13 +70,13 @@
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 0 1 12 0c0 3-3 4-3 7a3 3 0 0 1-6 0\"/><path d=\"M9.500 9a2.500 2.500 0 0 1 5 0\"/></svg>",
-    "title": "Escoltar amb tot l'ésser",
+    "title": "Escoltar amb tot el ser",
     "text": "L'escolta conscient va més enllà de processar el significat de les paraules: percep el to, el llenguatge corporal i el que hi ha al darrere."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v14M7.500 11h9M4.500 15c0 3 3 6 7.500 6s7.500-3 7.500-6\"/></svg>",
     "title": "L'altre com a àncora",
-    "text": "Igual que la respiració t'ancora en la meditació a soles, pots fer servir la veu de l'altra persona i l'acte d'escoltar com a àncora."
+    "text": "Igual que la respiració t'ancora en la meditació en solitari, pots usar la veu de l'altra persona i l'acte d'escoltar com a àncora."
    }
   ]
  },
@@ -88,7 +88,7 @@
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una pissarra plena de gargots i una persona que assenteix amb els ulls perduts.\"><defs><linearGradient id=\"g351\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g351)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><rect x=\"60\" y=\"26\" width=\"200\" height=\"100\" rx=\"6\" fill=\"#0f3a2e\" opacity=\"1\"/><path d=\"M80 50q20-14 30 0t30 0M90 80q30 10 50-6t50 4M110 100q20-10 50 0\" stroke=\"#c6daf2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.7\"/><path d=\"M155.5 178V196M164.5 178V196\" stroke=\"#c6daf2\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M148 163Q149 154 155.5 153H164.5Q171 154 172 163L171 179Q160 182 149 179Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"136.0\" r=\"6.5\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M149.5 156L147 174M170.5 156L173 174\" stroke=\"#e3edf9\" stroke-width=\"4.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><text x=\"160\" y=\"114\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">la meva resposta...</text></svg>",
     "title": "Una pissarra plena",
-    "text": "Si la nostra pissarra està plena del nostre propi soroll intern, <strong>les paraules de l'altre rellisquen i no deixen marca</strong>. Som presents, però absents."
+    "text": "Si la nostra pissarra està plena del nostre propi soroll intern, <strong>les paraules de l'altre llisquen i no deixen marca</strong>. Som presents, però absents."
    },
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un esborrador passa per la pissarra i deixa una franja neta.\"><defs><linearGradient id=\"g352\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g352)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><rect x=\"60\" y=\"26\" width=\"200\" height=\"100\" rx=\"6\" fill=\"#0f3a2e\" opacity=\"1\"/><rect x=\"60\" y=\"26\" width=\"110\" height=\"100\" rx=\"6\" fill=\"#173a6b\" opacity=\"0.6\"/><path d=\"M180 50q20-14 30 0M190 90q30 10 50-6\" stroke=\"#c6daf2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.7\"/><rect x=\"150\" y=\"50\" width=\"36\" height=\"22\" rx=\"4\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M155.5 178V196M164.5 178V196\" stroke=\"#c6daf2\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M148 163Q149 154 155.5 153H164.5Q171 154 172 163L171 179Q160 182 149 179Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"136.0\" r=\"6.5\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M149.5 156L147 174M170.5 156L173 174\" stroke=\"#e3edf9\" stroke-width=\"4.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/></svg>",
@@ -108,19 +108,19 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-35-escolta-atenta/\">Escolta el conte d'aquesta setmana: Escolta conscient i profunda</a>.",
-   "En el conte, escoltaràs que Laia explica que la manera com escoltem afecta com ens relacionem, i proposa un exercici per parelles. Hara se sent nerviosa quan li toca començar; s'aparella amb un company del grup i accepta el repte d'estar completament present.",
+   "Al conte, escoltaràs que Laia explica que la manera com escoltem afecta com ens relacionem, i proposa un exercici per parelles. Hara se sent nerviosa quan li toca començar; s'aparella amb un company del grup i accepta el repte de ser completament present.",
    "Després li toca a ella explicar una situació de feina: <strong>un empleat temporal que no se sentia escoltat a les reunions</strong> d'equip.",
-   "En compartir l'experiència al cercle, Hara descriu el que va sentir en escoltar de veritat."
+   "En compartir l'experiència al cercle, Hara descriu el que va sentir en escoltar de debò."
   ],
   "diary_kicker": "Una frase del conte",
-  "diary": "\"Mai havia experimentat l'escolta com un acte tan profundament conscient.\"",
-  "diary_cite": "El que Hara comparteix amb el grup, al conte de la setmana 35: Escolta conscient i profunda."
+  "diary": "\"Mai no havia viscut l'escolta com un acte tan profundament conscient.\"",
+  "diary_cite": "El que Hara comparteix amb el grup. De \"Les 40 setmanes de Hara\", setmana 35: Escolta conscient i profunda (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 35",
   "title": "Porta aquesta sessió a la pràctica",
   "paragraphs": [
-   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què practiquem l'escolta conscient, atenent el to, el cos i el que hi ha al darrere de les paraules."
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què practiquem l'escolta conscient, atenent el to, el cos i el que hi ha darrere de les paraules."
   ],
   "button": "Conèixer el curs gratuït",
   "button_href": "/atencio-plena-grup-gener-2027/",

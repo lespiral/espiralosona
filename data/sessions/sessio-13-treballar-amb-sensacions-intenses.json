@@ -20,7 +20,7 @@
   "kicker": "El punt de partida",
   "title": "Què fas quan alguna cosa t'incomoda?",
   "paragraphs": [
-   "En recórrer el cos, és possible que t'hagis trobat amb zones de tensió o d'incomoditat. I potser t'has preguntat per què hauries de fixar-t'hi.",
+   "En recórrer el cos, és possible que t'hagis trobat amb zones de tensió o d'incomoditat. I potser t'has preguntat per què hauries de voler fixar-t'hi.",
    "Avui explorem com oferir una presència suau a allò que molesta, al teu ritme i amb el teu permís."
   ],
   "vs": [
@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9c3-3 6 3 9 0s6-3 9 0M3 15c3-3 6 3 9 0s6-3 9 0\"/></svg>",
@@ -88,7 +88,7 @@
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona enfonsada fins a la cintura en unes sorres movedisses, amb els braços aixecats i fletxes que indiquen el moviment brusc.\"><defs><linearGradient id=\"g131\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g131)\"/><rect x=\"0\" y=\"120\" width=\"320\" height=\"80\" rx=\"0\" fill=\"#c9a76a\" opacity=\"0.35\"/><path d=\"M151 140V176M169 140V176\" stroke=\"#c6daf2\" stroke-width=\"9.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M136 110Q138 92 151 90H169Q182 92 184 110L182 142Q160 148 138 142Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"56.0\" r=\"13.0\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M140 96L126 62M180 96L194 62\" stroke=\"#e3edf9\" stroke-width=\"8.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M60 150Q160 124 260 150L260 200L60 200Z\" fill=\"#c9a76a\" opacity=\"0.8\"/><path d=\"M110 140Q160 130 210 140\" stroke=\"#c6daf2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.7\"/><path d=\"M110 100L90 70\" stroke=\"#ef6a5a\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M97.1 73.7L90 70L90.7 78\" stroke=\"#ef6a5a\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/><path d=\"M210 100L230 70\" stroke=\"#ef6a5a\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M229.3 78L230 70L222.9 73.7\" stroke=\"#ef6a5a\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></svg>",
     "title": "L'instint: lluitar",
-    "text": "El teu instint et diu que et moguis amb força per sortir-ne de pressa. Però <strong>com més hi resisteixes, més t'enfonses</strong>."
+    "text": "El teu instint et diu que et moguis amb força per sortir ràpid. Però <strong>com més et resisteixes, més t'enfonses</strong>."
    },
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona amb el cos rígid i fletxes de tensió a les espatlles i al coll.\"><defs><linearGradient id=\"g132\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g132)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M151 140V176M169 140V176\" stroke=\"#c6daf2\" stroke-width=\"9.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M136 110Q138 92 151 90H169Q182 92 184 110L182 142Q160 148 138 142Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"56.0\" r=\"13.0\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M139 96L134 132M181 96L186 132\" stroke=\"#e3edf9\" stroke-width=\"8.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M130 80L100 66\" stroke=\"#ef6a5a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M190 80L220 66\" stroke=\"#ef6a5a\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M102.8 50L93 65.4H100L95.8 78L108.4 61.2H101.4Z\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M222.8 50L213 65.4H220L215.8 78L228.4 61.2H221.4Z\" fill=\"#e3a72f\" opacity=\"1\"/><text x=\"160\" y=\"192\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">tensió</text></svg>",
@@ -108,19 +108,19 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-13-treballar-amb-sensacions-intenses/\">Escolta el conte d'aquesta setmana: Treballant amb sensacions intenses</a>.",
-   "En el conte, escoltaràs que Laia proposa observar amb amabilitat el que resulta incòmode. A Hara, que sempre ho veia com un enemic, la idea no li agrada gens. Però decideix donar-li una oportunitat.",
+   "Al conte, escoltaràs que Laia proposa observar amb amabilitat el que resulta incòmode. A Hara, que sempre ho veia com un enemic, la idea no li agrada gens. Però decideix donar-li una oportunitat.",
    "Una nit es desperta amb tensió a les espatlles i al coll. En lloc de barallar-s'hi, <strong>respira suau i observa</strong> la sensació: una pressió, alguna cosa ardent que puja.",
-   "Es diu: \"Deixa que sigui com és\". A poc a poc, la sensació es fa menys sòlida i més canviant."
+   "Es diu: \"Deixa que sigui com és\". A poc a poc, la sensació es torna menys sòlida i més canviant."
   ],
   "diary_kicker": "Una frase del conte",
   "diary": "\"Deixa que sigui com és.\"",
-  "diary_cite": "El que Hara es diu per dins, amb la respiració suau, al conte de la setmana 13: Treballant amb sensacions intenses."
+  "diary_cite": "El que Hara es diu per dins, amb la respiració suau. De \"Les 40 setmanes de Hara\", setmana 13: Treballant amb sensacions intenses (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 13",
   "title": "Porta aquesta sessió a la pràctica",
   "paragraphs": [
-   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què comencem a explorar com oferir una presència suau a allò incòmode, podent tornar sempre a la teva àncora."
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què comencem a explorar com oferir una presència suau a allò incòmode, sempre podent tornar a la teva àncora."
   ],
   "button": "Conèixer el curs gratuït",
   "button_href": "/atencio-plena-grup-gener-2027/",

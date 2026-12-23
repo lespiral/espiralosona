@@ -20,7 +20,7 @@
   "kicker": "El punt de partida",
   "title": "Què t'ajuda a no bolcar quan la vida s'agita?",
   "paragraphs": [
-   "L'oceà de la vida no sempre és controlable: de vegades l'aigua és una bassa d'oli i d'altres es lleven tempestes ferotges.",
+   "L'oceà de la vida no sempre és controlable: de vegades l'aigua és una bassa d'oli i d'altres s'aixequen tempestes ferotges.",
    "Avui entrenem l'equanimitat: afrontar totes les experiències amb una ment equilibrada."
   ],
   "vs": [
@@ -49,14 +49,14 @@
   ]
  },
  "share": {
-  "title": "Coneixes algú que es belluga molt amb els alts i baixos?",
+  "title": "Coneixes algú que es mou molt amb els alts i baixos?",
   "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
   "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: equanimitat. Crec que et pot anar bé. "
  },
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v14M7.500 11h9M4.500 15c0 3 3 6 7.500 6s7.500-3 7.500-6\"/></svg>",
@@ -71,12 +71,12 @@
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
     "title": "La saviesa del que és passatger",
-    "text": "Ser equànime es basa a reconèixer que tot sorgeix i passa (persones, emocions, problemes). Acceptar-ho porta pau."
+    "text": "Ser equànime es basa en reconèixer que tot sorgeix i passa (persones, emocions, problemes). Acceptar-ho porta pau."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
     "title": "Irradiar pau",
-    "text": "Quan el teu cor se serena i s'equilibra, et converteixes en un far de tranquil·litat per a tu i per al món."
+    "text": "Quan el teu cor s'asserena i s'equilibra, et converteixes en un far de tranquil·litat per a tu i per al món."
    }
   ]
  },
@@ -87,7 +87,7 @@
   "steps": [
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un veler sobre un mar agitat amb onades altes.\"><defs><linearGradient id=\"g281\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g281)\"/><path d=\"M0 140q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0q18 -6 36 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.55\"/><path d=\"M0 158q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0V200H0Z\" fill=\"#94bce8\" opacity=\"0.35\"/><path d=\"M0 176q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.5\"/><path d=\"M130 126H190L180 140H140Z\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M160 126L160 88\" stroke=\"#94bce8\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M163 90L186 120H163Z\" fill=\"#fff\" opacity=\"1\"/><path d=\"M0 128q30 -10 60 0q30 -10 60 0q30 -10 60 0q30 -10 60 0q30 -10 60 0q30 -10 60 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.45\"/></svg>",
-    "title": "El mar no sempre està en calma",
+    "title": "El mar no sempre és mans",
     "text": "De vegades és una bassa d'oli i de vegades hi ha tempestes. <strong>L'equanimitat no consisteix a aturar la tempesta</strong> ni a tancar els ulls."
    },
    {
@@ -108,19 +108,19 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-28-equanimitat/\">Escolta el conte d'aquesta setmana: Equanimitat</a>.",
-   "En el conte, escoltaràs que Laia aclareix que l'equanimitat no és indiferència, sinó un equilibri interior que es manté ferm malgrat els alts i baixos. Per a una persona tan intensa com Hara, la idea és nova.",
+   "Al conte, escoltaràs que Laia aclareix que l'equanimitat no és indiferència, sinó un equilibri interior que es manté ferm malgrat els alts i baixos. Per a una persona tan intensa com Hara, la idea és nova.",
    "Laia proposa observar els sentiments com onades que pugen i baixen, anomenant-los (\"ira\", \"tristesa\") sense identificar-s'hi. <strong>Hara ho prova</strong> primer en coses petites.",
-   "Quan la seva germana Amèlia, desbordada per una mudança, li demana ajuda, en lloc de saltar a organitzar-ho tot, es queda al seu costat amb calma."
+   "Quan la seva germana Amèlia, desbordada per una mudança, li demana ajuda, en lloc de llançar-se a organitzar-ho tot, es queda al seu costat amb calma."
   ],
   "diary_kicker": "Una frase del conte",
-  "diary": "\"No sé com t'ho fas per estar tan tranquil·la aquests dies.\"",
-  "diary_cite": "Li diu la seva germana a Hara, al conte de la setmana 28: Equanimitat."
+  "diary": "\"No sé com ho fas per estar tan tranquil·la aquests dies.\"",
+  "diary_cite": "El que diu la seva germana a Hara. De \"Les 40 setmanes de Hara\", setmana 28: Equanimitat (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 28",
   "title": "Porta aquesta sessió a la pràctica",
   "paragraphs": [
-   "La sessió inclou un <strong>àudio de pràctica guiada</strong> per cultivar un cor serè i equilibrat, i desitjar pau i equilibri a nosaltres mateixos i als altres."
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> per conrear un cor serè i equilibrat, i desitjar pau i equilibri a nosaltres mateixos i als altres."
   ],
   "button": "Conèixer el curs gratuït",
   "button_href": "/atencio-plena-grup-gener-2027/",

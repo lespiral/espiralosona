@@ -21,7 +21,7 @@
   "title": "Per què alguns pensaments es queden enganxats?",
   "paragraphs": [
    "Com hauràs notat en practicar, no tots els pensaments són iguals. Alguns són lleugers: apareixen i desapareixen amb facilitat.",
-   "D'altres s'enganxen, i per molt que intentis deixar-los anar, tornen. Avui aprenem què fer-ne."
+   "D'altres s'enganxen, i per molt que intentis deixar-los anar, tornen. Avui aprenem què fer-hi."
   ],
   "vs": [
    {
@@ -49,18 +49,18 @@
   ]
  },
  "share": {
-  "title": "Coneixes algú que no pot deixar de donar voltes a una cosa?",
+  "title": "Coneixes algú que no pot deixar de donar voltes a alguna cosa?",
   "text": "Reenvia aquesta pàgina per WhatsApp als teus grups o a aquella persona a qui creus que li pot anar bé.",
   "message": "Mira aquesta sessió del curs gratuït d'Atenció Plena de L'Espiral d'Osona: la vida sota els pensaments. Crec que et pot anar bé. "
  },
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
-    "title": "Pensaments enganxosos",
+    "title": "Pensaments enganxifosos",
     "text": "Aquells en què ens perdem més fàcilment (obsessions, ressentiments, estrès) s'adhereixen a la ment perquè tenen un sentiment fort a sota."
    },
    {
@@ -76,7 +76,7 @@
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
     "title": "Presència plena",
-    "text": "En notar el sentiment fort com un conjunt de sensacions corporals i oferir-li espai sense jutjar-lo, el bucle se solta."
+    "text": "En notar el sentiment fort com un conjunt de sensacions corporals i oferir-li espai sense jutjar-lo, el bucle s'afluixa."
    }
   ]
  },
@@ -97,24 +97,24 @@
    },
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona amb una mà sobre el ventre, amb una llum que baixa des del cap fins al cos.\"><defs><linearGradient id=\"g203\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g203)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M151 140V176M169 140V176\" stroke=\"#c6daf2\" stroke-width=\"9.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M136 110Q138 92 151 90H169Q182 92 184 110L182 142Q160 148 138 142Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"160\" cy=\"56.0\" r=\"13.0\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M140 96L136 130M180 96L166 112L161 104\" stroke=\"#e3edf9\" stroke-width=\"8.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M160 40L160 120\" stroke=\"#e3a72f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"3 6\" opacity=\"1\"/><path d=\"M160 100L160 124\" stroke=\"#e3a72f\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M156.2 117L160 124L163.8 117\" stroke=\"#e3a72f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/><circle cx=\"160\" cy=\"128\" r=\"20\" fill=\"#e3a72f\" opacity=\"0.4\"/><rect x=\"195.0\" y=\"45\" width=\"90\" height=\"30\" rx=\"15\" fill=\"#5aa9e6\" opacity=\"1\"/><text x=\"240\" y=\"64\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\">rumiació</text><path d=\"M224 78L190 100\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M193.8 93L190 100L198 99.4\" stroke=\"#94bce8\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></svg>",
-    "title": "Baixar per sota la superfície",
+    "title": "Baixar per sota de la superfície",
     "text": "Per despegar un pensament de velcro no serveix barallar-s'hi al cap. Cal <strong>baixar al cos</strong> i acompanyar amb amabilitat l'arrel emocional que el sosté."
    }
   ],
-  "note": "Si un pensament s'enganxa, posa-hi una etiqueta, baixa al cos i mira on el sents. Acompanya'l unes respiracions amb amabilitat."
+  "note": "Si un pensament se't queda enganxat, posa-li una etiqueta, baixa al cos i mira on el sents. Acompanya'l unes respiracions amb amabilitat."
  },
  "hara": {
   "kicker": "Un conte de Hara · Setmana 20",
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-20-la-vida-sota-els-pensaments/\">Escolta el conte d'aquesta setmana: La vida sota els pensaments</a>.",
-   "En el conte, escoltaràs que Hara aconsegueix reconèixer amb facilitat els seus pensaments repetits, però a vegades es queda atrapada en una rumiació. Laia li diu: \"Un pensament és només un pensament\".",
-   "Aquella tarda, organitzant una excursió per a turistes, nota que la ment se li embolica. <strong>Es pregunta</strong>: \"Això és real o és només un pensament?\".",
+   "Al conte, escoltaràs que Hara aconsegueix reconèixer amb facilitat els seus pensaments repetits, però de vegades es queda atrapada en una rumiació. Laia li diu: \"Un pensament és només un pensament\".",
+   "Aquella tarda, organitzant una excursió per a turistes, nota que la ment se li enreda. <strong>Es pregunta</strong>: \"Això és real o és només un pensament?\".",
    "Tanca els ulls, respira i porta l'atenció al cos: la calor de la llum de la tarda a la cara, el so del riu fluint suaument."
   ],
   "diary_kicker": "Una frase del conte",
   "diary": "\"Un moment. Això només és un pensament. No és la realitat.\"",
-  "diary_cite": "El que Hara es diu quan nota que s'embolica, al conte de la setmana 20: La vida sota els pensaments."
+  "diary_cite": "El que Hara es diu quan nota que s'enreda. De \"Les 40 setmanes de Hara\", setmana 20: La vida sota els pensaments (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 20",

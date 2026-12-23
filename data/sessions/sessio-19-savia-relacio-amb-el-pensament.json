@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 6h10M10 12h10M10 18h10M4 6h1v4M4 10h2M4 14.500a1.500 1.500 0 0 1 3 0c0 1-3 2-3 3.500h3\"/></svg>",
@@ -108,13 +108,13 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-19-savia-relacio-amb-el-pensament/\">Escolta el conte d'aquesta setmana: Sàvia relació amb els pensaments</a>.",
-   "En el conte, escoltaràs que Hara s'adona que, tot i que té molts pensaments, quasi tots es redueixen a una mateixa història de fons: \"no sóc suficient\".",
+   "Al conte, escoltaràs que Hara s'adona que, tot i que té molts pensaments, quasi tots es redueixen a una mateixa història de fons: \"no sóc suficient\".",
    "Laia li proposa <strong>posar un nom breu a aquest tema central</strong>, com \"preocupació per l'autoestima\" o \"por al fracàs\", i mirar des d'aquí amb curiositat.",
    "Una tarda, a la vora del riu, observa que la seva preocupació més persistent és la seva empresa de guies i, en lloc d'enganxar-s'hi, la veu amb uns altres ulls."
   ],
   "diary_kicker": "Una frase del conte",
   "diary": "\"Interessant. Però no és una emergència, és només un patró conegut.\"",
-  "diary_cite": "El que Hara es diu en reconèixer la història de fons, al conte de la setmana 19: Sàvia relació amb els pensaments."
+  "diary_cite": "El que Hara es diu en reconèixer la història de fons. De \"Les 40 setmanes de Hara\", setmana 19: Sàvia relació amb els pensaments (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 19",

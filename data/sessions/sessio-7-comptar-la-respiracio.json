@@ -14,14 +14,14 @@
  "h1_em": "barana de la ment",
  "lead": "Quan la ment està molt agitada, <strong>comptar d'un a cinc</strong> t'ajuda a mantenir l'atenció, com una barana en una escala estreta.",
  "chip": "Secció 1 · Els fonaments de la presència",
- "breath_words": "Compta · Nota · Torna a u",
+ "breath_words": "Compta · Nota · Torna a un",
  "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 6h10M10 12h10M10 18h10M4 6h1v4M4 10h2M4 14.500a1.500 1.500 0 0 1 3 0c0 1-3 2-3 3.500h3\"/></svg>",
  "start": {
   "kicker": "El punt de partida",
   "title": "Com respires quan estàs preocupat?",
   "paragraphs": [
-   "Segurament t'hauràs adonat que la teva respiració no sempre és igual. Quan estem preocupats sol ser curta i superficial; quan estem relaxats, es torna llarga i profunda.",
-   "La respiració és un mirall de les teves emocions. Observar aquests canvis és l'essència de l'Atenció Plena: ser present amb el que estem experimentant, sigui el que sigui."
+   "Segurament t'hauràs adonat que la teva respiració no és sempre igual. Quan estem preocupats sol ser curta i superficial; quan estem relaxats, es torna llarga i profunda.",
+   "La respiració és un mirall de les teves emocions. Observar aquests canvis és l'essència de l'Atenció Plena: ser present amb allò que estem experimentant, sigui el que sigui."
   ],
   "vs": [
    {
@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9c3-3 6 3 9 0s6-3 9 0M3 15c3-3 6 3 9 0s6-3 9 0\"/></svg>",
@@ -71,7 +71,7 @@
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
     "title": "Fermesa amable",
-    "text": "Distreure's i perdre el compte no és un fracàs, forma part del procés. L'entrenament consisteix a adonar-se'n i tornar a començar des d'u, amb paciència."
+    "text": "Distreure's i perdre el compte no és un fracàs, forma part del procés. L'entrenament consisteix a adonar-se'n i començar de nou des d'un, amb paciència."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
@@ -96,31 +96,31 @@
     "text": "Puges per una escala molt estreta i costeruda i, per no perdre l'equilibri, t'agafes a la barana. <strong>Comptar la respiració fa aquesta funció</strong>: dona a la ment una tasca senzilla perquè no es perdi tan fàcilment."
    },
    {
-    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Cinc cercles numerats de l'u al cinc. Sobre el tres hi ha un pensament que diu on anava. Una fletxa de color corall torna des d'allà al número u.\"><defs><linearGradient id=\"g73\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g73)\"/><path d=\"M59 86H81M119 86H141M179 86H201M239 86H261\" stroke=\"#94bce8\" stroke-width=\"2.400\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"86\" r=\"19\" fill=\"#e3edf9\"/><text x=\"40\" y=\"93\" font-size=\"20\" font-weight=\"600\" fill=\"#1b4683\" text-anchor=\"middle\" font-family=\"Inter,system-ui,sans-serif\">1</text><circle cx=\"100\" cy=\"86\" r=\"19\" fill=\"#e3edf9\"/><text x=\"100\" y=\"93\" font-size=\"20\" font-weight=\"600\" fill=\"#1b4683\" text-anchor=\"middle\" font-family=\"Inter,system-ui,sans-serif\">2</text><circle cx=\"160\" cy=\"86\" r=\"19\" fill=\"#e3edf9\"/><text x=\"160\" y=\"93\" font-size=\"20\" font-weight=\"600\" fill=\"#1b4683\" text-anchor=\"middle\" font-family=\"Inter,system-ui,sans-serif\">3</text><circle cx=\"220\" cy=\"86\" r=\"19\" fill=\"#e3edf9\"/><text x=\"220\" y=\"93\" font-size=\"20\" font-weight=\"600\" fill=\"#1b4683\" text-anchor=\"middle\" font-family=\"Inter,system-ui,sans-serif\">4</text><circle cx=\"280\" cy=\"86\" r=\"19\" fill=\"#e3edf9\"/><text x=\"280\" y=\"93\" font-size=\"20\" font-weight=\"600\" fill=\"#1b4683\" text-anchor=\"middle\" font-family=\"Inter,system-ui,sans-serif\">5</text><g fill=\"#5aa9e6\" opacity=\".9\"><circle cx=\"160\" cy=\"34\" r=\"12\"/><circle cx=\"172\" cy=\"38\" r=\"9\"/><circle cx=\"148\" cy=\"40\" r=\"7\"/></g><g font-family=\"Inter,system-ui,sans-serif\" font-size=\"11\" fill=\"#c6daf2\" text-anchor=\"middle\"><text x=\"160\" y=\"16\">on anava?</text></g><path d=\"M160 110C150 162 52 162 42 112\" fill=\"none\" stroke=\"#ef6a5a\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M34 122l8-12 10 10\" fill=\"none\" stroke=\"#ef6a5a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\"><text x=\"100\" y=\"180\">tornes a començar des d'1</text></g></svg>",
-    "title": "Si perds el compte, tornes a u",
-    "text": "No es tracta d'arribar a deu sense distreure's mai (és gairebé impossible!), sinó de <strong>notar quan hem perdut el compte</strong> i, amb fermesa i amabilitat, tornar a començar des d'u."
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Cinc cercles numerats de l'u al cinc. Sobre el tres hi ha un pensament que diu on anava. Una fletxa de color corall torna des d'allà al número u.\"><defs><linearGradient id=\"g73\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g73)\"/><path d=\"M59 86H81M119 86H141M179 86H201M239 86H261\" stroke=\"#94bce8\" stroke-width=\"2.400\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"86\" r=\"19\" fill=\"#e3edf9\"/><text x=\"40\" y=\"93\" font-size=\"20\" font-weight=\"600\" fill=\"#1b4683\" text-anchor=\"middle\" font-family=\"Inter,system-ui,sans-serif\">1</text><circle cx=\"100\" cy=\"86\" r=\"19\" fill=\"#e3edf9\"/><text x=\"100\" y=\"93\" font-size=\"20\" font-weight=\"600\" fill=\"#1b4683\" text-anchor=\"middle\" font-family=\"Inter,system-ui,sans-serif\">2</text><circle cx=\"160\" cy=\"86\" r=\"19\" fill=\"#e3edf9\"/><text x=\"160\" y=\"93\" font-size=\"20\" font-weight=\"600\" fill=\"#1b4683\" text-anchor=\"middle\" font-family=\"Inter,system-ui,sans-serif\">3</text><circle cx=\"220\" cy=\"86\" r=\"19\" fill=\"#e3edf9\"/><text x=\"220\" y=\"93\" font-size=\"20\" font-weight=\"600\" fill=\"#1b4683\" text-anchor=\"middle\" font-family=\"Inter,system-ui,sans-serif\">4</text><circle cx=\"280\" cy=\"86\" r=\"19\" fill=\"#e3edf9\"/><text x=\"280\" y=\"93\" font-size=\"20\" font-weight=\"600\" fill=\"#1b4683\" text-anchor=\"middle\" font-family=\"Inter,system-ui,sans-serif\">5</text><g fill=\"#5aa9e6\" opacity=\".9\"><circle cx=\"160\" cy=\"34\" r=\"12\"/><circle cx=\"172\" cy=\"38\" r=\"9\"/><circle cx=\"148\" cy=\"40\" r=\"7\"/></g><g font-family=\"Inter,system-ui,sans-serif\" font-size=\"11\" fill=\"#c6daf2\" text-anchor=\"middle\"><text x=\"160\" y=\"16\">on anava?</text></g><path d=\"M160 110C150 162 52 162 42 112\" fill=\"none\" stroke=\"#ef6a5a\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M34 122l8-12 10 10\" fill=\"none\" stroke=\"#ef6a5a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\"><text x=\"100\" y=\"180\">comences de nou des d'1</text></g></svg>",
+    "title": "Si perds el compte, tornes a un",
+    "text": "No es tracta d'arribar a deu sense distreure's mai (és quasi impossible!), sinó de <strong>notar quan hem perdut el compte</strong> i, amb fermesa i amabilitat, tornar a començar des d'un."
    }
   ],
-  "note": "En un moment d'aclaparament, compta per dins cinc respiracions completes, d'un a cinc. És la teva barana per tornar al present."
+  "note": "En un moment d'agobi, compta per dins cinc respiracions completes, d'una a cinc. És la teva barana per tornar al present."
  },
  "hara": {
   "kicker": "Un conte de Hara · Setmana 7",
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-7-comptar-la-respiracio/\">Escolta el conte d'aquesta setmana: La tècnica de comptar la respiració</a>.",
-   "En el conte, escoltaràs que a Hara li resulta més difícil del que esperava: perd el compte de seguida. Però Laia li recorda que n'hi ha prou de tornar a començar, sense jutjar-se.",
-   "Un dia rep una trucada inesperada d'algú del seu passat i la ment se li dispara amb mil preguntes. En lloc de contestar de pressa i corrents, <strong>fa cinc respiracions</strong>: inspirar, \"u\"; expirar, \"u\".",
+   "Al conte, escoltaràs que a Hara li resulta més difícil del que esperava: perd el compte de seguida. Però Laia li recorda que n'hi ha prou amb tornar a començar, sense jutjar-se.",
+   "Un dia rep una trucada inesperada d'algú del seu passat i la ment se li dispara amb mil preguntes. En lloc de contestar a la carrera, <strong>fa cinc respiracions</strong>: inspirar, \"un\"; espirar, \"un\".",
    "Després respon amb calma. I aquella setmana també compta respiracions a la cua del supermercat i quan els seus pares li fan una pregunta incòmoda, que ara afronta amb un somriure tranquil."
   ],
   "diary_kicker": "Una frase del conte",
-  "diary": "\"Només intento estar més present amb el que dic. Escoltar millor i dir menys, però que valgui la pena.\"",
-  "diary_cite": "El que Hara respon a Miquel, que la veu \"molt tranquil·la\", al conte de la setmana 7: La tècnica de comptar la respiració."
+  "diary": "\"Només intento estar present.\"",
+  "diary_cite": "El que Hara respon a Miquel, que la veu \"molt tranquil·la\". De \"Les 40 setmanes de Hara\", setmana 7: La tècnica de comptar la respiració (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 7",
   "title": "Porta aquesta sessió a la pràctica",
   "paragraphs": [
-   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què comptem les respiracions d'un a cinc i, quan perdem el compte, comencem de nou des d'u."
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què comptem les respiracions d'una a cinc i, quan perdem el compte, tornem a començar des d'una."
   ],
   "button": "Conèixer el curs gratuït",
   "button_href": "/atencio-plena-grup-gener-2027/",

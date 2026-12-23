@@ -12,7 +12,7 @@
  "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 5",
  "h1": "Atenció a la respiració com a",
  "h1_em": "àncora de la ment",
- "lead": "La respiració sempre és amb tu: és <strong>l'àncora</strong> a la qual pots tornar cada vegada que la ment s'agita.",
+ "lead": "La respiració és sempre amb tu: és <strong>l'àncora</strong> a la qual pots tornar cada vegada que la ment s'agita.",
  "chip": "Secció 1 · Els fonaments de la presència",
  "breath_words": "Àncora · Respira · Torna",
  "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v14M7.500 11h9M4.500 15c0 3 3 6 7.500 6s7.500-3 7.500-6\"/></svg>",
@@ -20,7 +20,7 @@
   "kicker": "El punt de partida",
   "title": "Què et sosté quan la ment s'agita?",
   "paragraphs": [
-   "Després de cultivar la presència, la relaxació del cos, el despertar dels sentits i l'amabilitat cap a nosaltres mateixos, avui ens centrem en la pràctica més universal de l'Atenció Plena: la consciència de la respiració.",
+   "Després de conrear la presència, la relaxació del cos, el desvetllament dels sentits i l'amabilitat cap a nosaltres mateixos, avui ens centrem en la pràctica més universal de l'Atenció Plena: la consciència de la respiració.",
    "La respiració és un pont entre el cos i la ment, i la tenim sempre disponible, anem on anem."
   ],
   "vs": [
@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v14M7.500 11h9M4.500 15c0 3 3 6 7.500 6s7.500-3 7.500-6\"/></svg>",
@@ -66,7 +66,7 @@
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 12a9 9 0 1 0 3-6.7L3 8\"/><path d=\"M3 3v5h5\"/></svg>",
     "title": "L'art de tornar a començar",
-    "text": "Distreure's no és fracassar. La pràctica consisteix a adonar-te que l'atenció se n'ha anat i tornar-la a portar, amb suavitat, a la respiració."
+    "text": "Distreure's no és fracassar. La pràctica consisteix a adonar-te que l'atenció se n'ha anat i tornar a portar-la, amb suavitat, a la respiració."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
@@ -76,7 +76,7 @@
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 5 6v6c0 4.500 3 7.500 7 9 4-1.500 7-4.500 7-9V6z\"/></svg>",
     "title": "Una àncora a la teva mida",
-    "text": "Si la respiració t'incomoda, tens llibertat per triar una altra àncora que et doni més estabilitat i seguretat."
+    "text": "Si la respiració et resulta incòmoda, tens llibertat per triar una altra àncora que et doni més estabilitat i seguretat."
    }
   ]
  },
@@ -88,7 +88,7 @@
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un vaixell de vela flota tranquil sobre un mar en calma, amb el sol al fons.\"><defs><linearGradient id=\"g51\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g51)\"/><circle cx=\"262\" cy=\"46\" r=\"18\" fill=\"#e3edf9\" opacity=\".9\"/><g transform=\"translate(150 112) rotate(0) scale(1.0)\"><path d=\"M-40 0H40L30 18H-30Z\" fill=\"#e3edf9\"/><path d=\"M0 -4V-56\" stroke=\"#c6daf2\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M3 -54 30 -10H3Z\" fill=\"#5aa9e6\"/><path d=\"M-3 -42-26 -10H-3Z\" fill=\"#94bce8\"/></g><path d=\"M0 122 q20 -4 40 0 q20 -4 40 0 q20 -4 40 0 q20 -4 40 0 q20 -4 40 0 q20 -4 40 0 q20 -4 40 0 q20 -4 40 0 V200 H0Z\" fill=\"#2a6fbf\" opacity=\"0.9\"/><path d=\"M0 146 q20 -5 40 0 q20 -5 40 0 q20 -5 40 0 q20 -5 40 0 q20 -5 40 0 q20 -5 40 0 q20 -5 40 0 q20 -5 40 0 V200 H0Z\" fill=\"#1f5aa6\" opacity=\"0.95\"/><path d=\"M0 170H320V200H0Z\" fill=\"#173a6b\"/></svg>",
     "title": "Amb el mar en calma",
-    "text": "Quan l'aigua és tranquil·la, <strong>el vaixell flota sense problemes</strong>."
+    "text": "Quan l'aigua està tranquil·la, <strong>el vaixell flota sense problemes</strong>."
    },
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una tempesta amb núvols, pluja i un llamp. El vaixell es decanta amb les onades i s'acosta a unes roques.\"><defs><linearGradient id=\"g52\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g52)\"/><g fill=\"#32507a\"><ellipse cx=\"80\" cy=\"30\" rx=\"56\" ry=\"20\"/><ellipse cx=\"170\" cy=\"22\" rx=\"62\" ry=\"22\"/><ellipse cx=\"262\" cy=\"34\" rx=\"54\" ry=\"18\"/></g><g stroke=\"#94bce8\" stroke-width=\"1.600\" stroke-linecap=\"round\" opacity=\".6\"><path d=\"M60 56l-6 14M96 60l-6 14M150 52l-6 14M200 58l-6 14M250 56l-6 14M286 60l-6 14\"/></g><path d=\"M110 48l-12 22h10l-8 20\" stroke=\"#e3a72f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M248 130 270 96 290 120 304 100 320 126V160H248Z\" fill=\"#0c2142\"/><g transform=\"translate(176 110) rotate(-14) scale(1.0)\"><path d=\"M-40 0H40L30 18H-30Z\" fill=\"#e3edf9\"/><path d=\"M0 -4V-56\" stroke=\"#c6daf2\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M3 -54 30 -10H3Z\" fill=\"#5aa9e6\"/><path d=\"M-3 -42-26 -10H-3Z\" fill=\"#94bce8\"/></g><path d=\"M0 120 q20 -14 40 0 q20 -14 40 0 q20 -14 40 0 q20 -14 40 0 q20 -14 40 0 q20 -14 40 0 q20 -14 40 0 q20 -14 40 0 V200 H0Z\" fill=\"#2a6fbf\" opacity=\"0.95\"/><path d=\"M0 146 q20 -16 40 0 q20 -16 40 0 q20 -16 40 0 q20 -16 40 0 q20 -16 40 0 q20 -16 40 0 q20 -16 40 0 q20 -16 40 0 V200 H0Z\" fill=\"#1f5aa6\" opacity=\"0.95\"/><path d=\"M0 176H320V200H0Z\" fill=\"#173a6b\"/></svg>",
@@ -97,7 +97,7 @@
    },
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"El vaixell, ferm enmig de les onades, subjectat per una cadena i una àncora al fons. Una etiqueta assenyala que l'àncora és la teva respiració.\"><defs><linearGradient id=\"g53\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g53)\"/><g fill=\"#32507a\" opacity=\".85\"><ellipse cx=\"80\" cy=\"26\" rx=\"52\" ry=\"16\"/><ellipse cx=\"250\" cy=\"28\" rx=\"54\" ry=\"16\"/></g><g transform=\"translate(160 84) rotate(-4) scale(1.0)\"><path d=\"M-40 0H40L30 18H-30Z\" fill=\"#e3edf9\"/><path d=\"M0 -4V-56\" stroke=\"#c6daf2\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M3 -54 30 -10H3Z\" fill=\"#5aa9e6\"/><path d=\"M-3 -42-26 -10H-3Z\" fill=\"#94bce8\"/></g><path d=\"M0 94 q20 -9 40 0 q20 -9 40 0 q20 -9 40 0 q20 -9 40 0 q20 -9 40 0 q20 -9 40 0 q20 -9 40 0 q20 -9 40 0 V200 H0Z\" fill=\"#2a6fbf\" opacity=\"0.8\"/><path d=\"M160 102V124\" stroke=\"#e3edf9\" stroke-width=\"3\" stroke-dasharray=\"1 5\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"128\" r=\"4\" fill=\"none\" stroke=\"#e3edf9\" stroke-width=\"3\"/><g stroke=\"#e3edf9\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M160 132v28M150 142h20M141 150c0 11 8 15 19 15s19-4 19-15\"/></g><path d=\"M0 176H320V200H0Z\" fill=\"#0c2142\"/><g font-family=\"Inter,system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\"><text x=\"252\" y=\"150\">la teva respiració</text></g><g stroke=\"#94bce8\" stroke-width=\"1.200\" opacity=\".8\"><path d=\"M204 146H190\"/></g><g fill=\"#ef6a5a\"><circle cx=\"190\" cy=\"146\" r=\"2.800\"/></g></svg>",
-    "title": "Llançar l'àncora",
+    "title": "Tirar l'àncora",
     "text": "No llancem l'àncora per aturar la tempesta (no podem aturar els pensaments a la força), sinó per <strong>no deixar-nos arrossegar per ella</strong>. La respiració és la nostra àncora més natural."
    }
   ],
@@ -108,19 +108,19 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-5-atencio-a-la-respiracio/\">Escolta el conte d'aquesta setmana: La consciència de la respiració</a>.",
-   "En el conte, escoltaràs que a Hara li sembla avorrit observar la respiració durant una estona llarga. En la meditació se li va la ment a una excursió pendent, al sopar, a les factures... i torna, una vegada i una altra.",
-   "Un matí, la seva mare la truca alterada perquè un transportista ha arribat tard. Hara sent l'impuls de justificar-se i arreglar-ho tot a l'instant, però abans <strong>fa una pausa i respira</strong>.",
-   "La conversa no escala. I, amb cada tornada a la respiració, Hara nota una fina capa de calma sobre les seves reaccions impulsives."
+   "Al conte, escoltaràs que a Hara li sembla avorrit observar la respiració durant una estona llarga. A la meditació se li'n va la ment a una excursió pendent, al sopar, a les factures... i torna, una vegada i una altra.",
+   "Un matí, la seva mare la crida alterada perquè un transportista ha arribat tard. Hara sent l'impuls de justificar-se i arreglar-ho tot a l'instant, però abans <strong>fa una pausa i respira</strong>.",
+   "La conversa no escala. I, a cada tornada a la respiració, Hara nota una fina capa de calma sobre les seves reaccions impulsives."
   ],
   "diary_kicker": "Una frase del conte",
-  "diary": "\"És només una respiració, només una, però pot ser la diferència entre reaccionar o respondre.\"",
-  "diary_cite": "El que Hara es diu abans de contestar la seva mare, al conte de la setmana 5: La consciència de la respiració."
+  "diary": "\"És només una respiració, però pot ser la diferència entre reaccionar i respondre.\"",
+  "diary_cite": "El que Hara es diu abans de contestar la seva mare. De \"Les 40 setmanes de Hara\", setmana 5: La consciència de la respiració (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 5",
   "title": "Porta aquesta sessió a la pràctica",
   "paragraphs": [
-   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què descansem l'atenció en la respiració (o en la teva àncora alternativa) i aprenem l'art de tornar a començar, una vegada rere l'altra, amb amabilitat."
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què descansem l'atenció a la respiració (o a la teva àncora alternativa) i aprenem l'art de tornar a començar, una vegada rere una altra, amb amabilitat."
   ],
   "button": "Conèixer el curs gratuït",
   "button_href": "/atencio-plena-grup-gener-2027/",

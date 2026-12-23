@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
@@ -71,11 +71,11 @@
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 0 1 12 0c0 3-3 4-3 7a3 3 0 0 1-6 0\"/><path d=\"M9.500 9a2.500 2.500 0 0 1 5 0\"/></svg>",
     "title": "Reconèixer i respondre",
-    "text": "La compassió basada en Atenció Plena té dos passos: primer, adonar-nos amb claredat del dolor aliè sense apartar-nos; després, respondre amb ganes d'ajudar."
+    "text": "La compassió basada en Atenció Plena té dos passos: primer, adonar-nos amb claredat del dolor aliè sense apartar-nos-en; després, respondre amb ganes d'ajudar."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9c3-3 6 3 9 0s6-3 9 0M3 15c3-3 6 3 9 0s6-3 9 0\"/></svg>",
-    "title": "Un sofriment universal",
+    "title": "Un patiment universal",
     "text": "Quan respires amb el dolor d'una persona concreta que se sent sola o que fracassa, el teu cor s'obre a una experiència comuna a tots."
    }
   ]
@@ -108,13 +108,13 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-30-empatia-i-compassio/\">Escolta el conte d'aquesta setmana: Empatia i compassió</a>.",
-   "En el conte, escoltaràs que Laia proposa pensar en algú que hagi patit recentment i visualitzar-ne la situació amb detall. Hara pensa en la seva germana Amèlia plorant sola a casa.",
+   "Al conte, escoltaràs que Laia proposa pensar en algú que hagi sofert recentment i visualitzar la seva situació amb detall. Hara pensa en la seva germana Amèlia plorant sola a casa.",
    "Sent inquietud: la seva reacció natural és distreure's o canviar de pensament. I s'adona que, per la seva naturalesa optimista, sempre ha evitat quedar-se en el dolor dels altres, <strong>oferint solucions ràpides</strong> o distraient-los amb la seva energia.",
-   "Aquella setmana va a veure Amèlia a casa seva i, en lloc d'animar-la, es queda al seu costat."
+   "Aquella setmana va a veure l'Amèlia a casa seva i, en lloc d'animar-la, es queda al seu costat."
   ],
   "diary_kicker": "Una frase del conte",
-  "diary": "\"És molt dur, ho sé. Però estàs fent tot el que pots, i això és molt. Estic aquí amb tu.\"",
-  "diary_cite": "El que Hara diu a la seva germana Amèlia, al conte de la setmana 30: Empatia i compassió."
+  "diary": "\"És molt dur, ho sé. Però estàs fent tot el que pots, i això és molt. Sóc aquí amb tu.\"",
+  "diary_cite": "El que Hara diu a la seva germana Amèlia. De \"Les 40 setmanes de Hara\", setmana 30: Empatia i compassió (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 30",

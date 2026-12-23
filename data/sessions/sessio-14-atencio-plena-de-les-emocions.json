@@ -20,7 +20,7 @@
   "kicker": "El punt de partida",
   "title": "Com estàs, per dins?",
   "paragraphs": [
-   "Fins ara hem parlat de sensacions físiques. Al costat d'aquestes hi ha tota una gamma d'emocions que també vivim al cos, al cor i a la ment: pena, ràbia, amor, por, alegria, confiança.",
+   "Fins ara hem parlat de sensacions físiques. Al costat d'elles hi ha tota una gamma d'emocions que també vivim al cos, al cor i a la ment: pena, ràbia, amor, por, alegria, confiança.",
    "Avui hi posem la lupa, perquè l'emoció que portem de fons influeix en com responem i com interpretem la realitat."
   ],
   "vs": [
@@ -56,12 +56,12 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
     "title": "El filtre de la realitat",
-    "text": "No reaccionem només al que passa, sinó a com ens fa sentir segons l'emoció que portem de fons en aquell moment."
+    "text": "No reaccionem només a allò que passa, sinó a com ens fa sentir segons l'emoció que portem de fons en aquell moment."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
@@ -93,7 +93,7 @@
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una persona amb un sol i un somriure, a qui el comentari li rellisca, i al seu costat una persona amb un núvol fosc.\"><defs><linearGradient id=\"g142\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g142)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><circle cx=\"70\" cy=\"40\" r=\"14\" fill=\"#e3a72f\" opacity=\"1\"/><path d=\"M89 40L95 40\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M83.4 53.4L87.7 57.7\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M70 59L70 65\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M56.6 53.4L52.3 57.7\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M51 40L45 40\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M56.6 26.6L52.3 22.3\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M70 21L70 15\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M83.4 26.6L87.7 22.3\" stroke=\"#e3a72f\" stroke-width=\"2.5\" stroke-linecap=\"round\" opacity=\"1\"/><path d=\"M62.4 145.4V176M77.7 145.4V176\" stroke=\"#c6daf2\" stroke-width=\"7.6499999999999995\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M49.6 119.9Q51.3 104.6 62.4 102.9H77.7Q88.7 104.6 90.4 119.9L88.7 147.1Q70 152.2 51.3 147.1Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"70\" cy=\"74.0\" r=\"11.049999999999999\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M52.2 108L47.9 138.6M87.8 108L92.1 138.6\" stroke=\"#e3edf9\" stroke-width=\"6.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M58.8 88Q70 99.2 81.2 88\" stroke=\"#5aa9e6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><g fill=\"#5d7ea8\" opacity=\"0.9\"><circle cx=\"250\" cy=\"44\" r=\"17.6\"/><circle cx=\"269.8\" cy=\"48.4\" r=\"14.3\"/><circle cx=\"230.2\" cy=\"49.5\" r=\"13.2\"/><rect x=\"221.4\" y=\"49.5\" width=\"57.2\" height=\"13.2\" rx=\"6.6\"/></g><path d=\"M242.3 145.4V176M257.6 145.4V176\" stroke=\"#c6daf2\" stroke-width=\"7.6499999999999995\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M229.6 119.9Q231.3 104.6 242.3 102.9H257.6Q268.7 104.6 270.4 119.9L268.7 147.1Q250 152.2 231.3 147.1Z\" fill=\"#c6daf2\" opacity=\"1\"/><circle cx=\"250\" cy=\"74.0\" r=\"11.049999999999999\" fill=\"#c6daf2\" opacity=\"1\"/><path d=\"M232.2 108L227.9 138.6M267.9 108L272.1 138.6\" stroke=\"#c6daf2\" stroke-width=\"6.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M236 74q-3 6 0 9q3 -3 0 -9z\" fill=\"#94bce8\" opacity=\".85\"/><path d=\"M250 80q-3 6 0 9q3 -3 0 -9z\" fill=\"#94bce8\" opacity=\".85\"/><path d=\"M264 74q-3 6 0 9q3 -3 0 -9z\" fill=\"#94bce8\" opacity=\".85\"/></svg>",
     "title": "Un dia feliç",
-    "text": "Si aquell dia et sents feliç o enamorat, <strong>les paraules et rellisquen</strong> i no passa res."
+    "text": "Si aquell dia et sents feliç o enamorat, <strong>les paraules et llisquen</strong> i no passa res."
    },
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un riu que flueix amb una persona asseguda a la vora, observant-lo.\"><defs><linearGradient id=\"g143\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g143)\"/><path d=\"M0 120q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0q21 -7 42 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.5\"/><path d=\"M0 144q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0q24 -8 48 0V200H0Z\" fill=\"#94bce8\" opacity=\"0.35\"/><path d=\"M0 166q27 -9 54 0q27 -9 54 0q27 -9 54 0q27 -9 54 0q27 -9 54 0q27 -9 54 0V200H0Z\" fill=\"#5aa9e6\" opacity=\"0.5\"/><path d=\"M55.8 104.6H78.2V120\" stroke=\"#c6daf2\" stroke-width=\"6.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"1\"/><path d=\"M46 75.2Q47.4 65.4 57.2 64H67Q75.4 65.4 75.4 75.2L74 104.6H47.4Z\" fill=\"#e3edf9\" opacity=\"1\"/><circle cx=\"60\" cy=\"41.60000000000001\" r=\"9.1\" fill=\"#e3edf9\" opacity=\"1\"/><path d=\"M120 100Q160 90 200 104T280 100\" stroke=\"#c6daf2\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.8\"/><text x=\"200\" y=\"84\" font-family=\"Inter,system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#c6daf2\" text-anchor=\"middle\">no aturis el riu</text></svg>",
@@ -108,13 +108,13 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-14-atencio-plena-de-les-emocions/\">Escolta el conte d'aquesta setmana: L'Atenció Plena de les emocions</a>.",
-   "En el conte, escoltaràs que Laia compara les emocions amb onades que pugen i baixen: si ens hi resistim, ens poden arrossegar; si les observem sense jutjar-les, podem deixar que passin.",
+   "Al conte, escoltaràs que Laia compara les emocions amb onades que pugen i baixen: si hi ofereixem resistència, ens poden arrossegar; si les observem sense jutjar-les, podem deixar que passin.",
    "Hara s'adona que tota la vida ha fet el contrari: quan una emoció fa massa mal, <strong>omple l'agenda</strong> d'activitats i projectes nous.",
-   "Aquella setmana, després d'una discussió inesperada amb la seva germana Amèlia, prova una altra cosa: es queda amb el que sent, sense sortir corrents."
+   "Aquella setmana, després d'una discussió inesperada amb la seva germana Amèlia, prova una altra cosa: es queda amb el que sent, sense sortir corrent."
   ],
   "diary_kicker": "Una frase del conte",
-  "diary": "\"Quan sento que una cosa pot ser massa profunda, tinc la tendència a fugir.\"",
-  "diary_cite": "El que Hara confessa a Amèlia mentre passegen pel bosc, al conte de la setmana 14: L'Atenció Plena de les emocions."
+  "diary": "\"Quan sento que alguna cosa pot ser massa profunda, tendeixo a fugir.\"",
+  "diary_cite": "El que Hara confessa a l'Amèlia mentre passegen pel bosc. De \"Les 40 setmanes de Hara\", setmana 14: L'Atenció Plena de les emocions (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 14",

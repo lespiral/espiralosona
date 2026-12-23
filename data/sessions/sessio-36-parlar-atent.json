@@ -21,7 +21,7 @@
   "title": "Des d'on parles?",
   "paragraphs": [
    "Després d'escoltar, toca mirar l'altra meitat de la comunicació: com parlem nosaltres.",
-   "Avui practiquem prestar atenció al que diem i a des d'on ho diem."
+   "Avui practiquem prestar atenció a allò que diem i a des d'on ho diem."
   ],
   "vs": [
    {
@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9c3-3 6 3 9 0s6-3 9 0M3 15c3-3 6 3 9 0s6-3 9 0\"/></svg>",
@@ -65,7 +65,7 @@
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
-    "title": "La motivació amagada",
+    "title": "La motivació oculta",
     "text": "Quan parlem sense atenció, la comunicació es deforma pels nostres temors inconscients, la necessitat de controlar o de tenir raó."
    },
    {
@@ -108,13 +108,13 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-36-parlar-atent/\">Escolta el conte d'aquesta setmana: Parlar conscient</a>.",
-   "En el conte, escoltaràs que Hara, sempre comunicativa i espontània, i de vegades massa ràpida en les respostes, comença a reflexionar sobre el seu propi discurs.",
-   "Aquella setmana, la seva mare es mostra preocupada per la manca d'estabilitat de Hara. El primer impuls de Hara és defensar-se i enumerar els seus assoliments, però <strong>recorda el que Laia va proposar i s'atura un moment</strong>: cal dir tot això? Ajudarà realment?",
+   "Al conte, escoltaràs que Hara, sempre comunicativa i espontània, i de vegades massa ràpida en les seves respostes, comença a reflexionar sobre el seu propi discurs.",
+   "Aquella setmana, la seva mare es mostra preocupada per la falta d'estabilitat de Hara. El primer impuls de Hara és defensar-se i enumerar els seus èxits, però <strong>recorda el que Laia va proposar i s'atura un moment</strong>: cal dir tot això? Ajudarà de debò?",
    "S'adona que podria ser només un intent d'afirmar el seu ego."
   ],
   "diary_kicker": "Una frase del conte",
   "diary": "\"Si una resposta no passa per aquests filtres, potser no cal dir-la.\"",
-  "diary_cite": "El que Laia proposa al grup, al conte de la setmana 36: Parlar conscient."
+  "diary_cite": "El que Laia proposa al grup. De \"Les 40 setmanes de Hara\", setmana 36: Parlar conscient (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 36",

@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
@@ -108,13 +108,13 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-32-veient-la-bondat/\">Escolta el conte d'aquesta setmana: Veient la bondat</a>.",
-   "En el conte, escoltaràs que Laia proposa canviar la mirada: \"Ens hem acostumat a veure els defectes en nosaltres i en els altres. I si decidíssim fixar-nos en allò bo?\". Hara reconeix que la seva ment sempre va de pressa, fixant-se en el que falta.",
+   "Al conte, escoltaràs que Laia proposa canviar la mirada: \"Ens hem acostumat a veure els defectes en nosaltres i en els altres. I si decidíssim fixar-nos en allò bo?\". Hara reconeix que la seva ment sempre va de pressa, fixant-se en el que falta.",
    "Laia els demana començar per ells mateixos, reconeixent les seves pròpies qualitats. Hara nota una resistència al principi. Durant la setmana es proposa <strong>veure la bondat en les petites coses</strong>: el somriure del forner en oferir-li pa acabat de fer.",
    "Amb la seva germana Amèlia, s'atreveix a dir-li el que veu en ella."
   ],
   "diary_kicker": "Una frase del conte",
   "diary": "\"Ets molt valenta per prendre decisions que et fan feliç.\"",
-  "diary_cite": "El que Hara diu a Amèlia, amb sinceritat, al conte de la setmana 32: Veient la bondat."
+  "diary_cite": "El que Hara diu a Amèlia, amb sinceritat. De \"Les 40 setmanes de Hara\", setmana 32: Veient la bondat (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 32",

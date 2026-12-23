@@ -21,7 +21,7 @@
   "title": "Com et parles quan alguna cosa no surt com esperaves?",
   "paragraphs": [
    "És molt probable que la ment t'hagi xiuxiuejat coses com: \"Com puc fer-ho bé?\" o \"Em distrec tota l'estona, no dec ser bo meditant\". Si és així, la teva ment funciona amb total normalitat.",
-   "Sovint ens jutgem amb duresa i sentim que ens falta alguna cosa. Si portem aquesta veu crítica a la meditació, l'Atenció Plena pot convertir-se en un lloc més on sentir que fracassem."
+   "Solem jutjar-nos amb duresa i sentir que ens falta alguna cosa. Si portem aquesta veu crítica a la meditació, l'Atenció Plena pot convertir-se en un lloc més on sentir que fracassem."
   ],
   "vs": [
    {
@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
@@ -83,12 +83,12 @@
  "metaphor": {
   "kicker": "La metàfora d'avui",
   "title": "El nen que aprèn a caminar",
-  "intro": "Imagina un nen petit que està aprenent a fer els primers passos.",
+  "intro": "Imagina un nen petit que està aprenent a fer els seus primers passos.",
   "steps": [
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un nen petit que aprèn a caminar perd l'equilibri després de dos passos i es decanta cap a un costat. Unes ratlles de color corall marquen l'entrebanc.\"><defs><linearGradient id=\"g41\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g41)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><g fill=\"#0c2142\" stroke=\"#94bce8\" stroke-width=\"1\" opacity=\".5\"><ellipse cx=\"60\" cy=\"184\" rx=\"9\" ry=\"3.500\"/><ellipse cx=\"86\" cy=\"188\" rx=\"9\" ry=\"3.500\"/></g><g transform=\"rotate(-34 176 176)\"><path d=\"M170 146V176M182 146V176\" stroke=\"#c6daf2\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"164\" y=\"114\" width=\"24\" height=\"38\" rx=\"9\" fill=\"#e3edf9\"/><circle cx=\"176\" cy=\"102\" r=\"11\" fill=\"#e3edf9\"/><path d=\"M166 122 154 100M186 122 198 100\" stroke=\"#e3edf9\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g stroke=\"#ef6a5a\" stroke-width=\"2.600\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M120 106l-14-8M118 128l-16 0M126 84l-8-12\"/></g></svg>",
     "title": "Dos passos i a terra",
-    "text": "Fa dos passos tentinejant i <strong>cau assegut</strong>. És la manera natural d'aprendre alguna cosa nova."
+    "text": "Fa dos passos trontollant i <strong>cau de cul.</strong> És la manera natural d'aprendre una cosa nova."
    },
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un adult somrient s'acosta al nen i li allarga la mà per ajudar-lo a aixecar-se. Un cor de color corall flota entre tots dos.\"><defs><linearGradient id=\"g42\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g42)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M96 150V186M114 150V186\" stroke=\"#c6daf2\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M82 104Q84 86 100 84H112Q128 86 130 104L128 152Q106 160 84 152Z\" fill=\"#e3edf9\"/><circle cx=\"106\" cy=\"68\" r=\"15\" fill=\"#e3edf9\"/><path d=\"M99 72q7 7 14 0\" stroke=\"#1b4683\" stroke-width=\"2.200\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M124 104 196 132\" stroke=\"#e3edf9\" stroke-width=\"9\" stroke-linecap=\"round\"/><g transform=\"rotate(0 228 176)\"><path d=\"M222 146V176M234 146V176\" stroke=\"#c6daf2\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"216\" y=\"114\" width=\"24\" height=\"38\" rx=\"9\" fill=\"#e3edf9\"/><circle cx=\"228\" cy=\"102\" r=\"11\" fill=\"#e3edf9\"/><path d=\"M218 122 206 100M238 122 250 100\" stroke=\"#e3edf9\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><path d=\"M164 70c-6-9-18-3-14 6 3 6 14 12 14 12s11-6 14-12c4-9-8-15-14-6z\" fill=\"#ef6a5a\"/></svg>",
@@ -98,7 +98,7 @@
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una cara amb un somriure suau als ulls i als llavis, i un cor de color corall a sota. Unes etiquetes assenyalen ulls, llavis i cor.\"><defs><linearGradient id=\"g43\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g43)\"/><circle cx=\"160\" cy=\"88\" r=\"44\" fill=\"#e3edf9\"/><path d=\"M138 84q8-9 16 0M166 84q8-9 16 0\" stroke=\"#1b4683\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M141 104q19 17 38 0\" stroke=\"#1b4683\" stroke-width=\"3.200\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M160 168c-9-13-27-4-21 9 4 8 21 16 21 16s17-8 21-16c6-13-12-22-21-9z\" fill=\"#ef6a5a\"/><path d=\"M160 132v22\" stroke=\"#e3edf9\" stroke-width=\"2\" stroke-dasharray=\"2 4\" stroke-linecap=\"round\"/><g stroke=\"#94bce8\" stroke-width=\"1.200\" opacity=\".85\"><path d=\"M110 70H136M205 70H230M110 106H146\"/></g><g fill=\"#ef6a5a\"><circle cx=\"136\" cy=\"70\" r=\"2.800\"/><circle cx=\"205\" cy=\"70\" r=\"2.800\"/><circle cx=\"146\" cy=\"106\" r=\"2.800\"/></g><g font-family=\"Inter,system-ui,sans-serif\" font-size=\"11.5\" fill=\"#c6daf2\"><text x=\"66\" y=\"68\">ulls</text><text x=\"234\" y=\"74\">ulls</text><text x=\"64\" y=\"110\">llavis</text><text x=\"196\" y=\"176\">cor</text></g></svg>",
     "title": "Un somriure per dins",
-    "text": "Però quan som nosaltres qui aprenem, sovint estem lluny de ser amables. Avui practiquem <strong>mirar la nostra vida interior amb l'escalfor d'un bon amic</strong>: un somriure als ulls, als llavis i al cor."
+    "text": "Però quan som nosaltres qui aprenem, solem estar lluny de ser amigables. Avui practiquem <strong>mirar la nostra vida interior amb l'escalfor d'un bon amic</strong>: un somriure als ulls, als llavis i al cor."
    }
   ],
   "note": "Sempre que te'n recordis, i sobretot si et notes tens o jutjant-te, porta un somriure suau als ulls, a la boca i al cor."
@@ -108,13 +108,13 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-4-una-actitud-amable/\">Escolta el conte d'aquesta setmana: Actitud amable cap a un mateix</a>.",
-   "En el conte, escoltaràs que a Hara li incomoda el tema de la sessió: sempre s'ha vist com una persona segura i optimista. Però en recordar un entrebanc recent en una excursió, reconeix una veueta que la castiga.",
-   "Seguint la guia de Laia, es pregunta què diria a la seva germana si hagués comès aquest error. En adreçar-se aquestes mateixes paraules, <strong>les espatlles se li afluixen</strong>.",
+   "Al conte, escoltaràs que a Hara li incomoda el tema de la sessió: sempre s'ha vist com una persona segura i optimista. Però en recordar un ensopec recent en una excursió, reconeix una veueta que la castiga.",
+   "Seguint la guia de Laia, es pregunta què diria a la seva germana si hagués comès aquell error. En adreçar-se aquestes mateixes paraules, <strong>les seves espatlles s'afluixen.</strong>",
    "L'endemà, quan la seva mare li fa una crítica a la botiga, Hara no es defensa ni fuig: \"És cert. Potser he fet més del que podia gestionar. Estic aprenent a repartir millor el meu temps.\""
   ],
   "diary_kicker": "Una frase del conte",
-  "diary": "\"Avui he après a ser amable amb mi mateixa. No és fàcil, però es nota com una forma d'afluixar una mica la pressió.\"",
-  "diary_cite": "El que Hara escriu al seu diari, al conte de la setmana 4: Actitud amable cap a un mateix."
+  "diary": "\"Avui he après a ser amable amb mi mateixa. No és fàcil, però se sent com afluixar una mica la pressió.\"",
+  "diary_cite": "El que Hara escriu al seu diari. De \"Les 40 setmanes de Hara\", setmana 4: Actitud amable cap a un mateix (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 4",

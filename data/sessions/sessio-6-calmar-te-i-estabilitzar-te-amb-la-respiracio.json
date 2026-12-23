@@ -12,7 +12,7 @@
  "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 6",
  "h1": "Calmar-te i estabilitzar-te amb",
  "h1_em": "la respiració",
- "lead": "Amb dues paraules suaus, \"calma\" i \"tranquil·litat\", la respiració es converteix en <strong>un estabilitzador per a la teva ment</strong>.",
+ "lead": "Amb dues paraules suaus, \"calma\" i \"tranquil·litat\", la respiració esdevé <strong>un estabilitzador per a la teva ment</strong>.",
  "chip": "Secció 1 · Els fonaments de la presència",
  "breath_words": "Calma · Tranquil·litat · Presència",
  "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8\"/></svg>",
@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
@@ -71,7 +71,7 @@
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8\"/></svg>",
     "title": "Paraules com a suport, no com a obligació",
-    "text": "\"Calma\" i \"tranquil·litat\" t'ajuden a concentrar-te. Si en algun moment t'emboliquen o et sonen artificials, pots deixar-les anar i descansar en la consciència silenciosa."
+    "text": "\"Calma\" i \"tranquil·litat\" t'ajuden a concentrar-te. Si en algun moment t'estorben o et sonen artificials, pots deixar-les anar i descansar en la consciència silenciosa."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
@@ -93,34 +93,34 @@
    {
     "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"La mateixa càmera, ara ferma i amb un estabilitzador, i al costat la fotografia del paisatge nítida.\"><defs><linearGradient id=\"g62\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g62)\"/><defs><filter id=\"bl6\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feGaussianBlur stdDeviation=\"3.200\"/></filter></defs><g><rect x=\"36\" y=\"72\" width=\"64\" height=\"48\" rx=\"9\" fill=\"#e3edf9\"/><rect x=\"46\" y=\"64\" width=\"20\" height=\"12\" rx=\"4\" fill=\"#c6daf2\"/><circle cx=\"68\" cy=\"98\" r=\"15\" fill=\"#1b4683\"/><circle cx=\"68\" cy=\"98\" r=\"8\" fill=\"#5aa9e6\"/></g><rect x=\"22\" y=\"132\" width=\"92\" height=\"22\" rx=\"11\" fill=\"#5aa9e6\"/><g font-family=\"Inter,system-ui,sans-serif\" font-size=\"11.500\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\"><text x=\"68\" y=\"147\">estabilitzador</text></g><path d=\"M118 100H166M156 91l10 9-10 9\" fill=\"none\" stroke=\"#94bce8\" stroke-width=\"2.400\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".8\"/><g><rect x=\"188\" y=\"56\" width=\"104\" height=\"76\" rx=\"6\" fill=\"#c6daf2\"/><circle cx=\"266\" cy=\"76\" r=\"9\" fill=\"#e3a72f\"/><path d=\"M188 132 218 90 240 114 260 96 292 132Z\" fill=\"#2a6fbf\"/><path d=\"M204 132 232 100 258 132Z\" fill=\"#1f5aa6\"/></g><g font-family=\"Inter,system-ui,sans-serif\" font-size=\"11.500\" fill=\"#c6daf2\" text-anchor=\"middle\"><text x=\"240\" y=\"150\">imatge nítida</text></g></svg>",
     "title": "Un estabilitzador per a la ment",
-    "text": "L'entrenament en Atenció Plena actua com un <strong>estabilitzador d'imatge</strong>. Quan la ment divaga menys, la \"tremolor\" disminueix i les solucions es veuen amb molta més claredat."
+    "text": "L'entrenament en Atenció Plena actua com un <strong>estabilitzador d'imatge</strong>. Quan la ment divaga menys, el \"tremolor\" disminueix i les solucions es veuen amb molta més claredat."
    },
    {
-    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una línia ondulada que representa la respiració. A la part alta, en inspirar, es llegeix calma; a la part baixa, en expirar, es llegeix tranquil·litat.\"><defs><linearGradient id=\"g63\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g63)\"/><path d=\"M20 108C60 38 120 38 160 108S260 178 300 108\" fill=\"none\" stroke=\"#5aa9e6\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M20 108H300\" stroke=\"#94bce8\" stroke-width=\"1\" stroke-dasharray=\"2 5\" opacity=\".6\"/><circle cx=\"90\" cy=\"64\" r=\"6\" fill=\"#ef6a5a\"/><circle cx=\"230\" cy=\"152\" r=\"6\" fill=\"#ef6a5a\"/><g font-family=\"Inter,system-ui,sans-serif\" text-anchor=\"middle\"><text x=\"90\" y=\"40\" font-size=\"12\" fill=\"#c6daf2\">inspires</text><text x=\"230\" y=\"178\" font-size=\"12\" fill=\"#c6daf2\">expires</text></g><rect x=\"38\" y=\"76\" width=\"104\" height=\"26\" rx=\"13\" fill=\"#5aa9e6\"/><rect x=\"170\" y=\"116\" width=\"120\" height=\"26\" rx=\"13\" fill=\"#2a6fbf\"/><g font-family=\"Inter,system-ui,sans-serif\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\" font-size=\"14\"><text x=\"90\" y=\"94\">\"calma\"</text><text x=\"230\" y=\"134\">\"tranquil·litat\"</text></g></svg>",
+    "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una línia ondulada que representa la respiració. A la part alta, en inspirar, es llegeix calma; a la part baixa, en expirar, es llegeix tranquil·litat.\"><defs><linearGradient id=\"g63\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g63)\"/><path d=\"M20 108C60 38 120 38 160 108S260 178 300 108\" fill=\"none\" stroke=\"#5aa9e6\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M20 108H300\" stroke=\"#94bce8\" stroke-width=\"1\" stroke-dasharray=\"2 5\" opacity=\".6\"/><circle cx=\"90\" cy=\"64\" r=\"6\" fill=\"#ef6a5a\"/><circle cx=\"230\" cy=\"152\" r=\"6\" fill=\"#ef6a5a\"/><g font-family=\"Inter,system-ui,sans-serif\" text-anchor=\"middle\"><text x=\"90\" y=\"40\" font-size=\"12\" fill=\"#c6daf2\">inspires</text><text x=\"230\" y=\"178\" font-size=\"12\" fill=\"#c6daf2\">espires</text></g><rect x=\"38\" y=\"76\" width=\"104\" height=\"26\" rx=\"13\" fill=\"#5aa9e6\"/><rect x=\"170\" y=\"116\" width=\"120\" height=\"26\" rx=\"13\" fill=\"#2a6fbf\"/><g font-family=\"Inter,system-ui,sans-serif\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\" font-size=\"14\"><text x=\"90\" y=\"94\">\"calma\"</text><text x=\"230\" y=\"134\">\"tranquil·litat\"</text></g></svg>",
     "title": "Dues paraules com un xiuxiueig",
-    "text": "Avui afegim dues paraules internes: <strong>\"calma\" en inspirar i \"tranquil·litat\" en expirar</strong>. T'ajuden a sintonitzar amb el ritme natural de l'alè."
+    "text": "Avui afegim dues paraules internes: <strong>\"calma\" en inspirar i \"tranquil·litat\" en espirar.</strong> T'ajuden a sintonitzar amb el ritme natural de l'alè."
    }
   ],
-  "note": "De tant en tant, enmig de les teves tasques, connecta amb la respiració i digues per dins \"calma\" en inspirar i \"tranquil·litat\" en expirar."
+  "note": "De tant en tant, enmig de les teves tasques, connecta amb la teva respiració i digues per dins \"calma\" en inspirar i \"tranquil·litat\" en espirar."
  },
  "hara": {
   "kicker": "Un conte de Hara · Setmana 6",
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-6-calmar-te-i-estabilitzar-te-amb-la-respiracio/\">Escolta el conte d'aquesta setmana: Calmar-se i estabilitzar-se amb la respiració</a>.",
-   "En el conte, escoltaràs que Hara rep amb escepticisme les dues paraules que proposa Laia: li semblen massa senzilles per tenir efecte.",
-   "Fins que la seva germana Amèlia arriba a la botiga, espantada per una notícia. Hara comença a donar-li consells sense parar, i Amèlia li diu que només necessita que l'escolti. Llavors Hara respira: <strong>\"calma\" en inspirar, \"tranquil·litat\" en expirar</strong>.",
+   "Al conte, escoltaràs que Hara rep amb escepticisme les dues paraules que proposa Laia: li semblen massa senzilles per tenir efecte.",
+   "Fins que la seva germana Amèlia arriba a la botiga, espantada per una notícia. Hara comença a donar-li consells sense parar, i Amèlia li diu que només necessita que l'escolti. Llavors Hara respira: <strong>\"calma\" en inspirar, \"tranquil·litat\" en espirar.</strong>",
    "Es queda al seu costat mitja hora, sense interrompre ni donar solucions. Més tard, passejant pel bosc, repeteix les paraules a cada pas."
   ],
   "diary_kicker": "Una frase del conte",
-  "diary": "\"No necessitava consells, només algú que m'escoltés.\"",
-  "diary_cite": "El que Amèlia demana a Hara, al conte de la setmana 6: Calmar-se i estabilitzar-se amb la respiració."
+  "diary": "\"Només necessito que m'escoltis.\"",
+  "diary_cite": "El que Amèlia li demana a Hara. De \"Les 40 setmanes de Hara\", setmana 6: Calmar-se i estabilitzar-se amb la respiració (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 6",
   "title": "Porta aquesta sessió a la pràctica",
   "paragraphs": [
-   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què consolidem l'atenció en la respiració i l'acompanyem amb dues paraules suaus: \"calma\" en inspirar i \"tranquil·litat\" en expirar."
+   "La sessió inclou un <strong>àudio de pràctica guiada</strong> en què consolidem l'atenció a la respiració i l'acompanyem amb dues paraules suaus: \"calma\" en inspirar i \"tranquil·litat\" en espirar."
   ],
   "button": "Conèixer el curs gratuït",
   "button_href": "/atencio-plena-grup-gener-2027/",

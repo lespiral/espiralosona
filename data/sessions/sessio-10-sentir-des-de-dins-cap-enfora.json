@@ -56,7 +56,7 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2\"/></svg>",
@@ -108,13 +108,13 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-10-sentir-des-de-dins-cap-enfora/\">Escolta el conte d'aquesta setmana: La consciència corporal</a>.",
-   "En el conte, escoltaràs que Hara afina la seva atenció recorrent el cos dels peus al cap: petites vibracions als dits, un lleu formigueig a les mans.",
+   "Al conte, escoltaràs que Hara afina la seva atenció recorrent el cos dels peus al cap: petites vibracions als dits, un lleu formigueig a les mans.",
    "Quan li toca compartir, dubta: la sensació al ventre s'havia convertit en un impuls d'evadir-se. Laia somriu: \"És una resposta molt habitual. Si t'hi quedes amb amabilitat, potser descobriràs alguna cosa important\".",
    "Aquesta frase l'acompanya tota la setmana. <strong>Continua practicant cada dia</strong> i el seu cos comença a parlar-li d'una manera nova."
   ],
   "diary_kicker": "Una frase del conte",
   "diary": "\"Potser tens raó.\"",
-  "diary_cite": "El que Hara murmura, amb un somriure tímid, al conte de la setmana 10: La consciència corporal."
+  "diary_cite": "El que Hara murmura, amb un somriure tímid. De \"Les 40 setmanes de Hara\", setmana 10: La consciència corporal (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 10",

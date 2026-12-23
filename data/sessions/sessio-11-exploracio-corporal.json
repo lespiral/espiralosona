@@ -12,7 +12,7 @@
  "kicker": "Curs de 40 dies d'Atenció Plena · Sessió 11",
  "h1": "Exploració corporal:",
  "h1_em": "el teu punt blau a la vida",
- "lead": "El teu cos és el punt blau del mapa: <strong>sempre et diu \"ets aquí\"</strong>, en el moment present.",
+ "lead": "El teu cos és el punt blau del mapa: <strong>sempre et diu \"ets aquí\"</strong>, al moment present.",
  "chip": "Secció 2 · Habitant el cos",
  "breath_words": "Aquí · Ara · Cos",
  "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
@@ -56,17 +56,17 @@
  "ideas": {
   "kicker": "Idees clau de la sessió",
   "title": "El que es practica avui",
-  "intro": "Quatre idees senzilles per emportar-te d'aquesta sessió.",
+  "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
   "cards": [
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
     "title": "El cos només coneix el present",
-    "text": "Mentre la ment s'evadeix cap al passat o el futur, el cos sempre és a l'aquí i l'ara. Fer-li cas és la via més directa per aterrar."
+    "text": "Mentre la ment s'evadeix cap al passat o el futur, el cos és sempre a l'aquí i l'ara. Fer-li cas és la via més directa per aterrar."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2\"/></svg>",
     "title": "Quan cos i ment es troben",
-    "text": "La sensació de desconnexió se suavitza quan l'atenció i el cos coincideixen en el mateix lloc i moment."
+    "text": "La sensació de desconnexió se suavitza quan l'atenció i el cos coincideixen al mateix lloc i moment."
    },
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>",
@@ -76,7 +76,7 @@
    {
     "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
     "title": "Una pertinença més àmplia",
-    "text": "Després de la pràctica, és habitual sentir més connexió amb el que ens envolta."
+    "text": "Després de la pràctica, és habitual sentir més connexió amb allò que ens envolta."
    }
   ]
  },
@@ -108,13 +108,13 @@
   "title": "Així ho porta Hara al seu dia a dia",
   "paragraphs": [
    "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia. <a href=\"/contes-de-hara/conte-11-exploracio-corporal/\">Escolta el conte d'aquesta setmana: Exploració corporal</a>.",
-   "En el conte, escoltaràs que Laia guia el grup per un recorregut detallat de cada part del cos. Hara deixa que la seva atenció pugi dels dits dels peus a les cames, a poc a poc.",
-   "Al final, Laia pregunta quina part del cos li parla amb més força. Aquell dia, el pit: una palpitació suau però persistent. Laia li suggereix: \"Dona-li espai. No intentis alliberar-la immediatament. Només observa\".",
+   "Al conte, escoltaràs que Laia guia el grup per un recorregut detallat de cada part del cos. Hara deixa que la seva atenció pugi dels dits dels peus a les cames, a poc a poc.",
+   "Al final, Laia pregunta quina part del cos li parla amb més força. Aquell dia, el pit: una palpitació suau però persistent. Laia li suggereix: \"Dona-li espai. No intentis deixar-la anar de seguida. Només observa\".",
    "Els dies següents, quan la sensació del pit es fa més intensa, <strong>en lloc de distreure's s'hi queda</strong>, amb curiositat i respecte."
   ],
   "diary_kicker": "Una frase del conte",
-  "diary": "\"Intenta donar-li espai. No intentis alliberar-la immediatament. Només observa.\"",
-  "diary_cite": "El que Laia suggereix a Hara, al conte de la setmana 11: Exploració corporal."
+  "diary": "\"Dona-li espai. No intentis deixar-la anar de seguida. Només observa.\"",
+  "diary_cite": "El que Laia suggereix a Hara. De \"Les 40 setmanes de Hara\", setmana 11: Exploració corporal (conte en català)."
  },
  "practice": {
   "kicker": "Part pràctica de la sessió 11",
