@@ -848,3 +848,11 @@ main{padding-top:var(--topbar)}
   .hara-box{padding:24px 20px}
   .pcourses li{padding:12px 14px}
 }
+
+/* Banda curta d'inscripció (pàgina «Fer una pausa») */
+.band--cta{text-align:center}
+.band--cta__t{margin:0;font-size:19px;line-height:1.5;color:var(--ink);text-wrap:balance}
+.band--cta .actions{margin-top:18px}
+/* Negretes sobre fons fosc: blanques */
+.band--dark strong,.band--hara strong,.hara-box strong,.pagehead--ses strong{color:#fff}
+.band--hara .diary strong,.band--hara .player strong{color:var(--ink)}
