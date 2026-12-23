@@ -139,7 +139,7 @@
         {% for t in s.practice.paragraphs %}<p>{{ t|rl(root) }}</p>{% endfor %}
       </div>
       <div class="cta-box__act">
-        <a class="btn btn--light" href="{{ s.practice.button_href|rl(root) }}">{{ s.practice.button }}</a>
+        <a class="btn btn--light" href="{{ root }}{{ s.practice.button_href.lstrip('/') }}">{{ s.practice.button }}</a>
         <p class="cta-box__note">{{ s.practice.note }}</p>
       </div>
     </div>
