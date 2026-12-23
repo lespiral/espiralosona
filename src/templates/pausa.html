@@ -42,7 +42,7 @@
   <div class="wrap pagehead__in reveal">
     <p class="pagehead__kicker">{{ d.kicker }}</p>
     <h1 class="pagehead__title">{{ d.h1 }} <em>{{ d.h1_em }}</em></h1>
-    <p class="pagehead__lead">{{ d.lead }}</p>
+    <p class="pagehead__lead">{{ d.lead|rl(root) }}</p>
     <div class="breath" aria-hidden="true">
       <div class="breath__ring"></div><div class="breath__ring breath__ring--2"></div>
       <div class="breath__core">{{ d.breath_svg|svgi }}</div>
@@ -63,8 +63,8 @@
       <div class="ses-split__text">
         <p class="band__kicker">{{ d.start.kicker }}</p>
         <h2 id="p-inici">{{ d.start.title }}</h2>
-        {% for t in d.start.paragraphs %}<p>{{ t }}</p>{% endfor %}
-        <p class="fact">{{ d.start.fact }}</p>
+        {% for t in d.start.paragraphs %}<p>{{ t|rl(root) }}</p>{% endfor %}
+        <p class="fact">{{ d.start.fact|rl(root) }}</p>
       </div>
       <div class="vs">
         {% for v in d.start.vs %}
@@ -89,7 +89,7 @@
       {% for st in d.metaphor.steps %}
       <li class="jstep"><div class="scene"><span class="scene__n" aria-hidden="true">{{ loop.index }}</span>{{ st.svg|svgi }}</div>
         <h3>{{ st.title }}</h3>
-        <p>{{ st.text }}</p>
+        <p>{{ st.text|rl(root) }}</p>
       </li>
       {% endfor %}
     </ol>
@@ -122,12 +122,12 @@
     <div class="band__head">
       <p class="band__kicker">{{ d.hara.kicker }}</p>
       <h2 class="band__title" id="p-hara">{{ d.hara.title }}</h2>
-      <p class="band__intro">{{ d.hara.intro }}</p>
+      
     </div>
     {{ player(d.hara.player, has_conte, aroot, thumb=d.hara.image, heading='h3') }}
     <div class="hara-grid">
       <div class="hara-box">
-        <p>{{ d.hara.text }}</p>
+        {% for t in d.hara.paragraphs %}<p>{{ t|rl(root) }}</p>{% endfor %}
       </div>
       <figure class="diary">
         <span class="diary__k">{{ d.hara.diary_kicker }}</span>

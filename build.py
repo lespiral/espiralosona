@@ -314,8 +314,11 @@ def render(template, path, slug=None, **ctx):
     current_page[0] = "/" + (path + "/" if path and not path.endswith(".html") else path)
     depth = len([p for p in path.split("/") if p])
     root = ctx.pop("root", "../" * depth)
+    canonical_to = ctx.pop("canonical_to", None)   # pàgina que és còpia d'una altra: canonical a l'altra i fora del sitemap
     canonical = None if path.endswith(".html") else SITE_URL + (path + "/" if path else "")
-    if canonical:
+    if canonical_to:
+        canonical = SITE_URL + canonical_to
+    elif canonical:
         PAGES.append(canonical)
     out = env.get_template(template).render(root=root, aroot=root, canonical=canonical, **ctx)
     dest = OUT / path / "index.html" if not path.endswith(".html") else OUT / path
@@ -413,6 +416,8 @@ for _f in sorted((DATA / "landing").glob("*.json")) if (DATA / "landing").exists
     _has_med, _has_con = (SRC / "audio" / _med["audio"]).exists(), (SRC / "audio" / _hp["audio"]).exists()
     if not _has_med or not _has_con:
         errors.append(f"{_f.relative_to(ROOT)}: falta algun àudio a src/audio/ ({_med['audio']}, {_hp['audio']})")
+    if _d.get("canonical_to") and not (_d["canonical_to"].strip("/") in {p for p, _h in NEW_PAGES}):
+        errors.append(f"{_f.relative_to(ROOT)}: canonical_to ({_d['canonical_to']}) no és una pàgina existent")
     if not (IMG / _d["hara"]["image"]).exists():
         errors.append(f"{_f.relative_to(ROOT)}: falta la imatge src/img/{_d['hara']['image']}")
     _parts = [{"@type": "AudioObject", "name": f"{p['title']} ({lbl})", "contentUrl": SITE_URL + "assets/audio/" + p["audio"], "encodingFormat": "audio/mpeg",
@@ -423,7 +428,7 @@ for _f in sorted((DATA / "landing").glob("*.json")) if (DATA / "landing").exists
         {"@type": "ListItem", "position": 1, "name": "Inici", "item": SITE_URL},
         {"@type": "ListItem", "position": 2, "name": _d["page_title"], "item": _url}]}
     html = render("pausa.html", _d["slug"], _d["slug"], section=_d["slug"], page_title=_d["page_title"], page_description=_d["description"],
-                  og_title=_d["og_title"], og_description=_d["og_description"], d=_d, curs=CURS, has_meditacio=_has_med, has_conte=_has_con,
+                  og_title=_d["og_title"], og_description=_d["og_description"], d=_d, canonical_to=_d.get("canonical_to"), curs=CURS, has_meditacio=_has_med, has_conte=_has_con,
                   jsonld_page=_ld(_page_ld), jsonld_breadcrumbs=_ld(_bc))
     NEW_PAGES.append((_d["slug"], html))
     pending += html.count("[PENDENT]")
