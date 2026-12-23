@@ -307,14 +307,18 @@ def _ld_pair(title, headline_name, url, desc, image, extra=None):
 PAGES = []
 EXTRA_SITEMAPS = {}   # nom del fitxer → (urls, amb hreflang)
 NEW_PAGES = []         # (camí, html) de les pàgines de sessions i contes, per comprovar-ne els enllaços
+LANDING_SLUGS = []     # pàgines de data/landing/
 
 
 def render(template, path, slug=None, **ctx):
     current_page[0] = "/" + (path + "/" if path and not path.endswith(".html") else path)
     depth = len([p for p in path.split("/") if p])
     root = ctx.pop("root", "../" * depth)
+    canonical_to = ctx.pop("canonical_to", None)   # pàgina que és còpia d'una altra: canonical a l'altra i fora del sitemap
     canonical = None if path.endswith(".html") else SITE_URL + (path + "/" if path else "")
-    if canonical:
+    if canonical_to:
+        canonical = SITE_URL + canonical_to
+    elif canonical:
         PAGES.append(canonical)
     out = env.get_template(template).render(root=root, aroot=root, canonical=canonical, **ctx)
     dest = OUT / path / "index.html" if not path.endswith(".html") else OUT / path
@@ -394,6 +398,42 @@ EXTRA_SITEMAPS["sitemap-sessions.xml"] = ([(SITE_URL + s["path"] + "/", s["es_ur
 EXTRA_SITEMAPS["sitemap-contes.xml"] = ([(SITE_URL + CONTE_DIR + "/", None)] + [(SITE_URL + c["path"] + "/", None) for c in contes], False)
 SPECIAL_URLS = {u for urls, _ in EXTRA_SITEMAPS.values() for u, _x in urls}
 
+# Pàgines «Fer una pausa» (data/landing/<adreça>.json → /<adreça>/): meditació guiada amb reproductor, infografia, conte de Hara i curs gratuït
+for _f in sorted((DATA / "landing").glob("*.json")) if (DATA / "landing").exists() else []:
+    try:
+        _d = json.loads(_f.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        errors.append(f"{_f.relative_to(ROOT)}: el JSON no és correcte ({e})")
+        continue
+    if _d.get("slug") != _f.stem:
+        errors.append(f"{_f.relative_to(ROOT)}: el camp slug ({_d.get('slug')}) ha de ser igual que el nom del fitxer")
+        continue
+    if _d["slug"] in slugs or _d["slug"] in {a["slug"] for a in articles} or _d["slug"] in (SESS_DIR, CONTE_DIR):
+        errors.append(f"{_f.relative_to(ROOT)}: ja hi ha una pàgina amb l'adreça /{_d['slug']}/")
+        continue
+    _url = SITE_URL + _d["slug"] + "/"
+    _med, _hp = _d["meditacio"], _d["hara"]["player"]
+    _has_med, _has_con = (SRC / "audio" / _med["audio"]).exists(), (SRC / "audio" / _hp["audio"]).exists()
+    if not _has_med or not _has_con:
+        errors.append(f"{_f.relative_to(ROOT)}: falta algun àudio a src/audio/ ({_med['audio']}, {_hp['audio']})")
+    if _d.get("canonical_to") and not (_d["canonical_to"].strip("/") in {p for p, _h in NEW_PAGES}):
+        errors.append(f"{_f.relative_to(ROOT)}: canonical_to ({_d['canonical_to']}) no és una pàgina existent")
+    if not (IMG / _d["hara"]["image"]).exists():
+        errors.append(f"{_f.relative_to(ROOT)}: falta la imatge src/img/{_d['hara']['image']}")
+    _parts = [{"@type": "AudioObject", "name": f"{p['title']} ({lbl})", "contentUrl": SITE_URL + "assets/audio/" + p["audio"], "encodingFormat": "audio/mpeg",
+               "duration": p["dur_iso"], "inLanguage": "ca"} for p, lbl in ((_med, "pràctica guiada"), (_hp, "conte de Hara"))]
+    _page_ld = {"@context": "https://schema.org", "@type": "WebPage", "name": f"{_d['h1']} {_d['h1_em']}", "description": _d["description"], "url": _url, "inLanguage": "ca",
+                "isPartOf": {"@type": "WebSite", "name": site["name"], "url": SITE_URL}, "hasPart": _parts}
+    _bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Inici", "item": SITE_URL},
+        {"@type": "ListItem", "position": 2, "name": _d["page_title"], "item": _url}]}
+    html = render("pausa.html", _d["slug"], _d["slug"], section=_d["slug"], page_title=_d["page_title"], page_description=_d["description"],
+                  og_title=_d["og_title"], og_description=_d["og_description"], d=_d, canonical_to=_d.get("canonical_to"), curs=CURS, has_meditacio=_has_med, has_conte=_has_con,
+                  jsonld_page=_ld(_page_ld), jsonld_breadcrumbs=_ld(_bc))
+    NEW_PAGES.append((_d["slug"], html))
+    pending += html.count("[PENDENT]")
+    LANDING_SLUGS.append(_d["slug"])
+
 # Textos legals (data/legal.json): avís legal, política de privacitat i política de galetes
 _legal = json.loads((DATA / "legal.json").read_text(encoding="utf-8"))
 legal_pending = 0
@@ -429,7 +469,7 @@ for old, to in (site.get("redirects") or {}).items():
     n_redirects += 1
 
 # Els enllaços interns de les pàgines noves han de portar a una pàgina o fitxer que existeixi
-_known = {p["slug"] for p in pages} | {a["slug"] for a in articles} | {p for p, _h in NEW_PAGES} | set(_legal["pages"]) | {""}
+_known = {p["slug"] for p in pages} | {a["slug"] for a in articles} | {p for p, _h in NEW_PAGES} | set(LANDING_SLUGS) | set(_legal["pages"]) | {""}
 _known |= set((site.get("redirects") or {}).keys())
 for _path, _html in NEW_PAGES:
     _depth = len([x for x in _path.split("/") if x])

@@ -228,35 +228,43 @@
     });
   })();
 
-  // Reproductor dels contes de Hara: reprodueix des de la mateixa pàgina (sense botó de descàrrega)
-  (function () {
-    var box = document.getElementById('player'), a = document.getElementById('aud');
-    if (!box || !a) return;
-    var play = document.getElementById('pl-play'), back = document.getElementById('pl-back'), fwd = document.getElementById('pl-fwd');
-    var seek = document.getElementById('pl-seek'), cur = document.getElementById('pl-cur'), dur = document.getElementById('pl-dur');
-    var spd = document.getElementById('pl-speed'), msg = document.getElementById('pl-msg');
+  // Reproductors d'àudio (contes de Hara i meditació guiada): cada «.player» és independent, es reprodueix des de la mateixa pàgina (sense botó de descàrrega)
+  // Els elements es troben per data-pl="…" (o pels ids «pl-…» de les pàgines dels contes). Textos opcionals: data-noun, data-end, data-off, data-title, data-album.
+  Array.prototype.forEach.call(document.querySelectorAll('.player'), function (box) {
+    var a = box.querySelector('audio');
+    if (!a) return;
+    function q(n) { return box.querySelector('[data-pl="' + n + '"]') || box.querySelector('#pl-' + n); }
+    var play = q('play'), back = q('back'), fwd = q('fwd'), seek = q('seek'), cur = q('cur'), dur = q('dur'), spd = q('speed'), msg = q('msg');
+    if (!play || !back || !fwd || !seek || !cur || !dur || !spd || !msg) return;
+    var noun = box.getAttribute('data-noun') || 'el conte';
+    var endMsg = box.getAttribute('data-end') || 'Fi del conte. Gràcies per escoltar.';
+    var offMsg = box.getAttribute('data-off') || "L'àudio d'aquest conte estarà disponible molt aviat.";
     var rates = [1, 1.25, 0.85], ri = 0, dragging = false;
-    function fmt(s) { if (!isFinite(s) || s < 0) return '--:--'; var m = Math.floor(s / 60), x = Math.floor(s % 60); return m + ':' + (x < 10 ? '0' : '') + x; }
+    function fmt(s, round) { if (!isFinite(s) || s < 0) return '--:--'; s = round ? Math.round(s) : Math.floor(s); var m = Math.floor(s / 60), x = s % 60; return m + ':' + (x < 10 ? '0' : '') + x; }
     function paint() {
       var d = a.duration, t = a.currentTime;
       cur.textContent = fmt(t);
-      if (isFinite(d) && d > 0) { dur.textContent = fmt(d); if (!dragging) seek.value = Math.round(t / d * 1000); }
+      if (isFinite(d) && d > 0) { dur.textContent = fmt(d, true); if (!dragging) seek.value = Math.round(t / d * 1000); }
       seek.style.setProperty('--p', (seek.value / 10) + '%');
     }
     function off(t) { box.classList.add('is-off'); box.classList.remove('is-playing'); msg.textContent = t; play.setAttribute('aria-disabled', 'true'); }
     if (box.classList.contains('is-off')) { play.setAttribute('aria-disabled', 'true'); [play, back, fwd, spd, seek].forEach(function (el) { el.disabled = true; }); return; }
     a.addEventListener('loadedmetadata', paint);
     a.addEventListener('timeupdate', paint);
-    a.addEventListener('play', function () { box.classList.add('is-playing'); play.setAttribute('aria-label', 'Pausar el conte'); });
-    a.addEventListener('pause', function () { box.classList.remove('is-playing'); play.setAttribute('aria-label', 'Reproduir el conte'); });
-    a.addEventListener('ended', function () { box.classList.remove('is-playing'); a.currentTime = 0; paint(); msg.textContent = 'Fi del conte. Gràcies per escoltar.'; });
-    a.addEventListener('error', function () { off("L'àudio d'aquest conte estarà disponible molt aviat."); });
+    a.addEventListener('play', function () {
+      box.classList.add('is-playing'); play.setAttribute('aria-label', 'Pausar ' + noun);
+      // Només sona un àudio alhora
+      Array.prototype.forEach.call(document.querySelectorAll('.player audio'), function (o) { if (o !== a && !o.paused) o.pause(); });
+      if ('mediaSession' in navigator) { try { navigator.mediaSession.metadata = new MediaMetadata({ title: box.getAttribute('data-title') || 'Conte de Hara', artist: 'Aleix Boronat', album: box.getAttribute('data-album') || 'Les 40 setmanes de la transformació de Hara' }); } catch (e) {} }
+    });
+    a.addEventListener('pause', function () { box.classList.remove('is-playing'); play.setAttribute('aria-label', 'Reproduir ' + noun); });
+    a.addEventListener('ended', function () { box.classList.remove('is-playing'); a.currentTime = 0; paint(); msg.textContent = endMsg; });
+    a.addEventListener('error', function () { off(offMsg); });
     play.addEventListener('click', function () { msg.textContent = ''; if (a.paused) { var p = a.play(); if (p && p.catch) p.catch(function () { off("No s'ha pogut reproduir l'àudio. Torna-ho a provar d'aquí a una estona."); }); } else a.pause(); });
     back.addEventListener('click', function () { a.currentTime = Math.max(0, a.currentTime - 15); });
     fwd.addEventListener('click', function () { if (isFinite(a.duration)) a.currentTime = Math.min(a.duration, a.currentTime + 15); });
     seek.addEventListener('input', function () { dragging = true; if (isFinite(a.duration)) a.currentTime = seek.value / 1000 * a.duration; seek.style.setProperty('--p', (seek.value / 10) + '%'); cur.textContent = fmt(a.currentTime); });
     seek.addEventListener('change', function () { dragging = false; });
     spd.addEventListener('click', function () { ri = (ri + 1) % rates.length; a.playbackRate = rates[ri]; spd.textContent = 'Velocitat ' + String(rates[ri]).replace('.', ',') + '×'; });
-    if ('mediaSession' in navigator) { try { navigator.mediaSession.metadata = new MediaMetadata({ title: box.getAttribute('data-title') || 'Conte de Hara', artist: 'Aleix Boronat', album: 'Les 40 setmanes de la transformació de Hara' }); } catch (e) {} }
-  })();
+  });
 })();

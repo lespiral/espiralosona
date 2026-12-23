@@ -1,0 +1,192 @@
+{% extends "base.html" %}
+{% block og_type %}website{% endblock %}
+{% block head_extra %}
+  <script type="application/ld+json">{{ jsonld_page }}</script>
+  <script type="application/ld+json">{{ jsonld_breadcrumbs }}</script>
+{% endblock %}
+{# Un reproductor d'àudio (meditació o conte). Es controla amb src/site.js (cada «.player» és independent). #}
+{% macro player(p, has_audio, aroot, thumb=None, heading='h2', hid='') -%}
+<div class="player{% if not has_audio %} is-off{% endif %}" data-title="{{ p.title }}" data-noun="{{ p.noun }}" data-album="L'Espiral d'Osona · Sessió 1"
+     data-end="Fi de {{ p.noun }}. Gràcies per escoltar." data-off="L'àudio estarà disponible molt aviat.">
+  <div class="player__head">
+    {% if thumb %}<img class="player__thumb" src="{{ aroot }}assets/img/{{ thumb }}" alt="" width="56" height="56" loading="lazy" decoding="async">
+    {% else %}<span class="player__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><path d="M4 15a2 2 0 0 1 2-2h1v6H6a2 2 0 0 1-2-2zM20 15a2 2 0 0 0-2-2h-1v6h1a2 2 0 0 0 2-2z"/></svg></span>{% endif %}
+    <div><{{ heading }}{% if hid %} id="{{ hid }}"{% endif %}>{{ p.title }}</{{ heading }}><p>{{ p.sub }}</p></div>
+  </div>
+  <div class="player__body">
+    {% if has_audio %}<audio preload="metadata" controlslist="nodownload noplaybackrate" src="{{ aroot }}assets/audio/{{ p.audio }}"></audio>{% else %}<audio preload="none" controlslist="nodownload noplaybackrate"></audio>{% endif %}
+    <div class="pl-ctrl">
+      <button type="button" class="pl-skip" data-pl="back" aria-label="Retrocedir 15 segons">−15</button>
+      <button type="button" class="pl-play" data-pl="play" aria-label="Reproduir {{ p.noun }}">
+        <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+      </button>
+      <button type="button" class="pl-skip" data-pl="fwd" aria-label="Avançar 15 segons">+15</button>
+    </div>
+    <div class="pl-bar">
+      <span class="pl-time" data-pl="cur">0:00</span>
+      <input class="pl-seek" data-pl="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Progrés de {{ p.noun }}">
+      <span class="pl-time pl-time--r" data-pl="dur">{{ p.dur }}</span>
+    </div>
+    <div class="pl-foot">
+      <button type="button" class="pl-speed" data-pl="speed" aria-label="Canviar la velocitat de reproducció">Velocitat 1×</button>
+      <span class="pl-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    </div>
+    <p class="pl-msg" data-pl="msg" role="status" aria-live="polite">{% if not has_audio %}L'àudio estarà disponible molt aviat.{% endif %}</p>
+  </div>
+</div>
+{%- endmacro %}
+{% block content %}
+{# Pàgina «Fer una pausa» (mindfulness a Vic i online): data/landing/<adreça>.json. Components de les sessions i dels contes del curs de 40 dies. #}
+<section class="pagehead pagehead--ses">
+  <div class="wrap pagehead__in reveal">
+    <p class="pagehead__kicker">{{ d.kicker }}</p>
+    <h1 class="pagehead__title">{{ d.h1 }} <em>{{ d.h1_em }}</em></h1>
+    <p class="pagehead__lead">{{ d.lead|rl(root) }}</p>
+    <div class="breath" aria-hidden="true">
+      <div class="breath__ring"></div><div class="breath__ring breath__ring--2"></div>
+      <div class="breath__core">{{ d.breath_svg|svgi }}</div>
+    </div>
+    <p class="breath-words">{{ d.breath_words }}</p>
+  </div>
+</section>
+
+<section class="band band--soft band--player" aria-labelledby="p-meditacio">
+  <div class="wrap">
+    {{ player(d.meditacio, has_meditacio, aroot, heading='h2', hid='p-meditacio') }}
+  </div>
+</section>
+
+<section class="band" aria-labelledby="p-inici">
+  <div class="wrap">
+    <div class="ses-split">
+      <div class="ses-split__text">
+        <p class="band__kicker">{{ d.start.kicker }}</p>
+        <h2 id="p-inici">{{ d.start.title }}</h2>
+        {% for t in d.start.paragraphs %}<p>{{ t|rl(root) }}</p>{% endfor %}
+        <p class="fact">{{ d.start.fact|rl(root) }}</p>
+      </div>
+      <div class="vs">
+        {% for v in d.start.vs %}
+        <div class="vs__card vs__card--{{ v.tone }}">
+          <div class="vs__head"><span class="vs__ico" aria-hidden="true">{{ v.svg|svgi }}</span><h3>{{ v.title }}</h3></div>
+          <div class="vs__body"><ul>{% for li in v["items"] %}<li>{{ li }}</li>{% endfor %}</ul></div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--dark" aria-labelledby="p-metafora">
+  <div class="wrap">
+    <div class="band__head">
+      <p class="band__kicker">{{ d.metaphor.kicker }}</p>
+      <h2 class="band__title" id="p-metafora">{{ d.metaphor.title }}</h2>
+      <p class="band__intro">{{ d.metaphor.intro }}</p>
+    </div>
+    <ol class="journey">
+      {% for st in d.metaphor.steps %}
+      <li class="jstep"><div class="scene"><span class="scene__n" aria-hidden="true">{{ loop.index }}</span>{{ st.svg|svgi }}</div>
+        <h3>{{ st.title }}</h3>
+        <p>{{ st.text|rl(root) }}</p>
+      </li>
+      {% endfor %}
+    </ol>
+    <p class="road-note">{{ d.metaphor.note }}</p>
+  </div>
+</section>
+
+<section class="band band--soft" aria-labelledby="p-eines">
+  <div class="wrap">
+    <div class="band__head">
+      <p class="band__kicker">{{ d.tools.kicker }}</p>
+      <h2 class="band__title" id="p-eines">{{ d.tools.title }}</h2>
+      <p class="band__intro">{{ d.tools.intro }}</p>
+    </div>
+    <ul class="cards cards--{{ d.tools.cards|length }}">
+      {% for c in d.tools.cards %}
+      <li class="card reveal"><div class="card__body">
+        <span class="card__icon" aria-hidden="true">{{ c.svg|svgi }}</span>
+        <h3 class="card__title">{{ c.title }}</h3>
+        <p>{{ c.text }}</p>
+      </div></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band band--hara" aria-labelledby="p-hara">
+  <img class="band--hara__bg" src="{{ aroot }}assets/img/{{ d.hara.image }}" alt="" width="1500" height="844" loading="lazy" decoding="async">
+  <div class="wrap">
+    <div class="band__head">
+      <p class="band__kicker">{{ d.hara.kicker }}</p>
+      <h2 class="band__title" id="p-hara">{{ d.hara.title }}</h2>
+      
+    </div>
+    {{ player(d.hara.player, has_conte, aroot, thumb=d.hara.image, heading='h3') }}
+    <div class="hara-grid">
+      <div class="hara-box">
+        {% for t in d.hara.paragraphs %}<p>{{ t|rl(root) }}</p>{% endfor %}
+      </div>
+      <figure class="diary">
+        <span class="diary__k">{{ d.hara.diary_kicker }}</span>
+        <blockquote>{{ d.hara.diary }}</blockquote>
+        <figcaption>{{ d.hara.diary_cite }}</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="p-curs">
+  <div class="wrap wrap--narrow">
+    <div class="band__head">
+      <p class="band__kicker">{{ d.curs.kicker }}</p>
+      <h2 class="band__title" id="p-curs">{{ d.curs.title }}</h2>
+      <p class="band__intro">{{ d.curs.text }}</p>
+    </div>
+    <ol class="pcourses">
+      {% for name, dates in d.curs.list %}
+      <li><span class="pcourses__n" aria-hidden="true">{{ loop.index }}</span><span class="pcourses__t"><strong>{{ name }}</strong><small>{{ dates }}</small></span></li>
+      {% endfor %}
+    </ol>
+    <p class="actions">
+      <a class="btn btn--primary" href="{{ d.curs.enroll_href }}" rel="noopener">{{ d.curs.enroll_text }}</a>
+      <a class="btn btn--outline" href="{{ root }}{{ d.curs.group_href.lstrip('/') }}">{{ d.curs.group_text }}</a>
+    </p>
+    <aside class="byline byline--center" aria-label="Qui imparteix el curs">
+      <img class="byline__avatar" src="{{ aroot }}assets/img/{{ curs.author.avatar }}" width="64" height="64" alt="{{ curs.author.name }}" loading="lazy" decoding="async">
+      <p class="byline__text"><span class="byline__k">Impartit per</span><strong class="byline__name">{{ curs.author.name }}</strong><span class="byline__role">{{ curs.author.role }}</span></p>
+    </aside>
+  </div>
+</section>
+
+<section class="band band--stone band--slim" aria-labelledby="p-whatsapp">
+  <div class="wrap wrap--narrow">
+    <aside class="note note--soft reveal" aria-labelledby="p-whatsapp">
+      <h2 class="note__title" id="p-whatsapp">{{ icon('whatsapp') }}<span>{{ d.whatsapp.title }}</span></h2>
+      {% for t in d.whatsapp.paragraphs %}<p>{{ t }}</p>{% endfor %}
+      <p class="note__care">{{ d.whatsapp.care }}</p>
+    </aside>
+  </div>
+</section>
+
+<section class="band band--soft" aria-labelledby="p-acomp">
+  <div class="wrap wrap--narrow">
+    <div class="band__head">
+      <h2 class="band__title" id="p-acomp">{{ d.acomp.title }}</h2>
+      <p class="band__intro">{{ d.acomp.text }}</p>
+    </div>
+    <ul class="alinks">
+      {% for l in d.acomp.links %}
+      <li><a href="{{ root }}{{ l.href.lstrip('/') }}"><span>{{ l.text }}</span>{{ icon('arrow') }}</a></li>
+      {% endfor %}
+    </ul>
+    <p class="actions">
+      <a class="btn btn--primary" href="{{ root }}{{ d.acomp.book_href.lstrip('/') }}">{{ d.acomp.book_text }}</a>
+      <a class="btn btn--wa" href="{{ site.contact.whatsapp }}" rel="noopener">{{ icon('whatsapp') }} {{ d.acomp.wa_text }}</a>
+    </p>
+    <p class="acomp__where">{{ site.contact.address }}, {{ site.contact.city }} · <a href="tel:{{ site.contact.phone_tel }}">{{ site.contact.phone }}</a> · <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></p>
+  </div>
+</section>
+{% endblock %}
