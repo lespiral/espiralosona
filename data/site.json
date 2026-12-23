@@ -19,6 +19,7 @@
     ]},
     {"slug": "mentoria-en-mindfulness", "title": "Mindfulness", "children": [
       {"slug": "atencio-plena-grup-gener-2027", "title": "Cursos gratuïts d'Atenció Plena (gener 2027)"},
+      {"slug": "contes-de-hara", "title": "Contes de Hara"},
       {"slug": "deslliurar-se-de-creences-i-patrons-de-pensament-negatius", "title": "Deslliurar-se de creences i patrons de pensament negatius"},
       {"slug": "por-ansietat-i-atencio-plena-mindfulness", "title": "Por, ansietat"},
       {"slug": "transformar-el-patiment", "title": "Transformar el patiment"}
