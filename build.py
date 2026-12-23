@@ -199,7 +199,7 @@ articles.sort(key=lambda a: a["date"], reverse=True)
 # El menú només pot portar a pàgines que existeixen (o a l'inici, "")
 for n in site.get("nav", []):
     for item in [n] + n.get("children", []):
-        if item.get("slug") not in slugs | {""} and not item.get("href"):
+        if item.get("slug") not in slugs | {"", json.loads((DATA / "curs-40-dies.json").read_text(encoding="utf-8"))["stories_path"]} and not item.get("href"):
             errors.append(f"data/site.json (nav): «{item.get('title')}» porta a /{item.get('slug')}/, però no hi ha la pàgina")
 
 if errors:
@@ -378,7 +378,7 @@ for i, c in enumerate(contes):
         {"@type": "ListItem", "position": 2, "name": "Els contes de Hara", "item": SITE_URL + CONTE_DIR + "/"},
         {"@type": "ListItem", "position": 3, "name": c["name"], "item": url}]}
     c["player"]["sub"], c["player"]["tip"], c["ctx"], c["chip"] = CURS["tale"]["player_sub"], CURS["tale"]["player_tip"], CURS["tale"]["ctx"], CURS["tale"]["chip"]
-    html = render("conte.html", c["path"], c["slug"], section=CURS["course"]["slug"], page_title=c["page_title"], page_description=c["description"],
+    html = render("conte.html", c["path"], c["slug"], section=CONTE_DIR, page_title=c["page_title"], page_description=c["description"],
                   og_title=c["og_title"], og_description=c["og_description"], c=c, curs=CURS, prev=prev, next=nxt, og_image_url=img,
                   has_audio=has_audio, has_header=has_header, session_path=sessions[i]["path"],
                   jsonld_article=_ld(art), jsonld_breadcrumbs=_ld(bc))
@@ -391,7 +391,7 @@ if not (IMG / _ix["og_image"]).exists():
 _coll = {"@context": "https://schema.org", "@type": "CollectionPage", "name": _ix["h1"], "description": _ix["description"], "inLanguage": "ca", "url": SITE_URL + CONTE_DIR + "/",
          "publisher": {"@type": "Organization", "name": site["name"], "url": SITE_URL},
          "hasPart": [{"@type": "Article", "name": c["h1"] + " " + c["h1_em"], "url": SITE_URL + c["path"] + "/"} for c in contes]}
-html = render("contes-index.html", CONTE_DIR, CONTE_DIR, section=CURS["course"]["slug"], page_title=_ix["page_title"], page_description=_ix["description"],
+html = render("contes-index.html", CONTE_DIR, CONTE_DIR, section=CONTE_DIR, page_title=_ix["page_title"], page_description=_ix["description"],
               og_title=_ix["og_title"], og_description=_ix["og_description"], ix=_ix, curs=CURS, og_image_url=_ix_img, jsonld_collection=_ld(_coll))
 NEW_PAGES.append((CONTE_DIR, html))
 EXTRA_SITEMAPS["sitemap-sessions.xml"] = ([(SITE_URL + s["path"] + "/", s["es_url"]) for s in sessions], True)
