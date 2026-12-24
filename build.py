@@ -427,8 +427,10 @@ for _f in sorted((DATA / "landing").glob("*.json")) if (DATA / "landing").exists
     _bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Inici", "item": SITE_URL},
         {"@type": "ListItem", "position": 2, "name": _d["page_title"], "item": _url}]}
+    if not (IMG / _d["og_image"]).exists():
+        errors.append(f"{_f.relative_to(ROOT)}: falta la imatge src/img/{_d['og_image']}")
     html = render("pausa.html", _d["slug"], _d["slug"], section=_d["slug"], page_title=_d["page_title"], page_description=_d["description"],
-                  og_title=_d["og_title"], og_description=_d["og_description"], d=_d, canonical_to=_d.get("canonical_to"), curs=CURS, has_meditacio=_has_med, has_conte=_has_con,
+                  og_title=_d["og_title"], og_description=_d["og_description"], og_url=_url, og_image_url=SITE_URL + "assets/img/" + _d["og_image"], share_url=_url, d=_d, canonical_to=_d.get("canonical_to"), curs=CURS, has_meditacio=_has_med, has_conte=_has_con,
                   jsonld_page=_ld(_page_ld), jsonld_breadcrumbs=_ld(_bc))
     NEW_PAGES.append((_d["slug"], html))
     pending += html.count("[PENDENT]")

@@ -1,9 +1,22 @@
 {% extends "base.html" %}
 {% block og_type %}website{% endblock %}
 {% block head_extra %}
+  <meta property="og:image" content="{{ og_image_url }}">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ d.og_alt }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ og_title }}">
+  <meta name="twitter:description" content="{{ og_description }}">
+  <meta name="twitter:image" content="{{ og_image_url }}">
   <script type="application/ld+json">{{ jsonld_page }}</script>
   <script type="application/ld+json">{{ jsonld_breadcrumbs }}</script>
 {% endblock %}
+{# Botó de WhatsApp: enllaç directe wa.me amb el missatge i l'adreça d'aquesta pàgina (sense JavaScript, sense formularis ni seguiment) #}
+{% macro wa_button(d, url) -%}
+<a class="btn btn--wa" href="https://wa.me/?text={{ (d.share.message ~ ' ' ~ url)|urlencode }}" target="_blank" rel="noopener">{{ icon('whatsapp') }} {{ d.share.button }}</a>
+{%- endmacro %}
 {# Un reproductor d'àudio (meditació o conte). Es controla amb src/site.js (cada «.player» és independent). #}
 {% macro player(p, has_audio, aroot, thumb=None, heading='h2', hid='') -%}
 <div class="player{% if not has_audio %} is-off{% endif %}" data-title="{{ p.title }}" data-noun="{{ p.noun }}" data-album="L'Espiral d'Osona · Sessió 1"
@@ -54,6 +67,10 @@
 <section class="band band--soft band--player" aria-labelledby="p-meditacio">
   <div class="wrap">
     {{ player(d.meditacio, has_meditacio, aroot, heading='h2', hid='p-meditacio') }}
+    <div class="wa-ask">
+      <p class="wa-ask__q">{{ d.share.question }}</p>
+      <p class="actions">{{ wa_button(d, share_url) }}</p>
+    </div>
   </div>
 </section>
 
@@ -144,6 +161,14 @@
         <figcaption>{{ d.hara.diary_cite }}</figcaption>
       </figure>
     </div>
+  </div>
+</section>
+
+<section class="share share--pausa" aria-labelledby="p-compartir">
+  <div class="wrap">
+    <p class="band__kicker">{{ d.share.kicker }}</p>
+    <h2 id="p-compartir">{{ d.share.question }}</h2>
+    <p class="actions">{{ wa_button(d, share_url) }}</p>
   </div>
 </section>
 
