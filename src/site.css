@@ -856,3 +856,16 @@ main{padding-top:var(--topbar)}
 /* Negretes sobre fons fosc: blanques */
 .band--dark strong,.band--hara strong,.hara-box strong,.pagehead--ses strong{color:#fff}
 .band--hara .diary strong,.band--hara .player strong{color:var(--ink)}
+
+/* Bloc per compartir per WhatsApp (pàgina «Fer una pausa»): només pregunta i botó, en dos llocs */
+.wa-ask{max-width:700px;margin:34px auto 0;text-align:center}
+.wa-ask__q{margin:0;font-size:19px;line-height:1.5;color:var(--ink);text-wrap:balance}
+.wa-ask .actions,.share--pausa .actions{margin:16px 0 0;display:flex;justify-content:center}
+.share--pausa{text-align:center;padding:48px 0}
+.share--pausa .band__kicker{margin-bottom:10px}
+.share--pausa h2{text-wrap:balance;max-width:720px;margin-left:auto;margin-right:auto}
+@media (max-width:640px){
+  .wa-ask{margin-top:26px}
+  .wa-ask .btn,.share--pausa .btn{width:100%}
+  .share--pausa{padding:40px 0}
+}

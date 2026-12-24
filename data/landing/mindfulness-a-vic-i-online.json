@@ -2,8 +2,8 @@
   "slug": "mindfulness-a-vic-i-online",
   "page_title": "Mindfulness a Vic i online: una pausa guiada de 9 minuts",
   "description": "Una pausa guiada de 9 minuts en català per aprendre mindfulness a Vic i online: meditació amb àudio, la metàfora de l'autopista de nit, un conte de Hara i un curs gratuït.",
-  "og_title": "Mindfulness a Vic i online: una pausa guiada de 9 minuts",
-  "og_description": "Una pausa guiada de 9 minuts en català: meditació amb àudio, la metàfora de l'autopista de nit, un conte de Hara i un curs gratuït d'Atenció Plena.",
+  "og_title": "Aprèn a fer una pausa",
+  "og_description": "4 cursos de mindfulness gratuïts a partir de l'1 de gener.",
   "kicker": "L'Espiral d'Osona · Sessió 1",
   "h1": "Mindfulness a Vic i online:",
   "h1_em": "una pausa per fer-te present",
@@ -20,7 +20,7 @@
   },
   "start": {
     "kicker": "El punt de partida",
-    "title": "Per què ens costa tant ser presents?",
+    "title": "Per què ens costa tant estar presents?",
     "paragraphs": [
       "Vivim en una cultura ràpida i exigent. Entre la feina, la família, els estudis i les pantalles, la ment entra en <strong>\"pilot automàtic\"</strong>.",
       "Quan això passa, el cos és aquí, però la ment s'ha quedat atrapada en el passat o preocupada pel futur. Perdem la connexió amb nosaltres mateixos i amb allò que de debò ens importa."
@@ -180,5 +180,13 @@
     "book_href": "/contacte-2/",
     "wa_text": "Envia'ns un WhatsApp"
   },
-  "canonical_to": "curs-atencio-plena-40-dies/sessio-1-fer-una-pausa/"
+  "canonical_to": "curs-atencio-plena-40-dies/sessio-1-fer-una-pausa/",
+  "og_image": "og-fer-una-pausa-ca.jpg",
+  "og_alt": "Aprèn a fer una pausa. 4 cursos de Mindfulness gratuïts i en línia, a partir de l'1 de gener de 2027. Amb l'Aleix Boronat. L'Espiral, psicoteràpia i mindfulness.",
+  "share": {
+    "question": "Coneixes algú a qui li aniria bé fer una pausa?",
+    "kicker": "Comparteix",
+    "button": "Comparteix per WhatsApp",
+    "message": "T'envio això: una meditació curta i un conte per fer una pausa."
+  }
 }

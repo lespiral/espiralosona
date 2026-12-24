@@ -9,7 +9,7 @@
   <meta name="description" content="{{ page_description or site.description }}">
   {% if noindex %}<meta name="robots" content="noindex">{% endif %}
   {% if canonical %}<link rel="canonical" href="{{ canonical }}">
-  <meta property="og:url" content="{{ canonical }}">{% endif %}
+  <meta property="og:url" content="{{ og_url or canonical }}">{% endif %}
   <meta property="og:title" content="{{ og_title or page_title or site.name }}">
   <meta property="og:description" content="{{ og_description or page_description or site.description }}">
   <meta property="og:type" content="{% block og_type %}website{% endblock %}">
