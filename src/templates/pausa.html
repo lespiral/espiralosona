@@ -18,8 +18,8 @@
 <a class="btn btn--wa" href="https://wa.me/?text={{ (d.share.message ~ ' ' ~ url)|urlencode }}" target="_blank" rel="noopener">{{ icon('whatsapp') }} {{ d.share.button }}</a>
 {%- endmacro %}
 {# Un reproductor d'àudio (meditació o conte). Es controla amb src/site.js (cada «.player» és independent). #}
-{% macro player(p, has_audio, aroot, thumb=None, heading='h2', hid='') -%}
-<div class="player{% if not has_audio %} is-off{% endif %}" data-title="{{ p.title }}" data-noun="{{ p.noun }}" data-album="L'Espiral d'Osona · Sessió 1"
+{% macro player(p, has_audio, aroot, thumb=None, heading='h2', hid='', n=1) -%}
+<div class="player{% if not has_audio %} is-off{% endif %}" data-title="{{ p.title }}" data-noun="{{ p.noun }}" data-album="L'Espiral d'Osona · Sessió {{ n }}"
      data-end="Fi de {{ p.noun }}. Gràcies per escoltar." data-off="L'àudio estarà disponible molt aviat.">
   <div class="player__head">
     {% if thumb %}<img class="player__thumb" src="{{ aroot }}assets/img/{{ thumb }}" alt="" width="56" height="56" loading="lazy" decoding="async">
@@ -50,6 +50,9 @@
 </div>
 {%- endmacro %}
 {% block content %}
+{% set cur = d.day|default(1) %}
+{% set prev_d = dies.days[cur - 2] if cur > 1 else none %}
+{% set next_d = dies.days[cur] if cur < dies.days|length else none %}
 {# Pàgina «Fer una pausa» (mindfulness a Vic i online): data/landing/<adreça>.json. Components de les sessions i dels contes del curs de 40 dies. #}
 <section class="pagehead pagehead--ses">
   <div class="wrap pagehead__in reveal">
@@ -64,15 +67,7 @@
   </div>
 </section>
 
-<section class="band band--soft band--player" aria-labelledby="p-meditacio">
-  <div class="wrap">
-    {{ player(d.meditacio, has_meditacio, aroot, heading='h2', hid='p-meditacio') }}
-    <div class="wa-ask">
-      <p class="wa-ask__q">{{ d.share.question }}</p>
-      <p class="actions">{{ wa_button(d, share_url) }}</p>
-    </div>
-  </div>
-</section>
+
 
 <section class="band" aria-labelledby="p-inici">
   <div class="wrap">
@@ -91,6 +86,38 @@
         </div>
         {% endfor %}
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--soft band--player" aria-labelledby="p-meditacio">
+  <div class="wrap">
+    {{ player(d.meditacio, has_meditacio, aroot, heading='h2', hid='p-meditacio', n=d.day|default(1)) }}
+    <div class="wa-ask">
+      <p class="wa-ask__q">{{ d.share.question }}</p>
+      <p class="actions">{{ wa_button(d, share_url) }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="band band--white pnav" aria-labelledby="p-nav">
+  <div class="wrap wrap--narrow">
+    <div class="pnav__box">
+      <p class="band__kicker">{{ dies.label }}</p>
+      <h2 id="p-nav">{{ dies.title }}</h2>
+      {% for t in dies.paragraphs %}<p>{{ t }}</p>{% endfor %}
+      <nav class="pdays-wrap" aria-label="{{ dies.strip_label }}">
+        <ol class="pdays">
+          {% for dd in dies.days %}
+          <li{% if dd.n == cur %} class="is-cur"{% endif %}><a href="{{ root }}{{ dd.path }}/"{% if dd.n == cur %} aria-current="page"{% endif %}><span class="pdays__n">{{ dd.n }}</span><span class="pdays__t"><small>Dia {{ dd.n }}</small>{{ dd.name }}</span></a></li>
+          {% endfor %}
+        </ol>
+        <p class="pdays__now" aria-hidden="true">Dia {{ cur }} · {{ dies.days[cur - 1].name }}</p>
+      </nav>
+      <p class="actions">
+        {% if next_d %}<a class="btn btn--primary pnav__btn" href="{{ root }}{{ next_d.path }}/"><span>{{ dies.next_btn }}</span> <span aria-hidden="true">→</span> <span>Dia {{ next_d.n }} · {{ next_d.name }}</span></a>
+        {% else %}<a class="btn btn--primary pnav__btn" href="{{ d.curs.enroll_href }}" rel="noopener">{{ dies.last_btn }}</a>{% endif %}
+      </p>
     </div>
   </div>
 </section>
@@ -143,14 +170,14 @@
 </section>
 
 <section class="band band--hara" aria-labelledby="p-hara">
-  <img class="band--hara__bg" src="{{ aroot }}assets/img/{{ d.hara.image }}" alt="" width="1500" height="844" loading="lazy" decoding="async">
+  <img class="band--hara__bg" src="{{ aroot }}assets/img/{{ d.hara.image }}" alt="" width="{{ 1920 if d.hara.pos else 1500 }}" height="{{ 1080 if d.hara.pos else 844 }}" loading="lazy" decoding="async"{% if d.hara.pos %} style="--pos:{{ d.hara.pos }};--pos-m:{{ d.hara.pos_m }}"{% endif %}>
   <div class="wrap">
     <div class="band__head">
       <p class="band__kicker">{{ d.hara.kicker }}</p>
       <h2 class="band__title" id="p-hara">{{ d.hara.title }}</h2>
       
     </div>
-    {{ player(d.hara.player, has_conte, aroot, thumb=d.hara.image, heading='h3') }}
+    {{ player(d.hara.player, has_conte, aroot, thumb=d.hara.image, heading='h3', n=d.day|default(1)) }}
     <div class="hara-grid">
       <div class="hara-box">
         {% for t in d.hara.paragraphs %}<p>{{ t|rl(root) }}</p>{% endfor %}
@@ -171,6 +198,14 @@
     <p class="actions">{{ wa_button(d, share_url) }}</p>
   </div>
 </section>
+
+<nav class="pfoot" aria-label="{{ dies.foot_label }}">
+  <div class="wrap wrap--narrow pfoot__in">
+    {% if prev_d %}<p class="pfoot__prev">{{ dies.prev_text }}: <a href="{{ root }}{{ prev_d.path }}/">{{ prev_d.name }}</a></p>{% endif %}
+    {% if next_d %}<p class="pfoot__next">{{ dies.next_text }}: <a href="{{ root }}{{ next_d.path }}/">{{ next_d.name }}</a></p>
+    {% else %}<p class="pfoot__next"><a href="{{ d.curs.enroll_href }}" rel="noopener">{{ dies.last_btn }}</a></p>{% endif %}
+  </div>
+</nav>
 
 <section class="band" aria-labelledby="p-curs">
   <div class="wrap wrap--narrow">

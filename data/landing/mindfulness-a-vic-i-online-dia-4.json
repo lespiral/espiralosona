@@ -1,0 +1,195 @@
+{
+  "slug": "mindfulness-a-vic-i-online-dia-4",
+  "page_title": "Aprèn a tractar-te amb amabilitat",
+  "description": "Una pràctica guiada d'uns 14 minuts en català a Vic i en línia: meditació amb àudio, la metàfora del nen que aprèn a caminar, un conte de Hara i un curs gratuït.",
+  "og_title": "Aprèn a tractar-te amb amabilitat",
+  "og_description": "4 cursos de mindfulness gratuïts a partir de l'1 de gener.",
+  "kicker": "L'Espiral d'Osona · Sessió 4",
+  "h1": "Una actitud amable per",
+  "h1_em": "tractar-te com a un amic",
+  "lead": "El secret de la pràctica no és concentrar-se a la perfecció, sinó <strong>l'actitud amb què observes el que et passa</strong>: amb escalfor i amb un somriure interior.",
+  "breath_words": "Suavitza · Somriu · Acompanya",
+  "breath_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+  "meditacio": {
+    "title": "Una actitud amable",
+    "sub": "Pràctica guiada · Setmana 4 · Àudio en català · Narrat per l'Aleix",
+    "audio": "meditacio-4-una-actitud-amable.mp3",
+    "dur": "13:57",
+    "dur_iso": "PT13M57S",
+    "noun": "la pràctica guiada"
+  },
+  "start": {
+    "kicker": "El punt de partida",
+    "title": "Com et parles quan alguna cosa no surt com esperaves?",
+    "paragraphs": [
+      "És molt probable que la ment t'hagi xiuxiuejat coses com: \"Com puc fer-ho bé?\" o \"Em distrec tota l'estona, no dec ser bo meditant\". Si és així, la teva ment funciona amb total normalitat.",
+      "Solem jutjar-nos amb duresa i sentir que ens falta alguna cosa. Si portem aquesta veu crítica a la meditació, l'Atenció Plena pot convertir-se en un lloc més on sentir que fracassem."
+    ],
+    "vs": [
+      {
+        "tone": "auto",
+        "title": "El jutge interior",
+        "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2\"/></svg>",
+        "items": [
+          "Crítiques constants",
+          "Sensació de quedar-se curt",
+          "Sentir que fracasses, fins i tot meditant",
+          "Rigidesa"
+        ]
+      },
+      {
+        "tone": "plena",
+        "title": "Una actitud amable",
+        "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+        "items": [
+          "Interès i cura",
+          "L'escalfor d'un bon amic",
+          "Un somriure interior",
+          "Tornar a començar"
+        ]
+      }
+    ]
+  },
+  "metaphor": {
+    "kicker": "La metàfora d'avui",
+    "title": "El nen que aprèn a caminar",
+    "intro": "Imagina un nen petit que està aprenent a fer els seus primers passos.",
+    "steps": [
+      {
+        "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un nen petit que aprèn a caminar perd l'equilibri després de dos passos i es decanta cap a un costat. Unes ratlles de color corall marquen l'entrebanc.\"><defs><linearGradient id=\"g41\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g41)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><g fill=\"#0c2142\" stroke=\"#94bce8\" stroke-width=\"1\" opacity=\".5\"><ellipse cx=\"60\" cy=\"184\" rx=\"9\" ry=\"3.500\"/><ellipse cx=\"86\" cy=\"188\" rx=\"9\" ry=\"3.500\"/></g><g transform=\"rotate(-34 176 176)\"><path d=\"M170 146V176M182 146V176\" stroke=\"#c6daf2\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"164\" y=\"114\" width=\"24\" height=\"38\" rx=\"9\" fill=\"#e3edf9\"/><circle cx=\"176\" cy=\"102\" r=\"11\" fill=\"#e3edf9\"/><path d=\"M166 122 154 100M186 122 198 100\" stroke=\"#e3edf9\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g stroke=\"#ef6a5a\" stroke-width=\"2.600\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M120 106l-14-8M118 128l-16 0M126 84l-8-12\"/></g></svg>",
+        "title": "Dos passos i a terra",
+        "text": "Fa dos passos trontollant i <strong>cau de cul.</strong> És la manera natural d'aprendre una cosa nova."
+      },
+      {
+        "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Un adult somrient s'acosta al nen i li allarga la mà per ajudar-lo a aixecar-se. Un cor de color corall flota entre tots dos.\"><defs><linearGradient id=\"g42\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g42)\"/><rect y=\"176\" width=\"320\" height=\"24\" fill=\"#0c2142\"/><path d=\"M96 150V186M114 150V186\" stroke=\"#c6daf2\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M82 104Q84 86 100 84H112Q128 86 130 104L128 152Q106 160 84 152Z\" fill=\"#e3edf9\"/><circle cx=\"106\" cy=\"68\" r=\"15\" fill=\"#e3edf9\"/><path d=\"M99 72q7 7 14 0\" stroke=\"#1b4683\" stroke-width=\"2.200\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M124 104 196 132\" stroke=\"#e3edf9\" stroke-width=\"9\" stroke-linecap=\"round\"/><g transform=\"rotate(0 228 176)\"><path d=\"M222 146V176M234 146V176\" stroke=\"#c6daf2\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"216\" y=\"114\" width=\"24\" height=\"38\" rx=\"9\" fill=\"#e3edf9\"/><circle cx=\"228\" cy=\"102\" r=\"11\" fill=\"#e3edf9\"/><path d=\"M218 122 206 100M238 122 250 100\" stroke=\"#e3edf9\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><path d=\"M164 70c-6-9-18-3-14 6 3 6 14 12 14 12s11-6 14-12c4-9-8-15-14-6z\" fill=\"#ef6a5a\"/></svg>",
+        "title": "Amb tendresa, sense jutjar",
+        "text": "T'hi acostes, li somrius, l'animes i, si ho demana, l'ajudes a aixecar-se. <strong>No se't acudiria jutjar-lo ni renyar-lo</strong> per no dominar la tècnica a la primera."
+      },
+      {
+        "svg": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Una cara amb un somriure suau als ulls i als llavis, i un cor de color corall a sota. Unes etiquetes assenyalen ulls, llavis i cor.\"><defs><linearGradient id=\"g43\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1a34\"/><stop offset=\"1\" stop-color=\"#173a6b\"/></linearGradient></defs><rect width=\"320\" height=\"200\" fill=\"url(#g43)\"/><circle cx=\"160\" cy=\"88\" r=\"44\" fill=\"#e3edf9\"/><path d=\"M138 84q8-9 16 0M166 84q8-9 16 0\" stroke=\"#1b4683\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M141 104q19 17 38 0\" stroke=\"#1b4683\" stroke-width=\"3.200\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M160 168c-9-13-27-4-21 9 4 8 21 16 21 16s17-8 21-16c6-13-12-22-21-9z\" fill=\"#ef6a5a\"/><path d=\"M160 132v22\" stroke=\"#e3edf9\" stroke-width=\"2\" stroke-dasharray=\"2 4\" stroke-linecap=\"round\"/><g stroke=\"#94bce8\" stroke-width=\"1.200\" opacity=\".85\"><path d=\"M110 70H136M205 70H230M110 106H146\"/></g><g fill=\"#ef6a5a\"><circle cx=\"136\" cy=\"70\" r=\"2.800\"/><circle cx=\"205\" cy=\"70\" r=\"2.800\"/><circle cx=\"146\" cy=\"106\" r=\"2.800\"/></g><g font-family=\"Inter,system-ui,sans-serif\" font-size=\"11.5\" fill=\"#c6daf2\"><text x=\"66\" y=\"68\">ulls</text><text x=\"234\" y=\"74\">ulls</text><text x=\"64\" y=\"110\">llavis</text><text x=\"196\" y=\"176\">cor</text></g></svg>",
+        "title": "Un somriure per dins",
+        "text": "Però quan som nosaltres qui aprenem, solem estar lluny de ser amigables. Avui practiquem <strong>mirar la nostra vida interior amb l'escalfor d'un bon amic</strong>: un somriure als ulls, als llavis i al cor."
+      }
+    ],
+    "note": "Sempre que te'n recordis, i sobretot si et notes tens o jutjant-te, porta un somriure suau als ulls, a la boca i al cor."
+  },
+  "tools": {
+    "kicker": "Idees clau de la sessió",
+    "title": "El que es practica avui",
+    "intro": "Quatre idees senzilles per endur-te d'aquesta sessió.",
+    "cards": [
+      {
+        "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20.4 4.3 12.7a4.5 4.5 0 0 1 6.4-6.4L12 7.6l1.3-1.3a4.5 4.5 0 0 1 6.4 6.4z\"/></svg>",
+        "title": "El secret és l'actitud",
+        "text": "L'Atenció Plena no funciona si l'apliquem amb rigidesa. El gran benefici arriba quan ens relacionem amb el present de manera amistosa i càlida."
+      },
+      {
+        "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2\"/></svg>",
+        "title": "Deixar anar l'autojudici",
+        "text": "Reconèixer i deixar anar la sensació crònica de quedar-nos curts, el \"trànsit de la indignitat\", és un pas fonamental per viure amb més llibertat."
+      },
+      {
+        "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 14c1 1.500 2.500 2.200 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01\"/></svg>",
+        "title": "El poder d'un somriure interior",
+        "text": "Una simple intenció de suavitzar els ulls i dibuixar un lleuger somriure als llavis i al cor pot canviar l'atmosfera de la teva ment."
+      },
+      {
+        "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+        "title": "Somriure mentre fas el teu dia",
+        "text": "Mentre condueixes, treballes o parles amb algú, explora com és portar un somriure als ulls, a la boca i al cor."
+      }
+    ]
+  },
+  "hara": {
+    "kicker": "Un conte de Hara · Setmana 4",
+    "title": "Així ho porta Hara al seu dia a dia",
+    "image": "capcalera-conte-4-una-actitud-amable.jpg",
+    "pos": "26% 50%",
+    "pos_m": "23%",
+    "player": {
+      "title": "Una actitud amable",
+      "sub": "Conte en català · Setmana 4 · Narrat per l'Aleix",
+      "audio": "cuento-4-una-actitud-amable.mp3",
+      "dur": "8:02",
+      "dur_iso": "PT8M2S",
+      "noun": "el conte"
+    },
+    "diary_kicker": "Una frase del conte",
+    "diary": "\"Avui he après a ser amable amb mi mateixa. No és fàcil, però se sent com afluixar una mica la pressió.\"",
+    "diary_cite": "El que Hara escriu al seu diari. De \"Les 40 setmanes de Hara\", setmana 4: Actitud amable cap a un mateix (conte en català).",
+    "paragraphs": [
+      "Cada setmana del curs té <strong>un conte de Hara</strong>, on aprèn a portar el mindfulness al seu dia a dia.",
+      "Al conte, escoltaràs que a Hara li incomoda el tema de la sessió: sempre s'ha vist com una persona segura i optimista. Però en recordar un ensopec recent en una excursió, reconeix una veueta que la castiga.",
+      "Seguint la guia de Laia, es pregunta què diria a la seva germana si hagués comès aquell error. En adreçar-se aquestes mateixes paraules, <strong>les seves espatlles s'afluixen.</strong>",
+      "L'endemà, quan la seva mare li fa una crítica a la botiga, Hara no es defensa ni fuig: \"És cert. Potser he fet més del que podia gestionar. Estic aprenent a repartir millor el meu temps.\""
+    ]
+  },
+  "curs": {
+    "kicker": "Si vols continuar",
+    "title": "Aquesta pràctica és la sessió 4 d'un curs gratuït",
+    "text": "El grup de gener són quatre cursos seguits, en línia i en català: 101 sessions, de l'1 de gener a l'11 d'abril de 2027, amb una sessió nova cada dia a les 9 h. T'hi apuntes amb el correu, el telèfon mòbil i la comarca, i entres des del navegador o amb l'app gratuïta de Thinkific.",
+    "list": [
+      [
+        "Curs introductori de Mindfulness (gestió psicoemocional)",
+        "1 de gener – 9 de febrer"
+      ],
+      [
+        "Deslliurar-se de creences i patrons de pensament negatius",
+        "10 de febrer – 5 de març"
+      ],
+      [
+        "Por, ansietat i Mindfulness (gestió psicoemocional)",
+        "6 – 26 de març"
+      ],
+      [
+        "Transformar el patiment amb Mindfulness (gestió psicoemocional)",
+        "27 de març – 11 d'abril"
+      ]
+    ],
+    "enroll_text": "Inscripció gratuïta",
+    "enroll_href": "https://espiral-elara-social.thinkific.com/enroll/3982214",
+    "group_text": "Veure els quatre cursos d'Osona",
+    "group_href": "/atencio-plena-grup-gener-2027/",
+    "quick_text": "Els 4 cursos són gratuïts i en català. Comencen l'1 de gener."
+  },
+  "whatsapp": {
+    "title": "Més eines a la comunitat de WhatsApp",
+    "paragraphs": [
+      "Una comunitat privada, opcional. Qui s'apunta als cursos pot entrar a una comunitat de WhatsApp amb més eines per al dia a dia, com els contes de Hara en àudio. Només publiquem nosaltres i ningú veu qui hi és.",
+      "L'enllaç per entrar-hi el trobaràs dins del curs, a Thinkific."
+    ],
+    "care": "Els cursos són una pràctica personal i no substitueixen la psicoteràpia."
+  },
+  "acomp": {
+    "title": "Si vols acompanyament, som a Vic",
+    "text": "L'Espiral d'Osona és un espai de psicoteràpia i mindfulness al centre de Vic. Hi trobaràs psicòlegs, terapeutes humanistes i mentors de mindfulness, en persona o en línia.",
+    "links": [
+      {
+        "text": "Psicòleg a Vic: psicoteràpia per a adults",
+        "href": "/psicoleg-vic/"
+      },
+      {
+        "text": "Teràpia de parella a Vic, Osona i en línia",
+        "href": "/terapia-de-parella-a-vic-osona-i-on-line/"
+      },
+      {
+        "text": "Mentoria en mindfulness",
+        "href": "/mentoria-en-mindfulness/"
+      }
+    ],
+    "book_text": "Demana hora",
+    "book_href": "/contacte-2/",
+    "wa_text": "Envia'ns un WhatsApp"
+  },
+  "canonical_to": "curs-atencio-plena-40-dies/sessio-4-una-actitud-amable/",
+  "og_image": "og-pausa-4-una-actitud-amable.jpg",
+  "og_alt": "Aprèn a tractar-te amb amabilitat. 4 cursos de Mindfulness gratuïts i en línia, a partir de l'1 de gener de 2027. Amb l'Aleix Boronat. L'Espiral, psicoteràpia i mindfulness.",
+  "share": {
+    "question": "Coneixes algú que és molt dur amb si mateix?",
+    "kicker": "Comparteix",
+    "button": "Comparteix per WhatsApp",
+    "message": "T'envio això: una meditació guiada i un conte per tractar-te amb amabilitat."
+  },
+  "day": 4,
+  "path": "mindfulness-a-vic-i-online/actitud-amable"
+}

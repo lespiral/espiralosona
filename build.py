@@ -398,6 +398,10 @@ EXTRA_SITEMAPS["sitemap-sessions.xml"] = ([(SITE_URL + s["path"] + "/", s["es_ur
 EXTRA_SITEMAPS["sitemap-contes.xml"] = ([(SITE_URL + CONTE_DIR + "/", None)] + [(SITE_URL + c["path"] + "/", None) for c in contes], False)
 SPECIAL_URLS = {u for urls, _ in EXTRA_SITEMAPS.values() for u, _x in urls}
 
+# Les 5 pràctiques enllaçades entre elles (dies 1 a 5): textos del bloc de navegació i adreça de cada dia
+PAUSA_DIES = json.loads((DATA / "pausa-dies.json").read_text(encoding="utf-8"))
+_dies_paths = {d["n"]: d["path"] for d in PAUSA_DIES["days"]}
+
 # Pàgines «Fer una pausa» (data/landing/<adreça>.json → /<adreça>/): meditació guiada amb reproductor, infografia, conte de Hara i curs gratuït
 for _f in sorted((DATA / "landing").glob("*.json")) if (DATA / "landing").exists() else []:
     try:
@@ -408,10 +412,14 @@ for _f in sorted((DATA / "landing").glob("*.json")) if (DATA / "landing").exists
     if _d.get("slug") != _f.stem:
         errors.append(f"{_f.relative_to(ROOT)}: el camp slug ({_d.get('slug')}) ha de ser igual que el nom del fitxer")
         continue
-    if _d["slug"] in slugs or _d["slug"] in {a["slug"] for a in articles} or _d["slug"] in (SESS_DIR, CONTE_DIR):
-        errors.append(f"{_f.relative_to(ROOT)}: ja hi ha una pàgina amb l'adreça /{_d['slug']}/")
+    _path = _d.get("path", _d["slug"])   # adreça real (pot ser dins d'una altra carpeta); el slug és només el nom del fitxer
+    if _path in slugs or _path in {a["slug"] for a in articles} or _path in (SESS_DIR, CONTE_DIR):
+        errors.append(f"{_f.relative_to(ROOT)}: ja hi ha una pàgina amb l'adreça /{_path}/")
         continue
-    _url = SITE_URL + _d["slug"] + "/"
+    if _d.get("day") and _dies_paths.get(_d["day"]) != _path:
+        errors.append(f"{_f.relative_to(ROOT)}: l'adreça ({_path}) no coincideix amb la del dia {_d['day']} a data/pausa-dies.json ({_dies_paths.get(_d['day'])})")
+        continue
+    _url = SITE_URL + _path + "/"
     _med, _hp = _d["meditacio"], _d["hara"]["player"]
     _has_med, _has_con = (SRC / "audio" / _med["audio"]).exists(), (SRC / "audio" / _hp["audio"]).exists()
     if not _has_med or not _has_con:
@@ -429,12 +437,12 @@ for _f in sorted((DATA / "landing").glob("*.json")) if (DATA / "landing").exists
         {"@type": "ListItem", "position": 2, "name": _d["page_title"], "item": _url}]}
     if not (IMG / _d["og_image"]).exists():
         errors.append(f"{_f.relative_to(ROOT)}: falta la imatge src/img/{_d['og_image']}")
-    html = render("pausa.html", _d["slug"], _d["slug"], section=_d["slug"], page_title=_d["page_title"], page_description=_d["description"],
-                  og_title=_d["og_title"], og_description=_d["og_description"], og_url=_url, og_image_url=SITE_URL + "assets/img/" + _d["og_image"], share_url=_url, d=_d, canonical_to=_d.get("canonical_to"), curs=CURS, has_meditacio=_has_med, has_conte=_has_con,
+    html = render("pausa.html", _path, _path, section=_path, page_title=_d["page_title"], page_description=_d["description"],
+                  og_title=_d["og_title"], og_description=_d["og_description"], og_url=_url, og_image_url=SITE_URL + "assets/img/" + _d["og_image"], share_url=_url, d=_d, dies=PAUSA_DIES, canonical_to=_d.get("canonical_to"), curs=CURS, has_meditacio=_has_med, has_conte=_has_con,
                   jsonld_page=_ld(_page_ld), jsonld_breadcrumbs=_ld(_bc))
-    NEW_PAGES.append((_d["slug"], html))
+    NEW_PAGES.append((_path, html))
     pending += html.count("[PENDENT]")
-    LANDING_SLUGS.append(_d["slug"])
+    LANDING_SLUGS.append(_path)
 
 # Textos legals (data/legal.json): avís legal, política de privacitat i política de galetes
 _legal = json.loads((DATA / "legal.json").read_text(encoding="utf-8"))

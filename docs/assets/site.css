@@ -818,7 +818,7 @@ main{padding-top:var(--topbar)}
 .player__head h3{color:#fff;font-size:clamp(22px,2.6vw,28px)}
 .player__thumb{flex:none;width:56px;height:56px;border-radius:12px;object-fit:cover;object-position:68% 50%;border:1px solid rgba(255,255,255,.35)}
 .band--hara{position:relative;overflow:hidden;isolation:isolate;background:#0c2040;color:var(--c100)}
-.band--hara__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%;z-index:-2}
+.band--hara__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos,68% 50%);z-index:-2}
 .band--hara::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,32,64,.82) 0%,rgba(12,32,64,.58) 40%,rgba(12,32,64,.80) 100%)}
 .band--hara .band__title{color:#fff}
 .band--hara .band__title::after{background:var(--c400)}
@@ -868,4 +868,47 @@ main{padding-top:var(--topbar)}
   .wa-ask{margin-top:26px}
   .wa-ask .btn,.share--pausa .btn{width:100%}
   .share--pausa{padding:40px 0}
+}
+
+/* Enquadrament de la capçalera del conte al mòbil (pàgines dels dies 2 a 5) */
+@media (max-width:640px){
+  .band--hara__bg{object-position:var(--pos-m,var(--pos,68% 50%))}
+}
+
+/* Les 5 pràctiques enllaçades entre elles: bloc de navegació sota la meditació i línia petita al final */
+.pnav{padding:56px 0}
+.pnav__box{background:var(--c50);border:1px solid var(--c100);border-radius:22px;padding:40px 32px;text-align:center}
+.pnav__box .band__kicker{margin-bottom:10px}
+.pnav__box h2{text-wrap:balance;max-width:620px;margin:0 auto 18px}
+.pnav__box p{max-width:600px;margin:0 auto 10px}
+.pdays-wrap{margin:30px auto 8px}
+.pdays{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;position:relative}
+.pdays::before{content:"";position:absolute;left:10%;right:10%;top:22px;height:2px;background:var(--c200,#c6daf2);z-index:0}
+.pdays li{position:relative;z-index:1}
+.pdays a{display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;color:var(--ink);padding:0 4px;border-radius:12px}
+.pdays__n{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#fff;border:2px solid var(--c300);color:var(--c800);font-weight:600;font-size:17px;transition:background .15s,color .15s,border-color .15s}
+.pdays a:hover .pdays__n{border-color:var(--c700)}
+.pdays__t{font-size:15px;line-height:1.3;text-wrap:balance}
+.pdays__t small{display:block;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.pdays .is-cur .pdays__n{background:var(--c700);border-color:var(--c700);color:#fff}
+.pdays .is-cur .pdays__t{font-weight:600;color:var(--c800)}
+.pdays__now{display:none}
+.pnav__box .actions{max-width:none;margin:26px 0 0;display:flex;justify-content:center}
+.pnav__btn{text-align:center;flex-wrap:wrap;justify-content:center;gap:4px 8px;height:auto;min-height:48px;line-height:1.35;padding-top:12px;padding-bottom:12px}
+.pfoot{padding:26px 0;border-top:1px solid var(--c100);border-bottom:1px solid var(--c100);background:var(--paper);font-size:15.5px}
+.pfoot__in{display:flex;justify-content:space-between;gap:12px 28px;flex-wrap:wrap}
+.pfoot p{margin:0;color:var(--muted)}
+.pfoot__next{margin-left:auto;text-align:right}
+.pfoot a{font-weight:600;color:var(--c700)}
+@media (max-width:640px){
+  .pnav{padding:40px 0}
+  .pnav__box{padding:30px 18px;border-radius:18px}
+  .pdays{gap:0}
+  .pdays::before{top:21px}
+  .pdays__n{width:42px;height:42px}
+  .pdays__t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .pdays__now{display:block;margin:14px 0 0;font-weight:600;color:var(--c800);font-size:16px}
+  .pnav__btn{width:100%}
+  .pfoot__in{flex-direction:column}
+  .pfoot__next{margin-left:0;text-align:left}
 }

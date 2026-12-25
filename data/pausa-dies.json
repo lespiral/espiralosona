@@ -1,0 +1,22 @@
+{
+ "label": "Després de la meditació",
+ "title": "Aquesta pàgina encara té un conte i una metàfora",
+ "paragraphs": [
+  "T'ajudaran a integrar millor la pràctica que acabes de fer.",
+  "Si vols, segueix baixant per veure la metàfora i escoltar el conte.",
+  "O, si vols, pots passar a una altra pràctica. Te n'oferim ara 5. Al curs en trobaràs moltes més."
+ ],
+ "strip_label": "Les 5 pràctiques",
+ "next_btn": "Passar ja a l'altra pràctica",
+ "last_btn": "Continua amb els 4 cursos gratuïts",
+ "foot_label": "Dia anterior i dia següent",
+ "prev_text": "Dia anterior",
+ "next_text": "Dia següent",
+ "days": [
+  {"n": 1, "name": "Fer una pausa", "path": "mindfulness-a-vic-i-online"},
+  {"n": 2, "name": "Relaxació conscient", "path": "mindfulness-a-vic-i-online/relaxacio-conscient"},
+  {"n": 3, "name": "Tornant als sentits", "path": "mindfulness-a-vic-i-online/tornar-als-sentits"},
+  {"n": 4, "name": "Una actitud amable", "path": "mindfulness-a-vic-i-online/actitud-amable"},
+  {"n": 5, "name": "Atenció a la respiració", "path": "mindfulness-a-vic-i-online/atencio-a-la-respiracio"}
+ ]
+}
