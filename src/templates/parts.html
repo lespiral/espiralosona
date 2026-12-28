@@ -324,12 +324,18 @@
           </label>
           <p class="cform__error" id="cf-privacitat-error" data-msg="Marca la casella de privacitat per poder enviar." hidden></p>
         </div>
-        {% if f.info %}<div class="cform__field">
+        <div class="cform__field">
+          <label class="cform__check" for="cf-butlleti">
+            <input id="cf-butlleti" type="checkbox" value="1" data-brevo="{{ f.butlleti_url }}" data-ok="{{ f.butlleti_ok }}">
+            <span>{{ f.butlleti|replace('{root}', root)|safe }}</span>
+          </label>
+        </div>
+        <div class="cform__field">
           <label class="cform__check" for="cf-novetats">
             <input id="cf-novetats" name="novetats" type="checkbox" value="1">
-            <span>{{ f.info }} <span class="cform__opt">(opcional)</span></span>
+            <span>{{ f.ofertes|replace('{root}', root)|safe }}</span>
           </label>
-        </div>{% endif %}
+        </div>
         <p class="cform__status" aria-live="polite"></p>
         <button class="btn btn--primary cform__send" type="submit" disabled>Envia el missatge</button>
         <p class="cform__legal">{{ f.note|replace('{root}', root)|safe }}</p>

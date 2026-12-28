@@ -14,6 +14,7 @@ from urllib.parse import urlparse, parse_qs
 ROOT = Path(__file__).resolve().parent.parent
 PORT = 8766
 ENDPOINT = "https://servei-simulat.invalid/exec"
+BREVO = "https://brevo-simulat.invalid/serve"
 
 
 class Quiet(SimpleHTTPRequestHandler):
@@ -26,7 +27,7 @@ def prepara(tmp):
     shutil.copytree(ROOT, repo, ignore=shutil.ignore_patterns(".git", "docs", "captures"))
     f = repo / "data" / "site.json"
     site = json.loads(f.read_text(encoding="utf-8"))
-    site["form"].update(endpoint=ENDPOINT, visible=True)
+    site["form"].update(endpoint=ENDPOINT, butlleti_url=BREVO, visible=True)
     f.write_text(json.dumps(site, ensure_ascii=False), encoding="utf-8")
     subprocess.run([sys.executable, "build.py"], cwd=repo, check=True, stdout=subprocess.DEVNULL)
     return repo
@@ -48,6 +49,7 @@ async def main(shots, repo):
         for name, w, h, mobile in [("ordinador", 1440, 900, False), ("mobil", 390, 844, True)]:
             print(name)
             sent, answer = [], {"body": {"ok": True}}
+            brevo = []
 
             async def route(r):
                 url = r.request.url
@@ -57,6 +59,9 @@ async def main(shots, repo):
                         return await r.abort()
                     return await r.fulfill(status=200, content_type="application/json",
                                            headers={"Access-Control-Allow-Origin": "*"}, body=json.dumps(answer["body"]))
+                if url == BREVO:
+                    brevo.append(parse_qs(r.request.post_data or "", keep_blank_values=True))
+                    return await r.fulfill(status=200, body="")
                 if urlparse(url).hostname in ("localhost", "127.0.0.1"):
                     return await r.continue_()
                 return await r.abort()
@@ -87,15 +92,17 @@ async def main(shots, repo):
 
             pg = await obre()
             await foto(pg, "1-buit")
-            check(not await pg.is_checked("#cf-privacitat") and not await pg.is_checked("#cf-novetats"), "les dues caselles surten sense marcar")
-            check(await pg.get_attribute("#cf-novetats", "required") is None, "la casella d'informació no és obligatòria")
+            check(not any([await pg.is_checked(i) for i in ("#cf-privacitat", "#cf-butlleti", "#cf-novetats")]), "les tres caselles surten sense marcar")
+            check(await pg.get_attribute("#cf-novetats", "required") is None, "la casella d'ofertes no és obligatòria")
+            check(await pg.get_attribute("#cf-butlleti", "required") is None, "la casella del butlletí no és obligatòria")
+            check(await pg.locator('label[for=cf-butlleti] a[href="../politica-de-privacitat/"]').count() == 1 and await pg.locator('label[for=cf-novetats] a[href="../politica-de-privacitat/"]').count() == 1, "les caselles opcionals enllacen la política")
             check(await pg.locator('.cform__legal a[href="../politica-de-privacitat/"]').count() == 1 and await pg.locator('label[for=cf-privacitat] a[href="../politica-de-privacitat/"]').count() == 1, "enllaços a la política de privacitat")
             await pg.screenshot(path=str(shots / f"0-pagina-{name}.png"), full_page=True,
                                 style=".topbar{position:absolute}.wa-float{display:none}.js .reveal{opacity:1;transform:none;transition:none}")
             await pg.click(".cform__send")
             check(await pg.locator("[aria-invalid=true]").count() == 5, "en blanc: 5 camps marcats")
             check(await pg.evaluate("document.activeElement.id") == "cf-nom", "el focus va al primer camp erroni")
-            check(not sent, "en blanc no s'envia res")
+            check(not sent and not brevo, "en blanc no s'envia res")
             await foto(pg, "2-errors")
             await omple(pg)
             await pg.fill("#cf-email", "prova@exemple")
@@ -142,7 +149,8 @@ async def main(shots, repo):
             print("        camps enviats:", ", ".join(sorted(d)))
             check(await pg.locator(".cform").is_hidden() and await pg.evaluate("document.activeElement.classList.contains('cform__done')"), "èxit: substitueix el formulari i rep el focus")
             check(await pg.evaluate("localStorage.length + sessionStorage.length + document.cookie.length") == 0, "no es desa res al navegador")
-            check("novetats" not in d, "sense marcar la casella d'informació, no s'envia")
+            check("novetats" not in d, "sense marcar la casella d'ofertes, no s'envia")
+            check(not brevo, "sense marcar el butlletí, res va a Brevo (tampoc amb errors)")
             await foto(pg, "4-enviat")
             await pg.close()
 
@@ -153,6 +161,26 @@ async def main(shots, repo):
             await pg.click(".cform__send")
             await pg.wait_for_selector(".cform__done:not([hidden])", timeout=8000)
             check(sent[0].get("novetats") == ["1"], "amb la casella marcada s'envia novetats=1")
+            check(not brevo, "només ofertes: res va a Brevo")
+            await pg.close()
+
+            sent.clear()
+            pg = await obre()
+            await omple(pg)
+            await pg.check("#cf-butlleti")
+            answer["body"] = {"ok": False, "error": "servidor"}
+            await pg.click(".cform__send")
+            await pg.wait_for_function("document.querySelector('.cform__status').textContent", timeout=8000)
+            await pg.wait_for_timeout(300)
+            check(not brevo, "butlletí marcat però el missatge falla: res va a Brevo")
+            answer["body"] = {"ok": True}
+            await pg.click(".cform__send")
+            await pg.wait_for_selector(".cform__done:not([hidden])", timeout=8000)
+            await pg.wait_for_timeout(300)
+            check(len(brevo) == 1 and brevo[0].get("EMAIL") == ["prova@exemple.cat"] and sorted(brevo[0]) == ["EMAIL", "OPT_IN", "email_address_check", "locale"], f"a Brevo només hi va el correu: {brevo}")
+            check("cf-butlleti" not in sent[-1] and "novetats" not in sent[-1], "el butlletí no va a l'Apps Script")
+            check("confirmar l'alta" in await pg.inner_text(".cform__done"), "avís del correu de confirmació del butlletí")
+            await foto(pg, "5-enviat-amb-butlleti")
             await pg.close()
 
             pg = await obre()

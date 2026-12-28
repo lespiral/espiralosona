@@ -95,6 +95,11 @@
         if (el.getAttribute('aria-invalid') && valid(el)) mark(el, true);
       });
     });
+    // Butlletí (casella opcional): només el correu, al formulari públic de Brevo. No es pot llegir la resposta; Brevo envia el correu de confirmació.
+    function subscribe(url, mail) {
+      var body = new URLSearchParams({ EMAIL: mail, OPT_IN: '1', email_address_check: '', locale: 'en' });
+      fetch(url, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, body: body }).catch(function () {});
+    }
     function fail(code) {
       busy = false;
       send.disabled = false;
@@ -136,6 +141,11 @@
             if (!res || res.ok !== true) { fail(res && res.error); return; }
             form.hidden = true;
             done.textContent = 'Missatge enviat. T\u2019hem enviat un correu de confirmació a ' + mail + '. Si no el veus, mira la carpeta de correu brossa.';
+            var news = form.querySelector('#cf-butlleti');
+            if (news && news.checked) {
+              subscribe(news.getAttribute('data-brevo'), mail);
+              done.textContent += ' ' + news.getAttribute('data-ok');
+            }
             done.hidden = false;
             done.focus();
           })

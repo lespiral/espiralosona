@@ -6,7 +6,10 @@
     "web": "espiralosona.com",
     "endpoint": "https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec",
     "privacy": "He llegit i accepto la <a href=\"{root}politica-de-privacitat/\" target=\"_blank\" rel=\"noopener\">política de privacitat</a>.",
-    "info": "Vull rebre per correu informació de cursos i activitats de L'Espiral - Elara Social. Pot incloure descomptes, accés preferent a cursos i recursos gratuïts. Em puc donar de baixa quan vulgui.",
+    "butlleti": "Vull rebre per correu el butlletí de L'Espiral - Elara Social, amb articles i activitats (com a màxim un correu a la setmana). <a href=\"{root}politica-de-privacitat/\" target=\"_blank\" rel=\"noopener\">Política de privacitat</a>",
+    "butlleti_url": "https://c0c05098.sibforms.com/v2/serve/MUIFAGaFR6V7yFVfIwqpxWw2DaPJRZVae1JEAr5Ggumlp-H09-QT9qUTXCcBeBNXPvxxG_yo_jqREmXVWaj5fXMs2vHUZxUyIm6GTioOe5eli58BrugRhhKIyMLft_xn9bs0gyrqC3w7zMXHjxmp84qXHccNQ1Egw_uzSrcebydqoKSl9Qo5O49CHCtxRRMK0aKlw-KCK4Wv4YsgNg==",
+    "butlleti_ok": "Per al butlletí rebràs, a part, un correu per confirmar l'alta. Si no t'arriba, escriu-nos a lespiral@lespiral.cat.",
+    "ofertes": "Vull rebre ofertes de cursos i activitats de L'Espiral - Elara Social per correu o WhatsApp. <a href=\"{root}politica-de-privacitat/\" target=\"_blank\" rel=\"noopener\">Política de privacitat</a>",
     "note": "Fem servir les teves dades per respondre't per correu i, si cal, per telèfon o WhatsApp. Més informació i els teus drets a la <a href=\"{root}politica-de-privacitat/\" target=\"_blank\" rel=\"noopener\">Política de privacitat</a>."
   },
   "publish": {"url": "https://espiralosona.com/", "index": true},
