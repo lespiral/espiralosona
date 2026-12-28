@@ -1,0 +1,33 @@
+{# Bloc del butlletí al final de cada article. Textos: data/site.json → "butlleti_bloc"; adreça de Brevo: "form" → "butlleti_url" (la mateixa del formulari de contacte).
+   De Brevo no es carrega res: només s'hi connecta en prémer el botó (site.js) o en clicar un enllaç. #}
+{% set t = site.butlleti_bloc %}{% set url = site.form.butlleti_url %}
+<section class="nl wrap" aria-labelledby="nl-titol">
+  <div class="nl__card" data-butlleti data-brevo="{{ url }}">
+    <p class="nl__eyebrow">{{ t.avantitol }}</p>
+    <div class="nl__ask">
+      <h2 class="nl__title" id="nl-titol">{{ t.titol }}</h2>
+      <p>{{ t.text }}</p>
+      <p class="nl__nojs"><a href="{{ url }}" target="_blank" rel="noopener">{{ t.sense_js }} ↗</a></p>
+      <form class="nl__form" novalidate hidden>
+        <div class="nl__field">
+          <label class="nl__label" for="nl-email">{{ t.camp }}</label>
+          <input id="nl-email" type="email" autocomplete="email" required data-error="{{ t.error_correu }}">
+          <p class="cform__error" id="nl-email-error" hidden></p>
+        </div>
+        <div class="nl__field">
+          <label class="nl__check" for="nl-consent"><input id="nl-consent" type="checkbox" value="1" required data-error="{{ t.error_casella }}"><span>{{ t.casella }}</span></label>
+          <p class="cform__error" id="nl-consent-error" hidden></p>
+        </div>
+        <div class="cform__trap" aria-hidden="true"><label for="nl-web">Web</label><input id="nl-web" name="web_nl" type="text" tabindex="-1" autocomplete="off"></div>
+        <p class="nl__status" aria-live="polite"><span hidden>{{ t.error_enviament }} <a href="{{ url }}" target="_blank" rel="noopener">{{ t.error_enllac }} ↗</a></span></p>
+        <button class="btn btn--outline nl__send" type="submit" data-sending="{{ t.enviant }}">{{ t.boto }}</button>
+      </form>
+      <p class="nl__legal">{{ t.legal }} <a href="{{ root }}politica-de-privacitat/">Política de privacitat</a></p>
+    </div>
+    <div class="nl__done" hidden>
+      <h2 class="nl__title" tabindex="-1">{{ t.fet_titol }}</h2>
+      <p data-text="{{ t.fet_text }}"></p>
+      <p><a href="{{ url }}" target="_blank" rel="noopener">{{ t.fet_enllac }} ↗</a></p>
+    </div>
+  </div>
+</section>

@@ -60,6 +60,55 @@
     });
   });
   // Formulari de contacte: envia al servei (Google Apps Script) i només diu que ha anat bé si respon {ok:true}. No desa res al navegador.
+  // Alta al butlletí: només el correu, al formulari públic de Brevo. No es pot llegir la resposta; Brevo envia el correu de confirmació.
+  function subscribe(url, mail) {
+    var body = new URLSearchParams({ EMAIL: mail, OPT_IN: '1', email_address_check: '', locale: 'en' });
+    return fetch(url, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, body: body });
+  }
+  // Bloc del butlletí al final dels articles: fins que no es prem el botó no es connecta a Brevo. No desa res al navegador.
+  Array.prototype.forEach.call(document.querySelectorAll('[data-butlleti]'), function (box) {
+    var form = box.querySelector('form'), send = box.querySelector('.nl__send'), fail = box.querySelector('.nl__status span');
+    var mail = box.querySelector('#nl-email'), ok = box.querySelector('#nl-consent'), label = send.textContent, busy = false;
+    box.querySelector('.nl__nojs').hidden = true;
+    form.hidden = false;
+    function valid(el) { return el.type === 'checkbox' ? el.checked : /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(el.value.trim()); }
+    function mark(el, good) {
+      var e = box.querySelector('#' + el.id + '-error');
+      e.hidden = good;
+      e.textContent = good ? '' : el.getAttribute('data-error');
+      if (good) { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); }
+      else { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', e.id); }
+    }
+    [mail, ok].forEach(function (el) {
+      el.addEventListener(el === ok ? 'change' : 'input', function () { if (el.getAttribute('aria-invalid') && valid(el)) mark(el, true); });
+    });
+    function done(address) {
+      var d = box.querySelector('.nl__done'), p = d.querySelector('[data-text]');
+      p.textContent = p.getAttribute('data-text').replace('{correu}', function () { return address; });
+      box.querySelector('.nl__ask').hidden = true;
+      d.hidden = false;
+      d.querySelector('h2').focus();
+    }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (busy) return;
+      fail.hidden = true;
+      var first = null;
+      [mail, ok].forEach(function (el) { var good = valid(el); mark(el, good); if (!good && !first) first = el; });
+      if (first) { first.focus(); return; }
+      var address = mail.value.trim();
+      if (box.querySelector('#nl-web').value) return done(address);   // camp trampa: no s'envia res
+      busy = true;
+      send.setAttribute('aria-disabled', 'true');
+      send.textContent = send.getAttribute('data-sending');
+      subscribe(box.getAttribute('data-brevo'), address).then(function () { done(address); }, function () {
+        busy = false;
+        send.removeAttribute('aria-disabled');
+        send.textContent = label;
+        fail.hidden = false;
+      });
+    });
+  });
   var loadedAt = Date.now();
   Array.prototype.forEach.call(document.querySelectorAll('[data-contact-form]'), function (form) {
     var send = form.querySelector('.cform__send');
@@ -95,11 +144,6 @@
         if (el.getAttribute('aria-invalid') && valid(el)) mark(el, true);
       });
     });
-    // Butlletí (casella opcional): només el correu, al formulari públic de Brevo. No es pot llegir la resposta; Brevo envia el correu de confirmació.
-    function subscribe(url, mail) {
-      var body = new URLSearchParams({ EMAIL: mail, OPT_IN: '1', email_address_check: '', locale: 'en' });
-      fetch(url, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, body: body }).catch(function () {});
-    }
     function fail(code) {
       busy = false;
       send.disabled = false;
@@ -143,7 +187,7 @@
             done.textContent = 'Missatge enviat. T\u2019hem enviat un correu de confirmació a ' + mail + '. Si no el veus, mira la carpeta de correu brossa.';
             var news = form.querySelector('#cf-butlleti');
             if (news && news.checked) {
-              subscribe(news.getAttribute('data-brevo'), mail);
+              subscribe(news.getAttribute('data-brevo'), mail).catch(function () {});
               done.textContent += ' ' + news.getAttribute('data-ok');
             }
             done.hidden = false;

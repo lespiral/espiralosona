@@ -25,6 +25,7 @@
     {% endfor %}
   </div>
 </article>
+{% if site.form.butlleti_url %}{% include "butlleti.html" %}{% endif %}
 {% set others = articles|rejectattr("slug", "equalto", article.slug)|list %}
 {% if others %}
 <section class="band band--soft" aria-labelledby="h-altres">
