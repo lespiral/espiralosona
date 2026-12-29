@@ -122,7 +122,7 @@
 
     {% if s.type == 'text' %}
       {% set pars = s.paragraphs or [] %}
-      <div class="prose{% if s.image %} prose--split{% if s.reverse %} prose--reverse{% endif %}{% endif %}">
+      <div class="prose{% if s.center %} prose--center{% endif %}{% if s.image %} prose--split{% if s.reverse %} prose--reverse{% endif %}{% endif %}">
         <div class="prose__text reveal">
           {% if split and (s.title or s.kicker) %}<div class="band__head band__head--left">{% if s.kicker %}<p class="band__kicker">{{ s.kicker|cap }}</p>{% endif %}{% if s.title %}<h2 class="band__title" id="h-{{ s.id }}">{{ s.title }}</h2>{% endif %}{% if s.intro %}<p class="band__intro">{{ s.intro }}</p>{% endif %}</div>{% endif %}
           {% if s.subtitle %}<h3 class="prose__h">{{ s.subtitle }}</h3>{% endif %}
@@ -363,6 +363,7 @@
     {% endif %}
 
     {% if s.buttons and s.type != 'cta' %}<p class="actions">{% for b in s.buttons %}{{ button(b, root, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>{% endif %}
+    {% for p in s.foot or [] %}<p class="foot">{{ p|safe }}</p>{% endfor %}
     {% endif %}
   </div>
 </section>

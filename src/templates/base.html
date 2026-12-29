@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {# «js»: els blocs poden aparèixer suaument (src/site.js). Si site.js no arriba a carregar, al cap de 4 s es treu i tot es veu quiet. #}
   <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.espiralMoviment)document.documentElement.classList.remove("js")},4000)</script>
-  <title>{% if page_title %}{{ page_title }} · {% endif %}{{ site.name }}</title>
+  <title>{% if page is defined and page.full_title %}{{ page.full_title }}{% else %}{% if page_title %}{{ page_title }} · {% endif %}{{ site.name }}{% endif %}</title>
   <meta name="description" content="{{ page_description or site.description }}">
   {% if noindex %}<meta name="robots" content="noindex">{% endif %}
   {% if canonical %}<link rel="canonical" href="{{ canonical }}">

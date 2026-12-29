@@ -934,3 +934,10 @@ main{padding-top:var(--topbar)}
 .nl .nl__legal{margin:18px 0 0;font-size:14px;line-height:1.55;color:var(--muted)}
 .nl__done p:last-child{margin-bottom:0}
 @media (max-width:600px){.nl__card{padding:24px 18px}.nl__send{width:100%}}
+
+/* Peu d'una secció ("foot") i avís que va enganxat als passos (pàgina del curs de 40 setmanes) */
+.foot{margin-top:18px;text-align:center;overflow-wrap:anywhere}
+.foot small{font-size:13.5px;color:var(--muted)}
+#com-demanar-el-curs{padding-bottom:32px}
+#avis-compte{padding-top:0;padding-bottom:88px;text-align:center}
+@media (max-width:900px){#una-sessio-cada-setmana .prose__media{order:-1}}

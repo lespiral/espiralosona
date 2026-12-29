@@ -1,0 +1,178 @@
+{
+ "full_title": "Curs gratuït de Mindfulness a Osona: 40 setmanes | L'Espiral d'Osona",
+ "seo_title": "Curs gratuït de Mindfulness a Osona: 40 setmanes",
+ "menu": "mentoria-en-mindfulness",
+ "kicker": "Curs gratuït · En línia · Des del 4 de gener",
+ "title": "Atenció Plena (Mindfulness) a Osona: les 40 setmanes de la transformació de Hara",
+ "lead": "Una proposta de L'Espiral d'Osona per acompanyar l'any amb una sessió cada dilluns, amb Hara com a companya de camí.",
+ "sub": "Per a les persones de les nostres comunitats de WhatsApp · En català",
+ "buttons": [
+  {
+   "text": "Com demanar el curs",
+   "href": "#com-demanar-el-curs"
+  },
+  {
+   "text": "Què hi trobaràs",
+   "href": "#el-recorregut"
+  }
+ ],
+ "description": "Curs gratuït i en línia d'Atenció Plena en català, per a les nostres comunitats de WhatsApp. Una sessió cada dilluns des del 4 de gener de 2027.",
+ "og_image": "fotos/curs-40-setmanes-hara-osona.png",
+ "og_image_alt": "Portada del curs «Atenció Plena a Osona: les 40 setmanes de la transformació de Hara», de L'Espiral d'Osona",
+ "sections": [
+  {
+   "type": "text",
+   "id": "una-sessio-cada-setmana",
+   "title": "Una sessió cada setmana",
+   "image": "curs-40-setmanes-hara-osona.png",
+   "ratio": "169",
+   "reverse": true,
+   "alt": "Portada del curs «Atenció Plena a Osona: les 40 setmanes de la transformació de Hara», de L'Espiral d'Osona",
+   "paragraphs": [
+    "Cada dilluns a les 10 h s'obre una sessió nova, amb una pàgina de recursos per meditar i un conte per escoltar o llegir. Les pots fer quan et vagi bé."
+   ]
+  },
+  {
+   "type": "cards",
+   "band": "soft",
+   "id": "quan-on-i-quant-costa",
+   "title": "Quan, on i quant costa",
+   "cols": 4,
+   "items": [
+    {
+     "badge": "Preu",
+     "title": "Gratuït",
+     "text": "Per a les persones de les comunitats de WhatsApp."
+    },
+    {
+     "badge": "Quan",
+     "title": "Cada dilluns",
+     "text": "Del 4 de gener al 4 d'octubre de 2027, a les 10 h."
+    },
+    {
+     "badge": "On",
+     "title": "En línia",
+     "text": "Al navegador o a l'app gratuïta de Thinkific."
+    },
+    {
+     "badge": "Idioma",
+     "title": "Català",
+     "text": "40 sessions en 8 capítols i una introducció."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "el-recorregut",
+   "title": "El recorregut",
+   "intro": "Comença amb una introducció, amb recomanacions de seguretat i avís legal.",
+   "items": [
+    {
+     "title": "Els fonaments de la presència"
+    },
+    {
+     "title": "Habitant el cos"
+    },
+    {
+     "title": "Habitant les emocions"
+    },
+    {
+     "title": "Reconeixent els pensaments"
+    },
+    {
+     "title": "La pràctica bàsica"
+    },
+    {
+     "title": "El cor i l'autocompassió"
+    },
+    {
+     "title": "Mindfulness en les relacions"
+    },
+    {
+     "title": "Viure despert: propòsit i acció"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "band": "soft",
+   "id": "com-demanar-el-curs",
+   "title": "Com demanar el curs",
+   "items": [
+    {
+     "title": "Crea el teu compte",
+     "text": "A l'escola «L'Espiral - Elara Social». Si ja en tens un, entra-hi. **Si encara no ets a la comunitat, escriu SÍ al formulari.**"
+    },
+    {
+     "title": "Demana'ns el curs",
+     "text": "Escriu-nos per WhatsApp. El missatge ja surt escrit."
+    },
+    {
+     "title": "T'hi afegim",
+     "text": "Ho validem i t'avisem quan ja hi ets."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "band": "soft",
+   "slim": true,
+   "id": "avis-compte",
+   "style": "care",
+   "paragraphs": [
+    "**Crear el compte no et dona accés al curs.** Cal que ens el demanis (pas 2)."
+   ],
+   "buttons": [
+    {
+     "text": "1 · Crear el compte",
+     "href": "https://espiral-elara-social.thinkific.com/users/sign_up"
+    },
+    {
+     "text": "2 · Demanar-lo per WhatsApp",
+     "href": "https://wa.me/34623559408?text=Hola%21%20He%20creat%20el%20compte%20a%20l%27escola%20i%20voldria%20accedir%20al%20curs%20%C2%ABAtenci%C3%B3%20Plena%20a%20Osona%3A%20les%2040%20setmanes%20de%20la%20transformaci%C3%B3%20de%20Hara%C2%BB.",
+     "style": "btn--wa"
+    }
+   ],
+   "foot": [
+    "Enllaç per crear el compte: <a href=\"https://espiral-elara-social.thinkific.com/users/sign_up\" rel=\"noopener\">espiral-elara-social.thinkific.com/users/sign_up</a>"
+   ]
+  },
+  {
+   "type": "cards",
+   "id": "qui-ho-imparteix",
+   "title": "Qui ho imparteix",
+   "cols": 1,
+   "items": [
+    {
+     "icon": "users",
+     "title": "Aleix Boronat",
+     "text": "Terapeuta gestalt i mentor de Mindfulness."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "band": "soft",
+   "id": "si-vols-acompanyament",
+   "title": "Si vols acompanyament",
+   "center": true,
+   "paragraphs": [
+    "El curs és una pràctica que fas al teu ritme. Si sents que necessites un espai per a tu, a L'Espiral d'Osona hi ha psicòlegs i terapeutes gestalt que et poden acompanyar, a Vic o en línia."
+   ],
+   "buttons": [
+    {
+     "text": "Conèixer la psicoteràpia individual",
+     "href": "psicoterapia-per-a-adults-a-vic-i-on-line"
+    },
+    {
+     "text": "Demana'ns hora",
+     "href": "contacte-2"
+    }
+   ],
+   "foot": [
+    "Truca'ns al <a href=\"tel:+34623559408\"><strong>623 55 94 08</strong></a> o escriu-nos, i t'orientem.",
+    "<small>No és un servei d'urgències: en cas d'urgència, truca al 112 o al 024.</small>"
+   ]
+  }
+ ]
+}

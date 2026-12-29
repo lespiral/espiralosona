@@ -8,6 +8,7 @@
   "description": "Mentoria en Mindfulness a Vic, Osona i online: acompanyament individual o en grup per aprendre a practicar l'Atenció Plena i portar-la al dia a dia.",
   "sections": [
     {"type": "help", "band": "soft"},
+    {"type": "note", "slim": true, "html": true, "id": "curs-40-setmanes", "style": "soft", "paragraphs": ["<a href='../curs-40-setmanes-hara/'>Curs gratuït de 40 setmanes d'Atenció Plena</a>"]},
     {"type": "text", "title": "Què és una mentoria de Mindfulness", "image": "33-mentoria-acompanyament.jpg", "ratio": "34", "paragraphs": [
       "És un procés d'acompanyament per desenvolupar l'atenció plena i integrar-la a la teva vida diària, per viure amb més calma i claredat.",
       "La paraula ve de Mentor, el personatge de l'Odissea a través del qual parla Atena, la deessa de la saviesa. D'aquí ve la idea central de la mentoria: més que donar respostes, ajudar que es desperti la saviesa que ja és present en la persona."
