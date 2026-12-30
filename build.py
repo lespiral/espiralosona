@@ -310,7 +310,15 @@ NEW_PAGES = []         # (camí, html) de les pàgines de sessions i contes, per
 LANDING_SLUGS = []     # pàgines de data/landing/
 
 
+# Imatges de compartir (WhatsApp i xarxes): data/compartir.json, {adreça: {"file", "alt", …}} ("" és l'inici)
+COMPARTIR = json.loads((DATA / "compartir.json").read_text(encoding="utf-8"))
+for _k, _v in COMPARTIR.items():
+    if not (IMG / _v["file"]).exists():
+        errors.append(f"data/compartir.json: /{_k}: falta la imatge src/img/{_v['file']}")
+
+
 def render(template, path, slug=None, **ctx):
+    ctx["compartir"] = COMPARTIR.get(path)
     current_page[0] = "/" + (path + "/" if path and not path.endswith(".html") else path)
     depth = len([p for p in path.split("/") if p])
     root = ctx.pop("root", "../" * depth)

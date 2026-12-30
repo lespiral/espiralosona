@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "parts.html" import page_head, section with context %}
 {% block head_extra %}
-{% if page.og_image %}<meta property="og:image" content="{{ site.publish.url }}assets/img/{{ page.og_image }}">
+{% if page.og_image and not compartir %}<meta property="og:image" content="{{ site.publish.url }}assets/img/{{ page.og_image }}">
   <meta property="og:image:alt" content="{{ page.og_image_alt }}">
   <meta name="twitter:card" content="summary_large_image">{% endif %}
 {% endblock %}

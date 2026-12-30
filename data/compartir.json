@@ -1,0 +1,398 @@
+{
+ "actitud-del-terapeuta-davant-lansietat": {
+  "file": "compartir/actitud-del-terapeuta-davant-lansietat-ca.jpg",
+  "label": "Article",
+  "title": "Quina actitud ha de tenir el terapeuta davant l'ansietat",
+  "section": "Recursos · Articles",
+  "photo": "dues-butaques-en-una-sala-de-psicoterapia.jpg",
+  "focus": 60,
+  "alt": "Dues butaques, una de beix i una de blava, en una sala lluminosa amb una finestra"
+ },
+ "ansietat-i-confusio-psicologica": {
+  "file": "compartir/ansietat-i-confusio-psicologica-ca.jpg",
+  "label": "Article",
+  "title": "Ansietat i confusió psicològica",
+  "section": "Recursos · Articles",
+  "photo": "boira-vora-un-cami-de-bosc.jpg",
+  "focus": 45,
+  "alt": "Un camí de terra vora un bosc, amb boira i un prat al fons"
+ },
+ "ansietat-i-excitacio-emocional": {
+  "file": "compartir/ansietat-i-excitacio-emocional-ca.jpg",
+  "label": "Article",
+  "title": "Ansietat i excitació emocional: quan l'energia queda frenada",
+  "section": "Recursos · Articles",
+  "photo": "mans-amb-una-corda-i-un-nus.jpg",
+  "focus": 55,
+  "alt": "Unes mans sostenen una corda gruixuda amb un nus"
+ },
+ "ansietat-i-statu-quo": {
+  "file": "compartir/ansietat-i-statu-quo-ca.jpg",
+  "label": "Article",
+  "title": "Ansietat i statu quo: per què mantenim el que ja no ens serveix",
+  "section": "Recursos · Articles",
+  "photo": "finestra-oberta-davant-un-camp-amb-boira.jpg",
+  "focus": 50,
+  "alt": "Una finestra de fusta oberta de bat a bat, des d'on es veu un camp amb boira"
+ },
+ "ansietat-respiracio-i-cos": {
+  "file": "compartir/ansietat-respiracio-i-cos-ca.jpg",
+  "label": "Article",
+  "title": "Ansietat, respiració i cos",
+  "section": "Recursos · Articles",
+  "photo": "23-ea-mon-preocupa.jpg",
+  "focus": 50,
+  "alt": "Un home d’esquena en un camp llaurat, sota un cel ennuvolat"
+ },
+ "articles": {
+  "file": "compartir/articles-ca.jpg",
+  "label": "Recursos",
+  "title": "Articles",
+  "section": "espiralosona.com",
+  "photo": "26-articles.jpg",
+  "focus": 35,
+  "alt": "Uns llibres apilats i un quadern obert en una taula de fusta vora la finestra"
+ },
+ "atencio-plena-ritme-personal": {
+  "file": "compartir/atencio-plena-ritme-personal-ca.jpg",
+  "label": "Cursos gratuïts en línia",
+  "title": "Atenció Plena a Osona: quatre cursos gratuïts per fer al teu ritme",
+  "section": "espiralosona.com",
+  "photo": "21-curs-introductori.jpg",
+  "focus": 40,
+  "alt": "Un coixí i una tassa en una sala tranquil·la"
+ },
+ "avis-legal": {
+  "file": "compartir/avis-legal-ca.jpg",
+  "label": "Informació legal",
+  "title": "Avís legal",
+  "section": "espiralosona.com",
+  "photo": "01-inici-portada.jpg",
+  "focus": 57,
+  "alt": "Una masia entre camps amb boira, a primera hora del dia"
+ },
+ "canal-de-youtube": {
+  "file": "compartir/canal-de-youtube-ca.jpg",
+  "label": "Recursos",
+  "title": "YouTube",
+  "section": "espiralosona.com",
+  "photo": "17-youtube.jpg",
+  "focus": 50,
+  "alt": "Una càmera en un trípode davant d’un coixí de meditació i una finestra gran"
+ },
+ "com-saber-si-has-estat-abusat": {
+  "file": "compartir/com-saber-si-has-estat-abusat-ca.jpg",
+  "label": "Article",
+  "title": "Com saber si he estat abusat?",
+  "section": "Recursos · Articles",
+  "photo": "21-curs-introductori.jpg",
+  "focus": 40,
+  "alt": "Un coixí i una tassa en una sala tranquil·la"
+ },
+ "contacte-2": {
+  "file": "compartir/contacte-2-ca.jpg",
+  "label": "Parlem",
+  "title": "Contacte",
+  "section": "espiralosona.com",
+  "photo": "15-contacte.jpg",
+  "focus": 55,
+  "alt": "Un carrer de pedra d’un poble, amb una persona que hi camina al fons"
+ },
+ "creences-que-ens-fan-sentir-sols": {
+  "file": "compartir/creences-que-ens-fan-sentir-sols-ca.jpg",
+  "label": "Article",
+  "title": "Les creences poden fer-nos sentir molt sols",
+  "section": "Recursos · Articles",
+  "photo": "carrer-de-pedra-humit-gairebe-buit.jpg",
+  "focus": 55,
+  "alt": "Un carrer de pedra humit i gairebé buit, amb una figura petita al fons"
+ },
+ "curs-40-setmanes-hara": {
+  "file": "compartir/curs-40-setmanes-hara-ca.jpg",
+  "label": "Curs",
+  "title": "Atenció Plena (Mindfulness) a Osona: les 40 setmanes de la transformació de Hara",
+  "section": "espiralosona.com",
+  "photo": "66-falguera-espiral.jpg",
+  "focus": 55,
+  "alt": "Un brot de falguera cargolat en espiral, al bosc"
+ },
+ "de-veritat-ets-aixi": {
+  "file": "compartir/de-veritat-ets-aixi-ca.jpg",
+  "label": "Article",
+  "title": "De veritat «ets així»?",
+  "section": "Recursos · Articles",
+  "photo": "28-psicoterapia-claredat.jpg",
+  "focus": 50,
+  "alt": "Una persona mira per la finestra els sostres d'una ciutat"
+ },
+ "deslliurar-se-de-creences-i-patrons-de-pensament-negatius": {
+  "file": "compartir/deslliurar-se-de-creences-i-patrons-de-pensament-negatius-ca.jpg",
+  "label": "Curs gratuït en línia",
+  "title": "Deslliurar-se de creences i patrons de pensament negatius",
+  "section": "espiralosona.com",
+  "photo": "12-curs-creences.jpg",
+  "focus": 45,
+  "alt": "Un camí entre una alzina i un prat amb boira"
+ },
+ "desprograma-la-teva-ment-mindfulness-a-vic": {
+  "file": "compartir/desprograma-la-teva-ment-mindfulness-a-vic-ca.jpg",
+  "label": "Taller de Mindfulness",
+  "title": "Desprograma la teva ment",
+  "section": "espiralosona.com",
+  "photo": "07-desprograma.jpg",
+  "focus": 47,
+  "alt": "Un coixí de meditació sobre un terra de fusta, en una sala buida"
+ },
+ "es-important-saber-quines-son-les-teves-creences": {
+  "file": "compartir/es-important-saber-quines-son-les-teves-creences-ca.jpg",
+  "label": "Article",
+  "title": "És important saber quines són les teves creences",
+  "section": "Recursos · Articles",
+  "photo": "llibres-quadern-i-tassa-vora-la-finestra.jpg",
+  "focus": 35,
+  "alt": "Una taula de fusta vora la finestra, amb uns llibres, un quadern obert, unes ulleres i una tassa"
+ },
+ "gestiona-el-soroll-mental-mindfulness-a-vic": {
+  "file": "compartir/gestiona-el-soroll-mental-mindfulness-a-vic-ca.jpg",
+  "label": "Taller de Mindfulness",
+  "title": "Gestiona el soroll mental",
+  "section": "espiralosona.com",
+  "photo": "06-soroll-mental.jpg",
+  "focus": 45,
+  "alt": "Un riu tranquil amb arbres a la riba"
+ },
+ "": {
+  "file": "compartir/inici-ca.jpg",
+  "label": "A Vic, Osona i online",
+  "title": "Psicòlegs, terapeutes humanistes i mentors de Mindfulness a Vic, Osona i online",
+  "section": "espiralosona.com",
+  "photo": "01-inici-portada.jpg",
+  "focus": 57,
+  "alt": "Una masia entre camps amb boira, a primera hora del dia"
+ },
+ "ioga-per-a-la-regulacio-emocional": {
+  "file": "compartir/ioga-per-a-la-regulacio-emocional-ca.jpg",
+  "label": "Treball corporal a Vic",
+  "title": "Ioga per a la regulació emocional",
+  "section": "espiralosona.com",
+  "photo": "09-ioga-regulacio.jpg",
+  "focus": 53,
+  "alt": "Una dona estirada en una estora, amb les cames recolzades en una cadira"
+ },
+ "la-confianca-i-la-seguretat-com-a-pilars-del-suport-en-la-terapia": {
+  "file": "compartir/la-confianca-i-la-seguretat-com-a-pilars-del-suport-en-la-terapia-ca.jpg",
+  "label": "Article",
+  "title": "La confiança i la seguretat com a pilars del suport en la teràpia",
+  "section": "Recursos · Articles",
+  "photo": "30-parella-mans.jpg",
+  "focus": 50,
+  "alt": "Dues mans sobre una taula de fusta, amb una tassa"
+ },
+ "la-importancia-de-saber-qui-soc": {
+  "file": "compartir/la-importancia-de-saber-qui-soc-ca.jpg",
+  "label": "Article",
+  "title": "La importància de saber qui sóc",
+  "section": "Recursos · Articles",
+  "photo": "29-psicoterapia-cami.jpg",
+  "focus": 50,
+  "alt": "Una persona camina per un camí entre camps"
+ },
+ "lansietat-com-a-guia-cap-al-mon-emocional": {
+  "file": "compartir/lansietat-com-a-guia-cap-al-mon-emocional-ca.jpg",
+  "label": "Article",
+  "title": "L'ansietat com a guia cap al nostre món emocional",
+  "section": "Recursos · Articles",
+  "photo": "riu-tranquil-amb-reflexos.jpg",
+  "focus": 45,
+  "alt": "Un riu tranquil entre arbres, amb el cel i la vegetació reflectits a l'aigua"
+ },
+ "lansietat-forma-part-de-mi": {
+  "file": "compartir/lansietat-forma-part-de-mi-ca.jpg",
+  "label": "Article",
+  "title": "L'ansietat forma part de mi, també «sóc jo» l'ansietat",
+  "section": "Recursos · Articles",
+  "photo": "22-ea-sostenir-la-vida.jpg",
+  "focus": 58,
+  "alt": "Un home d’esquena mira per la finestra al capvespre"
+ },
+ "lespiral-del-treball-que-reconnecta-i-el-moviment-autentic": {
+  "file": "compartir/lespiral-del-treball-que-reconnecta-i-el-moviment-autentic-ca.jpg",
+  "label": "Treball corporal a Vic",
+  "title": "L'Espiral del Treball que Reconnecta i Moviment Autèntic",
+  "section": "espiralosona.com",
+  "photo": "10-espiral-tqr.jpg",
+  "focus": 53,
+  "alt": "Un grup de persones adultes camina en espiral en una sala amb terra de fusta"
+ },
+ "mapes-mentals-quan-confonem-el-mapa-amb-el-territori": {
+  "file": "compartir/mapes-mentals-quan-confonem-el-mapa-amb-el-territori-ca.jpg",
+  "label": "Article",
+  "title": "Mapes mentals: quan confonem el mapa amb el territori",
+  "section": "Recursos · Articles",
+  "photo": "camp-amb-boira-i-una-masia-al-fons.jpg",
+  "focus": 57,
+  "alt": "Un camp amb boira i una masia al fons, a primera hora del dia"
+ },
+ "mentoria-en-mindfulness": {
+  "file": "compartir/mentoria-en-mindfulness-ca.jpg",
+  "label": "Mindfulness",
+  "title": "Mentoria en Mindfulness",
+  "section": "espiralosona.com",
+  "photo": "04-mentoria.jpg",
+  "focus": 52,
+  "alt": "Una persona medita asseguda davant d’una finestra gran que dona al bosc"
+ },
+ "mindfulness-el-poder-de-habitar-el-ser": {
+  "file": "compartir/mindfulness-el-poder-de-habitar-el-ser-ca.jpg",
+  "label": "Mindfulness",
+  "title": "El poder d'Habitar el Ser",
+  "section": "espiralosona.com",
+  "photo": "19-habitar-el-ser.jpg",
+  "focus": 50,
+  "alt": "Una persona asseguda en un mur de pedra mira els camps amb boira a la sortida del sol"
+ },
+ "mindfulness-ioga-i-psique": {
+  "file": "compartir/mindfulness-ioga-i-psique-ca.jpg",
+  "label": "Mindfulness a Vic",
+  "title": "Ioga, mindfulness i creixement personal",
+  "section": "espiralosona.com",
+  "photo": "20-ioga-psique.jpg",
+  "focus": 30,
+  "alt": "Estores de ioga, mantes i coixins en una sala lluminosa"
+ },
+ "mindfulness-per-no-estar-controlat-pels-pensaments": {
+  "file": "compartir/mindfulness-per-no-estar-controlat-pels-pensaments-ca.jpg",
+  "label": "Article",
+  "title": "Mindfulness per deixar d'estar controlats pels pensaments",
+  "section": "Recursos · Articles",
+  "photo": "coixi-de-meditacio-en-una-sala-buida.jpg",
+  "focus": 47,
+  "alt": "Un coixí de meditació sobre el terra de fusta d'una sala buida i silenciosa"
+ },
+ "moviment-autentic-i-el-treball-que-reconnecta": {
+  "file": "compartir/moviment-autentic-i-el-treball-que-reconnecta-ca.jpg",
+  "label": "Treball corporal a Vic",
+  "title": "El Treball que Reconnecta i Moviment Autèntic",
+  "section": "espiralosona.com",
+  "photo": "08-moviment-autentic.jpg",
+  "focus": 52,
+  "alt": "Una dona es mou descalça en una sala amb terra de fusta"
+ },
+ "per-que-i-per-a-que-anem-a-terapia-psicologica": {
+  "file": "compartir/per-que-i-per-a-que-anem-a-terapia-psicologica-ca.jpg",
+  "label": "Article",
+  "title": "Per què i per a què anem a teràpia psicològica?",
+  "section": "Recursos · Articles",
+  "photo": "02-psicoterapia.jpg",
+  "focus": 60,
+  "alt": "Dues butaques i una tauleta amb una planta en una sala lluminosa"
+ },
+ "per-que-tenim-creences-que-ens-causen-sofriment": {
+  "file": "compartir/per-que-tenim-creences-que-ens-causen-sofriment-ca.jpg",
+  "label": "Article",
+  "title": "Per què tenim creences que ens causen sofriment?",
+  "section": "Recursos · Articles",
+  "photo": "bagul-antic-amb-fotografies-a-la-golfa.jpg",
+  "focus": 45,
+  "alt": "Un bagul de fusta obert a les golfes, amb fotografies antigues i roba doblegada"
+ },
+ "politica-de-galetes": {
+  "file": "compartir/politica-de-galetes-ca.jpg",
+  "label": "Informació legal",
+  "title": "Política de galetes",
+  "section": "espiralosona.com",
+  "photo": "01-inici-portada.jpg",
+  "focus": 57,
+  "alt": "Una masia entre camps amb boira, a primera hora del dia"
+ },
+ "politica-de-privacitat": {
+  "file": "compartir/politica-de-privacitat-ca.jpg",
+  "label": "Informació legal",
+  "title": "Política de privacitat",
+  "section": "espiralosona.com",
+  "photo": "01-inici-portada.jpg",
+  "focus": 57,
+  "alt": "Una masia entre camps amb boira, a primera hora del dia"
+ },
+ "por-ansietat-i-atencio-plena-mindfulness": {
+  "file": "compartir/por-ansietat-i-atencio-plena-mindfulness-ca.jpg",
+  "label": "Curs gratuït en línia",
+  "title": "Por, ansietat i Mindfulness",
+  "section": "espiralosona.com",
+  "photo": "11-curs-por.jpg",
+  "focus": 41,
+  "alt": "Una persona d’esquena en un camí, davant d’un paisatge amb boira"
+ },
+ "psicoleg-vic": {
+  "file": "compartir/psicoleg-vic-ca.jpg",
+  "label": "Psicoteràpia a Vic",
+  "title": "Psicoteràpia per a adults a Vic",
+  "section": "espiralosona.com",
+  "photo": "18-psicoleg-vic.jpg",
+  "focus": 68,
+  "alt": "Teulades d’un poble i un campanar amb boira, vistos des d’una finestra"
+ },
+ "psicoterapia-per-a-adults-a-vic-i-on-line": {
+  "file": "compartir/psicoterapia-per-a-adults-a-vic-i-on-line-ca.jpg",
+  "label": "Psicoteràpia",
+  "title": "Psicoteràpia per a adults",
+  "section": "espiralosona.com",
+  "photo": "02-psicoterapia.jpg",
+  "focus": 60,
+  "alt": "Dues butaques i una tauleta amb una planta en una sala lluminosa"
+ },
+ "sobre-nosaltres": {
+  "file": "compartir/sobre-nosaltres-ca.jpg",
+  "label": "L'Espiral d'Osona",
+  "title": "Sobre nosaltres",
+  "section": "espiralosona.com",
+  "photo": "14-sobre-nosaltres.jpg",
+  "focus": 42,
+  "alt": "Cadires i coixins en cercle en una sala lluminosa"
+ },
+ "sosteniment-emocional-i-autoestima-gracies-a-la-terapia": {
+  "file": "compartir/sosteniment-emocional-i-autoestima-gracies-a-la-terapia-ca.jpg",
+  "label": "Article",
+  "title": "Aconsegueix sosteniment emocional i autoestima gràcies a la teràpia",
+  "section": "Recursos · Articles",
+  "photo": "24-ea-cuidar-collectiu.jpg",
+  "focus": 52,
+  "alt": "Mans al voltant d'una taula, compartint pa i te"
+ },
+ "terapia-de-parella-a-vic-osona-i-on-line": {
+  "file": "compartir/terapia-de-parella-a-vic-osona-i-on-line-ca.jpg",
+  "label": "Psicoteràpia",
+  "title": "Teràpia de parella",
+  "section": "espiralosona.com",
+  "photo": "03-parella.jpg",
+  "focus": 52,
+  "alt": "Una dona i un home es miren, asseguts en un sofà davant d’una finestra"
+ },
+ "transformar-el-patiment": {
+  "file": "compartir/transformar-el-patiment-ca.jpg",
+  "label": "Curs gratuït en línia",
+  "title": "Transformar el patiment",
+  "section": "espiralosona.com",
+  "photo": "13-curs-patiment.jpg",
+  "focus": 50,
+  "alt": "Un riu sota la pluja fina, amb arbres a la riba"
+ },
+ "trencant-patrons-de-pensament-mindfulness-a-vic": {
+  "file": "compartir/trencant-patrons-de-pensament-mindfulness-a-vic-ca.jpg",
+  "label": "Taller de Mindfulness",
+  "title": "Trencant patrons de pensament",
+  "section": "espiralosona.com",
+  "photo": "05-trencant-patrons.jpg",
+  "focus": 50,
+  "alt": "Una finestra de fusta oberta a uns prats amb boira"
+ },
+ "vols-sortir-del-bucle": {
+  "file": "compartir/vols-sortir-del-bucle-ca.jpg",
+  "label": "Article",
+  "title": "Vols sortir del bucle?",
+  "section": "Recursos · Articles",
+  "photo": "37-sobre-espiral.jpg",
+  "focus": 50,
+  "alt": "Una escala de cargol de pedra vista des de dalt"
+ }
+}
