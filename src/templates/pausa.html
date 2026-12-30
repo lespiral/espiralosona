@@ -215,8 +215,8 @@
       <p class="band__intro">{{ d.curs.text }}</p>
     </div>
     <ol class="pcourses">
-      {% for name, dates in d.curs.list %}
-      <li><span class="pcourses__n" aria-hidden="true">{{ loop.index }}</span><span class="pcourses__t"><strong>{{ name }}</strong><small>{{ dates }}</small></span></li>
+      {% for name in d.curs.list %}
+      <li><span class="pcourses__n" aria-hidden="true">{{ loop.index }}</span><span class="pcourses__t"><strong>{{ name }}</strong></span></li>
       {% endfor %}
     </ol>
     <p class="actions">

@@ -3,7 +3,7 @@
   "page_title": "Mindfulness a Vic i online: una pausa guiada de 9 minuts",
   "description": "Una pausa guiada de 9 minuts en català per aprendre mindfulness a Vic i online: meditació amb àudio, la metàfora de l'autopista de nit, un conte de Hara i un curs gratuït.",
   "og_title": "Aprèn a fer una pausa",
-  "og_description": "4 cursos de mindfulness gratuïts a partir de l'1 de gener.",
+  "og_description": "4 cursos de mindfulness gratuïts. Comences quan vulguis.",
   "kicker": "L'Espiral d'Osona · Sessió 1",
   "h1": "Mindfulness a Vic i online:",
   "h1_em": "una pausa per fer-te present",
@@ -126,30 +126,18 @@
   "curs": {
     "kicker": "Si vols continuar",
     "title": "Aquesta pausa és la primera sessió d'un curs gratuït",
-    "text": "El grup de gener són quatre cursos seguits, en línia i en català: 101 sessions, de l'1 de gener a l'11 d'abril de 2027, amb una sessió nova cada dia a les 9 h. T'hi apuntes amb el correu, el telèfon mòbil i la comarca, i entres des del navegador o amb l'app gratuïta de Thinkific.",
+    "text": "Són quatre cursos que fas al teu ritme: 101 sessions. T'hi apuntes amb el correu, el telèfon mòbil i la comarca, i entres des del navegador o amb l'app gratuïta de Thinkific.",
     "list": [
-      [
-        "Curs introductori de Mindfulness (gestió psicoemocional)",
-        "1 de gener – 9 de febrer"
-      ],
-      [
-        "Deslliurar-se de creences i patrons de pensament negatius",
-        "10 de febrer – 5 de març"
-      ],
-      [
-        "Por, ansietat i Mindfulness (gestió psicoemocional)",
-        "6 – 26 de març"
-      ],
-      [
-        "Transformar el patiment amb Mindfulness (gestió psicoemocional)",
-        "27 de març – 11 d'abril"
-      ]
+      "Curs introductori de Mindfulness (gestió psicoemocional)",
+      "Deslliurar-se de creences i patrons de pensament negatius",
+      "Por, ansietat i Mindfulness (gestió psicoemocional)",
+      "Transformar el patiment amb Mindfulness (gestió psicoemocional)"
     ],
     "enroll_text": "Inscripció gratuïta",
-    "enroll_href": "https://espiral-elara-social.thinkific.com/enroll/3982214",
-    "group_text": "Veure els quatre cursos d'Osona",
-    "group_href": "/atencio-plena-grup-gener-2027/",
-    "quick_text": "Els 4 cursos són gratuïts i en català. Comencen l'1 de gener."
+    "enroll_href": "https://espiral-elara-social.thinkific.com/enroll/3980399",
+    "group_text": "Veure els 4 cursos",
+    "group_href": "/atencio-plena-ritme-personal/",
+    "quick_text": "Els 4 cursos són gratuïts i en català. Comences quan vulguis."
   },
   "whatsapp": {
     "title": "Més eines a la comunitat de WhatsApp",
@@ -182,7 +170,7 @@
   },
   "canonical_to": "curs-atencio-plena-40-dies/sessio-1-fer-una-pausa/",
   "og_image": "og-fer-una-pausa-ca.jpg",
-  "og_alt": "Aprèn a fer una pausa. 4 cursos de Mindfulness gratuïts i en línia, a partir de l'1 de gener de 2027. Amb l'Aleix Boronat. L'Espiral, psicoteràpia i mindfulness.",
+  "og_alt": "Aprèn a fer una pausa. 4 cursos de Mindfulness gratuïts i en línia. Comences quan vulguis. Amb l'Aleix Boronat. L'Espiral, psicoteràpia i mindfulness.",
   "share": {
     "question": "Coneixes algú a qui li aniria bé fer una pausa?",
     "kicker": "Comparteix",

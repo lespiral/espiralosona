@@ -39,7 +39,7 @@
       {"slug": "terapia-de-parella-a-vic-osona-i-on-line", "title": "Teràpia de parella a Vic, Osona i online"}
     ]},
     {"slug": "mentoria-en-mindfulness", "title": "Mindfulness", "children": [
-      {"slug": "atencio-plena-grup-gener-2027", "title": "Cursos gratuïts d'Atenció Plena (gener 2027)"},
+      {"slug": "atencio-plena-ritme-personal", "title": "Cursos gratuïts d'Atenció Plena (al teu ritme)"},
       {"slug": "contes-de-hara", "title": "Contes de Hara"},
       {"slug": "deslliurar-se-de-creences-i-patrons-de-pensament-negatius", "title": "Deslliurar-se de creences i patrons de pensament negatius"},
       {"slug": "por-ansietat-i-atencio-plena-mindfulness", "title": "Por, ansietat"},
@@ -105,7 +105,8 @@
     "arizona-journey-with-molestiae-non-recusandae": "",
     "exciting-forest-journeys-in-voluptates-repudiandae": "",
     "top-5-adventure-places-in-habentia-spectent": "",
-    "canal-de-telegram": ""
+    "canal-de-telegram": "",
+    "atencio-plena-grup-gener-2027": "atencio-plena-ritme-personal/"
   },
   "home": {
     "seo_title": "Psicoteràpia humanista i Mindfulness a Vic i online",
@@ -116,7 +117,7 @@
     "title": "Psicòlegs, terapeutes humanistes i mentors de Mindfulness a Vic, Osona i online.",
     "image": "01-inici-portada.jpg",
     "actions": [{"text": "Demana'ns hora", "href": "contacte-2"}, {"text": "Sobre nosaltres", "href": "sobre-nosaltres"}],
-    "strip": {"text": "Cursos gratuïts d'Atenció Plena · des de l'1 de gener", "link": "Veure el grup de gener", "href": "atencio-plena-grup-gener-2027", "label": "Cursos gratuïts d'Atenció Plena"},
+    "strip": {"text": "Cursos gratuïts d'Atenció Plena · al teu ritme", "link": "Veure els 4 cursos", "href": "atencio-plena-ritme-personal", "label": "Cursos gratuïts d'Atenció Plena"},
     "sections": [
       {"type": "help", "band": "soft"},
       {"type": "quote", "band": "soft", "id": "qui-som", "text": "Un espai per prendre consciència del que et passa i decidir com vols respondre-hi.",
@@ -157,8 +158,8 @@
         {"image": "10-espiral-tqr.jpg", "alt": "L'Espiral del Treball que Reconnecta i el Moviment Autèntic", "title": "L'Espiral del Treball que Reconnecta i el Moviment Autèntic", "subtitle": "Del cos individual al cos en relació", "text": "Un recorregut de 8 sessions per explorar amb el cos les preguntes del Treball que Reconnecta, del moviment individual al grup.", "href": "lespiral-del-treball-que-reconnecta-i-el-moviment-autentic"}
       ]},
       {"type": "cards", "band": "soft", "title": "Cursos gratuïts de Mindfulness", "intro": "Gratuïts, online i al teu ritme.",
-       "between": "Prefereixes començar ja o fer només un curs? No cal apuntar-se al grup de gener. Aquí tens els quatre cursos per separat: tria el que t'interessi.",
-       "promo": {"pill": "Grup especial · 1 de gener de 2027", "title": "Atenció Plena gratuïta, en línia", "paragraphs": ["Quatre cursos d'Atenció Plena, gratuïts i en línia. Si et ve de gust, l'1 de gener comença un grup especial: totes les persones comencen alhora i segueixen el mateix calendari, amb una sessió nova cada dia a les 9 h."], "buttons": [{"text": "Veure el grup de gener", "href": "atencio-plena-grup-gener-2027"}], "steps": [{"image": "atencio-plena-pas-1.svg", "alt": "Una persona sosté el mòbil, que mostra la sessió del dia.", "text": "Cada dia s'obre una sessió nova, a les 9 h. L'obres al mòbil quan et vagi bé."}, {"image": "atencio-plena-pas-2.svg", "alt": "Una persona asseguda amb els ulls tancats escolta un àudio.", "text": "Poses l'àudio i practiques a la teva manera, al lloc que prefereixis."}, {"image": "atencio-plena-pas-3.svg", "alt": "Cinc persones assegudes en arc, unides per una línia de punts.", "text": "I no vas sol: el grup de gener segueix el mateix calendari, amb altres persones practicant els mateixos dies."}]},
+       "between": "Prefereixes fer només un curs? Aquí tens els quatre per separat: tria el que t'interessi.",
+       "promo": {"pill": "Al teu ritme · Comença quan vulguis", "title": "Atenció Plena gratuïta, en línia", "paragraphs": ["Quatre cursos d'Atenció Plena, gratuïts i en línia. Amb una sola inscripció tens accés a tots quatre i comences el dia que et vagi bé."], "buttons": [{"text": "Veure els 4 cursos", "href": "atencio-plena-ritme-personal"}], "steps": [{"image": "atencio-plena-pas-1.svg", "alt": "Una persona sosté el mòbil, que mostra una sessió.", "text": "Les sessions s'obren a partir del dia que t'hi apuntes."}, {"image": "atencio-plena-pas-2.svg", "alt": "Una persona asseguda amb els ulls tancats escolta un àudio.", "text": "Poses l'àudio i practiques a la teva manera, al lloc que prefereixis."}, {"image": "atencio-plena-pas-3.svg", "alt": "Cinc persones assegudes en arc, unides per una línia de punts.", "text": "Pots parar quan ho necessitis i tornar-hi quan et vagi bé."}]},
        "items": [
         {"image": "21-curs-introductori.jpg", "alt": "Curs introductori d'Atenció Plena", "badge": "Curs gratuït online", "title": "Curs introductori d'Atenció Plena [Mindfulness]", "lead": "Una entrada clara i progressiva al Mindfulness.", "text": "Pots començar des de zero, amb pràctiques senzilles (fer una pausa, relaxar el cos, tornar als sentits, la respiració), a poc a poc.", "button": "Inscripció gratuïta", "href": "https://espiral-elara-social.thinkific.com/enroll/3843532"},
         {"image": "11-curs-por.jpg", "alt": "Curs Por, ansietat i Atenció Plena", "badge": "Curs gratuït online", "title": "Por, ansietat i Atenció Plena", "text": "Si et va bé, pots practicar com estar present quan apareix la por o l'angoixa, amb pràctiques senzilles que pots fer al teu ritme.", "href": "por-ansietat-i-atencio-plena-mindfulness"},

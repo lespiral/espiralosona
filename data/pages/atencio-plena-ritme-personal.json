@@ -67,12 +67,6 @@
       "buttons": [
         {"text": "Contacta amb nosaltres", "href": "contacte-2", "style": "btn--outline"}
       ]},
-    {"type": "note", "band": "white", "slim": true, "id": "altra-pagina", "style": "soft", "icon": "arrow", "title": "Prefereixes entrar en grup l'1 de gener?", "paragraphs": [
-        "També hi ha el grup de gener de 2027, amb una sessió nova cada dia."
-      ],
-      "buttons": [
-        {"text": "Veure el grup de gener", "href": "atencio-plena-grup-gener-2027", "style": "btn--outline"}
-      ]},
     {"type": "cta", "band": "dark", "html": true, "id": "apunta-t-hi", "title": "Si et va bé, t'hi pots apuntar", "paragraphs": [
         "És gratuït. Si un dia no pots, no passa res: hi pots tornar quan et vagi bé.",
         "Enllaç directe d'inscripció: <a href=\"https://espiral-elara-social.thinkific.com/enroll/3980399\" rel=\"noopener\">espiral-elara-social.thinkific.com/enroll/3980399</a>"
